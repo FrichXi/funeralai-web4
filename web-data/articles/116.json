@@ -67,6 +67,7 @@
         "K2.7 Code",
         "K2.7-code",
         "K3",
+        "K3.1 Pro",
         "Kimi 2.7 code",
         "Kimi Code",
         "Kimi K2",
@@ -122,6 +123,7 @@
       "mention_count": 4,
       "aliases": [
         "Seedance 2.0",
+        "Seedance 2.5",
         "Seedance 35折",
         "Seedance API",
         "Seedance2.0"
@@ -179,12 +181,17 @@
       ]
     },
     {
-      "id": "vast",
-      "name": "VAST",
+      "id": "tripo",
+      "name": "Tripo",
       "type": "company",
-      "description": "3D大模型/世界模型公司，被建议MiniMax参考",
+      "description": "AI 3D生成公司，开发了Tripo3D产品，近期获得国资投资并计划港股上市",
       "mention_count": 2,
-      "aliases": [],
+      "aliases": [
+        "Tirpo",
+        "Tripo AI",
+        "Tripo3D",
+        "VAST"
+      ],
       "tags": [
         "3D生成",
         "世界模型"
@@ -326,9 +333,11 @@
       "id": "丁磊",
       "name": "丁磊",
       "type": "person",
-      "description": "网易创始人，文中提及裁掉外包",
+      "description": "网易创始人，正在推动外包裁撤和AI化",
       "mention_count": 1,
-      "aliases": [],
+      "aliases": [
+        "丁老板"
+      ],
       "tags": [
         "企业家"
       ]
@@ -359,7 +368,7 @@
       "id": "网易",
       "name": "网易",
       "type": "company",
-      "description": "互联网巨头，旗下有道推出了龙虾产品",
+      "description": "丁磊领导的游戏大厂，正在推进工作室AI化及外包裁撤",
       "mention_count": 1,
       "aliases": [],
       "tags": [
@@ -460,9 +469,9 @@
     },
     {
       "source_id": "minimax",
-      "target_id": "vast",
+      "target_id": "tripo",
       "source": "MiniMax",
-      "target": "VAST",
+      "target": "Tripo",
       "relation_type": "compares_to",
       "label": "文章建议MiniMax参考VAST做3D/世界模型",
       "weight": 1

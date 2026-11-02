@@ -3,16 +3,27 @@
     "id": "网易",
     "name": "网易",
     "type": "company",
-    "description": "互联网巨头，旗下有道推出了龙虾产品",
-    "mention_count": 1,
-    "article_count": 1,
+    "description": "丁磊领导的游戏大厂，正在推进工作室AI化及外包裁撤",
+    "mention_count": 2,
+    "article_count": 2,
     "aliases": [],
     "tags": [
-      "互联网大厂"
+      "AI化",
+      "互联网大厂",
+      "游戏大厂"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 1
+      },
       {
         "article_id": "116",
         "title": "民办大模型MiniMax努力专升本",
@@ -24,7 +35,7 @@
       }
     ],
     "degree": 2,
-    "composite_weight": 0.0171
+    "composite_weight": 0.0255
   },
   "links": [
     {
@@ -59,14 +70,25 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "文中提到“被丁磊裁掉的外包”，隐含丁磊为网易决策者/创始人",
-      "weight": 1,
+      "weight": 2,
       "strength": 5,
-      "effective_weight": 6,
-      "article_count": 1,
+      "effective_weight": 12,
+      "article_count": 2,
       "evidence_articles": [
-        "116"
+        "116",
+        "163"
       ],
       "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "丁磊是网易创始人（文中称丁老板）",
+          "weight": 1
+        },
         {
           "article_id": "116",
           "title": "民办大模型MiniMax努力专升本",

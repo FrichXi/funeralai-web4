@@ -4,8 +4,8 @@
     "name": "字节跳动",
     "type": "company",
     "description": "中国互联网科技公司，开发了抖音、即梦等产品，文中探讨了其通过AI视频模型实现社交的布局。",
-    "mention_count": 220,
-    "article_count": 43,
+    "mention_count": 221,
+    "article_count": 44,
     "aliases": [
       "ByteDance",
       "大厂",
@@ -31,6 +31,7 @@
       "Agent",
       "GUI路线",
       "LP",
+      "世界模型",
       "云计算",
       "互联网公司",
       "互联网大厂",
@@ -53,8 +54,8 @@
       "视频生成",
       "语音模型"
     ],
-    "references": 43,
-    "source_article_count": 43,
+    "references": 44,
+    "source_article_count": 44,
     "source_articles": [
       {
         "article_id": "040",
@@ -291,6 +292,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "159",
         "title": "阶跃手机是投降派",
         "date": "2026-10-21",
@@ -445,7 +455,7 @@
       }
     ],
     "degree": 67,
-    "composite_weight": 0.8713
+    "composite_weight": 0.8714
   },
   "links": [
     {
@@ -1073,10 +1083,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动研发了Seedance视频生成大模型。",
-      "weight": 7,
+      "weight": 8,
       "strength": 4,
-      "effective_weight": 35,
-      "article_count": 7,
+      "effective_weight": 40,
+      "article_count": 8,
       "evidence_articles": [
         "062",
         "063",
@@ -1084,9 +1094,20 @@
         "078",
         "106",
         "132",
-        "156"
+        "156",
+        "163"
       ],
       "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "Seedance是字节跳动旗下的视频模型",
+          "weight": 1
+        },
         {
           "article_id": "156",
           "title": "RSI神似狗吃屎",
@@ -2777,7 +2798,7 @@
       "target": "字节跳动",
       "score": 0.8039,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 6 个邻居",
+      "reason": "共同出现于 10 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
         "040",
         "065",

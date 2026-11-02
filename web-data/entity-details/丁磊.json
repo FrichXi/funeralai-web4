@@ -3,16 +3,27 @@
     "id": "丁磊",
     "name": "丁磊",
     "type": "person",
-    "description": "网易创始人，文中提及裁掉外包",
-    "mention_count": 1,
-    "article_count": 1,
-    "aliases": [],
+    "description": "网易创始人，正在推动外包裁撤和AI化",
+    "mention_count": 3,
+    "article_count": 2,
+    "aliases": [
+      "丁老板"
+    ],
     "tags": [
       "企业家"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 2
+      },
       {
         "article_id": "116",
         "title": "民办大模型MiniMax努力专升本",
@@ -24,7 +35,7 @@
       }
     ],
     "degree": 1,
-    "composite_weight": 0.0114
+    "composite_weight": 0.0224
   },
   "links": [
     {
@@ -33,14 +44,25 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "文中提到“被丁磊裁掉的外包”，隐含丁磊为网易决策者/创始人",
-      "weight": 1,
+      "weight": 2,
       "strength": 5,
-      "effective_weight": 6,
-      "article_count": 1,
+      "effective_weight": 12,
+      "article_count": 2,
       "evidence_articles": [
-        "116"
+        "116",
+        "163"
       ],
       "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "丁磊是网易创始人（文中称丁老板）",
+          "weight": 1
+        },
         {
           "article_id": "116",
           "title": "民办大模型MiniMax努力专升本",

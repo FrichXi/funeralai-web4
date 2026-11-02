@@ -1,0 +1,59 @@
+{
+  "node": {
+    "id": "gpt-astra",
+    "name": "GPT Astra",
+    "type": "product",
+    "description": "OpenAI推出的具备操控Blender进行3D建模能力的AI助手",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "3D",
+      "Agent"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0143
+  },
+  "links": [
+    {
+      "source": "blender",
+      "target": "gpt-astra",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "GPT Astra可以操控Blender进行3D建模",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "GPT Astra可以操控Blender进行3D建模",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

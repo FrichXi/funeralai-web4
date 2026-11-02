@@ -86,6 +86,7 @@
         "K2.7 Code",
         "K2.7-code",
         "K3",
+        "K3.1 Pro",
         "Kimi 2.7 code",
         "Kimi Code",
         "Kimi K2",
@@ -105,7 +106,7 @@
       "id": "wan",
       "name": "Wan",
       "type": "product",
-      "description": "开源视频模型，常被用于后训练",
+      "description": "视频生成模型，文中提及Tripo的世界模型疑似基于其后训练",
       "mention_count": 2,
       "aliases": [
         "万"
@@ -133,7 +134,7 @@
       "id": "meshy",
       "name": "Meshy",
       "type": "company",
-      "description": "AI 3D模型公司，转型世界模型并获得融资",
+      "description": "AI 3D生成公司，主打可打印3D模型生成，创始人曾尝试留美后回国创业",
       "mention_count": 1,
       "aliases": [],
       "tags": [
@@ -149,6 +150,7 @@
       "mention_count": 1,
       "aliases": [
         "Seedance 2.0",
+        "Seedance 2.5",
         "Seedance 35折",
         "Seedance API",
         "Seedance2.0"
@@ -161,11 +163,13 @@
       "id": "tripo",
       "name": "Tripo",
       "type": "company",
-      "description": "专门的3D生成模型/工具，被GPT-6调用以优化人物模型生成",
+      "description": "AI 3D生成公司，开发了Tripo3D产品，近期获得国资投资并计划港股上市",
       "mention_count": 1,
       "aliases": [
         "Tirpo",
-        "Tripo AI"
+        "Tripo AI",
+        "Tripo3D",
+        "VAST"
       ],
       "tags": [
         "3D模型",
@@ -185,13 +189,14 @@
       ]
     },
     {
-      "id": "影眸",
-      "name": "影眸",
+      "id": "影眸科技",
+      "name": "影眸科技",
       "type": "company",
-      "description": "AI 3D模型公司，转型世界模型并获得融资",
+      "description": "AI 3D生成公司，核心团队仍在读博，开发了Rodin/Hyper3D产品",
       "mention_count": 1,
       "aliases": [
-        "EYEMORE"
+        "EYEMORE",
+        "影眸"
       ],
       "tags": [
         "3D模型",
@@ -321,9 +326,9 @@
     },
     {
       "source_id": "tripo",
-      "target_id": "影眸",
+      "target_id": "影眸科技",
       "source": "Tripo",
-      "target": "影眸",
+      "target": "影眸科技",
       "relation_type": "compares_to",
       "label": "两者同属AI 3D模型公司转型世界模型并获得融资的案例",
       "weight": 1

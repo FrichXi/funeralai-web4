@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "群核科技",
+    "name": "群核科技",
+    "type": "company",
+    "description": "杭州四小龙之一，主营3D家装，市值不到7亿美金，被用来对比3D创业公司估值",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "3D家装",
+      "上市公司"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.02
+  },
+  "links": [
+    {
+      "source": "tripo",
+      "target": "群核科技",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章用群核科技的低市值来对比质疑3D创业公司的高估值",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "文章用群核科技的低市值来对比质疑3D创业公司的高估值",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "群核科技",
+      "target": "tripo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章用群核科技的低市值来对比质疑3D创业公司的高估值",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

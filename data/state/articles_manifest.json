@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-30T06:03:44Z",
+  "updatedAt": "2026-11-02T06:01:27Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -3241,6 +3241,26 @@
       "artifact_path": "data/extracted/162.json",
       "raw_path": "data/gemini_raw/162.json",
       "extracted_at": "2026-10-30T06:03:44Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "163": {
+      "article_id": "163",
+      "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+      "title": "AI 3D公司纯在底层互害",
+      "date": "2026-11-02",
+      "author": "沐秋",
+      "content_hash": "e51757bf6cbb32ca19de57e35b83bc55c180013315093df57c20576a15f3f311",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/163.json",
+      "raw_path": "data/gemini_raw/163.json",
+      "extracted_at": "2026-11-02T06:01:27Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",

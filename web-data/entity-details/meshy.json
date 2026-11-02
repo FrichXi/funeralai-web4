@@ -3,17 +3,29 @@
     "id": "meshy",
     "name": "Meshy",
     "type": "company",
-    "description": "AI 3D模型公司，转型世界模型并获得融资",
-    "mention_count": 1,
-    "article_count": 1,
+    "description": "AI 3D生成公司，主打可打印3D模型生成，创始人曾尝试留美后回国创业",
+    "mention_count": 22,
+    "article_count": 2,
     "aliases": [],
     "tags": [
+      "3D打印",
       "3D模型",
-      "世界模型"
+      "AI 3D",
+      "世界模型",
+      "游戏"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 21
+      },
       {
         "article_id": "152",
         "title": "世界模型是上不了桌的另开一桌",
@@ -24,8 +36,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 2,
-    "composite_weight": 0.019
+    "degree": 8,
+    "composite_weight": 0.1149
   },
   "links": [
     {
@@ -55,6 +67,32 @@
       ]
     },
     {
+      "source": "meshy",
+      "target": "vivix宇哥",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到Meshy进军多模态是'逮着我Vivix宇哥杀'，将Meshy的新业务与Vivix宇哥进行对标/比较",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "文中提到Meshy进军多模态是'逮着我Vivix宇哥杀'，将Meshy的新业务与Vivix宇哥进行对标/比较",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "tripo",
       "target": "meshy",
       "relation_type": "compares_to",
@@ -66,6 +104,110 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "vivix宇哥",
+      "target": "meshy",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到Meshy进军多模态是'逮着我Vivix宇哥杀'，将Meshy的新业务与Vivix宇哥进行对标/比较",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "meshy",
+      "target": "tripo",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Tripo与Meshy是直接竞品，Tripo在官网列出Meshy缺点进行攻击",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "Tripo与Meshy是直接竞品，Tripo在官网列出Meshy缺点进行攻击",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "tripo",
+      "target": "meshy",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Tripo与Meshy是直接竞品，Tripo在官网列出Meshy缺点进行攻击",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "meshy",
+      "target": "tripo",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "Meshy反击称Tripo只能生成原始网格，而自己提供可交付成品",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "Meshy反击称Tripo只能生成原始网格，而自己提供可交付成品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "影眸科技",
+      "target": "meshy",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "影眸评价Meshy速度快但细节质量不如Rodin",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "影眸评价Meshy速度快但细节质量不如Rodin",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": []

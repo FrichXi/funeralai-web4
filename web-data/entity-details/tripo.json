@@ -3,25 +3,38 @@
     "id": "tripo",
     "name": "Tripo",
     "type": "company",
-    "description": "专门的3D生成模型/工具，被GPT-6调用以优化人物模型生成",
-    "mention_count": 22,
-    "article_count": 6,
+    "description": "AI 3D生成公司，开发了Tripo3D产品，近期获得国资投资并计划港股上市",
+    "mention_count": 41,
+    "article_count": 7,
     "aliases": [
       "Tirpo",
-      "Tripo AI"
+      "Tripo AI",
+      "Tripo3D",
+      "VAST"
     ],
     "tags": [
       "3D模型",
       "3D游戏",
       "3D生成",
+      "AI 3D",
       "AI公司",
       "AI工具",
       "世界模型",
+      "港股",
       "赞助方"
     ],
-    "references": 6,
-    "source_article_count": 6,
+    "references": 7,
+    "source_article_count": 7,
     "source_articles": [
+      {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 19
+      },
       {
         "article_id": "115",
         "title": "网吧黑客松为西湖醋鱼平反",
@@ -77,8 +90,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 6,
-    "composite_weight": 0.0977
+    "degree": 16,
+    "composite_weight": 0.2104
   },
   "links": [
     {
@@ -147,6 +160,32 @@
       ]
     },
     {
+      "source": "tripo",
+      "target": "群核科技",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章用群核科技的低市值来对比质疑3D创业公司的高估值",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "文章用群核科技的低市值来对比质疑3D创业公司的高估值",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "影眸",
       "target": "tripo",
       "relation_type": "compares_to",
@@ -158,6 +197,175 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "群核科技",
+      "target": "tripo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章用群核科技的低市值来对比质疑3D创业公司的高估值",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "meshy",
+      "target": "tripo",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Tripo与Meshy是直接竞品，Tripo在官网列出Meshy缺点进行攻击",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "Tripo与Meshy是直接竞品，Tripo在官网列出Meshy缺点进行攻击",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "tripo",
+      "target": "meshy",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Tripo与Meshy是直接竞品，Tripo在官网列出Meshy缺点进行攻击",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "tripo",
+      "target": "影眸科技",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Tripo与影眸是竞品，Tripo列出了影眸产品的多个缺点",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "Tripo与影眸是竞品，Tripo列出了影眸产品的多个缺点",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "影眸科技",
+      "target": "tripo",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Tripo与影眸是竞品，Tripo列出了影眸产品的多个缺点",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "meshy",
+      "target": "tripo",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "Meshy反击称Tripo只能生成原始网格，而自己提供可交付成品",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "Meshy反击称Tripo只能生成原始网格，而自己提供可交付成品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "影眸科技",
+      "target": "tripo",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "影眸评价Tripo适合快速草模但对完美拓扑要求不高时使用",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "影眸评价Tripo适合快速草模但对完美拓扑要求不高时使用",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "tripo",
+      "target": "edenlive",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "VAST(Tripo)开发了EdenLive世界模型",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "VAST(Tripo)开发了EdenLive世界模型",
+          "weight": 1
+        }
+      ]
     },
     {
       "source": "vast",
@@ -186,6 +394,32 @@
       ]
     },
     {
+      "source": "kimi",
+      "target": "tripo",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Kimi work调用了Tripo的3D生成能力",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "Kimi work调用了Tripo的3D生成能力",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "monolith",
       "target": "tripo",
       "relation_type": "partners_with",
@@ -203,12 +437,13 @@
     {
       "source": "minimax",
       "target": "tripo",
-      "score": 0.4076,
+      "score": 0.4882,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 1 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 3 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
         "100",
-        "152"
+        "152",
+        "163"
       ],
       "status": "suggested"
     }

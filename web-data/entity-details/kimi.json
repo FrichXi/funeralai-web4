@@ -4,13 +4,14 @@
     "name": "Kimi",
     "type": "product",
     "description": "具有长上下文能力的大语言模型，文中被用作Claude Code的后端调用模型",
-    "mention_count": 231,
-    "article_count": 40,
+    "mention_count": 235,
+    "article_count": 41,
     "aliases": [
       "K2",
       "K2.7 Code",
       "K2.7-code",
       "K3",
+      "K3.1 Pro",
       "Kimi 2.7 code",
       "Kimi Code",
       "Kimi K2",
@@ -23,6 +24,7 @@
     ],
     "tags": [
       "2T参数",
+      "3D集成",
       "AI产品",
       "AI助手",
       "AI四小虎",
@@ -70,8 +72,8 @@
       "长文本处理",
       "高估值"
     ],
-    "references": 40,
-    "source_article_count": 40,
+    "references": 41,
+    "source_article_count": 41,
     "source_articles": [
       {
         "article_id": "134",
@@ -162,6 +164,15 @@
         "permalink": "/articles/110",
         "markdown_link": "articles/110_2026-06-24_葬爱咸鱼_葬AI基准测试更新：Seed 2.1 Pro急需摆脱平庸的重力.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 4
       },
       {
         "article_id": "116",
@@ -434,8 +445,8 @@
         "mention_count": 2
       }
     ],
-    "degree": 79,
-    "composite_weight": 0.9092
+    "degree": 80,
+    "composite_weight": 0.9239
   },
   "links": [
     {
@@ -1949,6 +1960,32 @@
       ]
     },
     {
+      "source": "kimi",
+      "target": "tripo",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Kimi work调用了Tripo的3D生成能力",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "Kimi work调用了Tripo的3D生成能力",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "美团龙珠",
       "target": "kimi",
       "relation_type": "invests_in",
@@ -2224,9 +2261,9 @@
     {
       "source": "chatgpt",
       "target": "kimi",
-      "score": 0.8281,
+      "score": 0.8781,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 8 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 8 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "030",
         "040",
@@ -2241,7 +2278,7 @@
       "target": "字节跳动",
       "score": 0.8039,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 6 个邻居",
+      "reason": "共同出现于 10 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
         "040",
         "065",
@@ -2268,7 +2305,7 @@
     {
       "source": "kimi",
       "target": "美团",
-      "score": 0.6733,
+      "score": 0.673,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -2283,9 +2320,9 @@
     {
       "source": "kimi",
       "target": "openai",
-      "score": 0.6161,
+      "score": 0.6661,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "005",
         "048",

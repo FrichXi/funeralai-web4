@@ -3,9 +3,9 @@
     "id": "wan",
     "name": "Wan",
     "type": "product",
-    "description": "开源视频模型，常被用于后训练",
-    "mention_count": 2,
-    "article_count": 1,
+    "description": "视频生成模型，文中提及Tripo的世界模型疑似基于其后训练",
+    "mention_count": 5,
+    "article_count": 2,
     "aliases": [
       "万"
     ],
@@ -13,9 +13,18 @@
       "开源",
       "视频模型"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 3
+      },
       {
         "article_id": "152",
         "title": "世界模型是上不了桌的另开一桌",
@@ -26,9 +35,49 @@
         "mention_count": 2
       }
     ],
-    "degree": 0,
-    "composite_weight": 0.0097
+    "degree": 2,
+    "composite_weight": 0.0348
   },
-  "links": [],
+  "links": [
+    {
+      "source": "minimax",
+      "target": "wan",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中讨论Tripo为何不后训练MiniMax H3而是后训练Wan，暗示两者在3D世界模型底座上的替代/比较关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "文中讨论Tripo为何不后训练MiniMax H3而是后训练Wan，暗示两者在3D世界模型底座上的替代/比较关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "wan",
+      "target": "minimax",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中讨论Tripo为何不后训练MiniMax H3而是后训练Wan，暗示两者在3D世界模型底座上的替代/比较关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
   "suggested_edges": []
 }

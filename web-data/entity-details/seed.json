@@ -73,7 +73,7 @@
       }
     ],
     "degree": 26,
-    "composite_weight": 0.278
+    "composite_weight": 0.2765
   },
   "links": [
     {
@@ -706,9 +706,9 @@
     {
       "source": "deepseek",
       "target": "seed",
-      "score": 0.52,
+      "score": 0.5699,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 1 篇文章；共享 6 个邻居",
+      "reason": "共同出现于 1 篇文章；共享 6 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "110"
       ],
@@ -717,30 +717,30 @@
     {
       "source": "codex",
       "target": "seed",
-      "score": 0.481,
+      "score": 0.5309,
       "suggested_relation_type": "compares_to",
-      "reason": "共享 6 个邻居",
+      "reason": "共享 6 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [],
+      "status": "suggested"
+    },
+    {
+      "source": "cherry-studio",
+      "target": "seed",
+      "score": 0.494,
+      "suggested_relation_type": "compares_to",
+      "reason": "共享 7 个邻居；处于同一讨论社区",
       "evidence_article_ids": [],
       "status": "suggested"
     },
     {
       "source": "seed",
       "target": "阶跃星辰",
-      "score": 0.4619,
+      "score": 0.4617,
       "suggested_relation_type": "related",
       "reason": "共同出现于 1 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "110"
       ],
-      "status": "suggested"
-    },
-    {
-      "source": "cherry-studio",
-      "target": "seed",
-      "score": 0.4442,
-      "suggested_relation_type": "compares_to",
-      "reason": "共享 7 个邻居",
-      "evidence_article_ids": [],
       "status": "suggested"
     }
   ]

@@ -4,8 +4,8 @@
     "name": "闫俊杰",
     "type": "person",
     "description": "MiniMax创始人，被称为“俊杰老师”、“剑眉星目闫俊杰”、“胖猫”",
-    "mention_count": 10,
-    "article_count": 5,
+    "mention_count": 11,
+    "article_count": 6,
     "aliases": [
       "俊杰老师",
       "剑眉星目闫俊杰",
@@ -14,10 +14,11 @@
     ],
     "tags": [
       "CEO",
-      "大模型"
+      "大模型",
+      "大模型创始人"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 6,
+    "source_article_count": 6,
     "source_articles": [
       {
         "article_id": "152",
@@ -36,6 +37,15 @@
         "permalink": "/articles/141",
         "markdown_link": "articles/141_2026-09-01_葬爱咸鱼_再爱MiniMax一次.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 1
       },
       {
         "article_id": "151",
@@ -66,7 +76,7 @@
       }
     ],
     "degree": 9,
-    "composite_weight": 0.0915
+    "composite_weight": 0.0991
   },
   "links": [
     {
@@ -153,17 +163,28 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "闫俊杰创立了MiniMax",
-      "weight": 4,
+      "weight": 5,
       "strength": 5,
-      "effective_weight": 24,
-      "article_count": 4,
+      "effective_weight": 30,
+      "article_count": 5,
       "evidence_articles": [
         "085",
         "141",
         "151",
-        "152"
+        "152",
+        "163"
       ],
       "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "闫俊杰是MiniMax的创始人（文中称闫神）",
+          "weight": 1
+        },
         {
           "article_id": "152",
           "title": "世界模型是上不了桌的另开一桌",
@@ -315,14 +336,15 @@
     {
       "source": "kimi",
       "target": "闫俊杰",
-      "score": 0.532,
+      "score": 0.5517,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "049",
         "085",
         "141",
-        "152"
+        "152",
+        "163"
       ],
       "status": "suggested"
     },

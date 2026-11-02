@@ -4,8 +4,8 @@
     "name": "MiniMax",
     "type": "company",
     "description": "国内头部大模型公司，开发了M3模型、海螺视频模型及Talkie/星野等C端产品",
-    "mention_count": 301,
-    "article_count": 34,
+    "mention_count": 302,
+    "article_count": 35,
     "aliases": [
       "MinMax",
       "Minimax"
@@ -42,8 +42,8 @@
       "视频生成",
       "视频生成模型"
     ],
-    "references": 34,
-    "source_article_count": 34,
+    "references": 35,
+    "source_article_count": 35,
     "source_articles": [
       {
         "article_id": "117",
@@ -280,6 +280,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "163",
+        "title": "AI 3D公司纯在底层互害",
+        "date": "2026-11-02",
+        "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "permalink": "/articles/163",
+        "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "159",
         "title": "阶跃手机是投降派",
         "date": "2026-10-21",
@@ -352,8 +361,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 54,
-    "composite_weight": 0.7779
+    "degree": 56,
+    "composite_weight": 0.7907
   },
   "links": [
     {
@@ -623,6 +632,32 @@
     },
     {
       "source": "minimax",
+      "target": "wan",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中讨论Tripo为何不后训练MiniMax H3而是后训练Wan，暗示两者在3D世界模型底座上的替代/比较关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "163"
+      ],
+      "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "文中讨论Tripo为何不后训练MiniMax H3而是后训练Wan，暗示两者在3D世界模型底座上的替代/比较关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "minimax",
       "target": "智谱ai",
       "relation_type": "compares_to",
       "type": "compares_to",
@@ -851,6 +886,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章建议MiniMax参考VAST做3D/世界模型",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "wan",
+      "target": "minimax",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中讨论Tripo为何不后训练MiniMax H3而是后训练Wan，暗示两者在3D世界模型底座上的替代/比较关系",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -1787,17 +1835,28 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "闫俊杰创立了MiniMax",
-      "weight": 4,
+      "weight": 5,
       "strength": 5,
-      "effective_weight": 24,
-      "article_count": 4,
+      "effective_weight": 30,
+      "article_count": 5,
       "evidence_articles": [
         "085",
         "141",
         "151",
-        "152"
+        "152",
+        "163"
       ],
       "evidences": [
+        {
+          "article_id": "163",
+          "title": "AI 3D公司纯在底层互害",
+          "permalink": "/articles/163",
+          "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "path": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
+          "date": "2026-11-02",
+          "label": "闫俊杰是MiniMax的创始人（文中称闫神）",
+          "weight": 1
+        },
         {
           "article_id": "152",
           "title": "世界模型是上不了桌的另开一桌",
@@ -1922,10 +1981,25 @@
   "suggested_edges": [
     {
       "source": "minimax",
+      "target": "小米",
+      "score": 0.6674,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "057",
+        "109",
+        "128",
+        "131",
+        "162"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "minimax",
       "target": "seedance",
       "score": 0.6486,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "099",
         "116",
@@ -1938,7 +2012,7 @@
     {
       "source": "anthropic",
       "target": "minimax",
-      "score": 0.6361,
+      "score": 0.6359,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 8 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -1952,23 +2026,8 @@
     },
     {
       "source": "minimax",
-      "target": "小米",
-      "score": 0.6174,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "057",
-        "109",
-        "128",
-        "131",
-        "162"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "minimax",
       "target": "豆包",
-      "score": 0.6163,
+      "score": 0.6161,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -1981,16 +2040,14 @@
     },
     {
       "source": "minimax",
-      "target": "杨植麟",
-      "score": 0.5926,
+      "target": "沐秋",
+      "score": 0.573,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 3 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
-        "004",
-        "049",
-        "085",
-        "103",
-        "109"
+        "122",
+        "131",
+        "162"
       ],
       "status": "suggested"
     }
