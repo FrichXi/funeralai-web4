@@ -88,7 +88,7 @@
       "id": "rodin",
       "name": "Rodin",
       "type": "product",
-      "description": "影眸科技开发的AI 3D生成产品，也称Hyper3D Rodin",
+      "description": "AI 3D生成工具（HyperHuman旗下），文中作为Tripo的竞品提及",
       "mention_count": 3,
       "aliases": [
         "Hyper3D Rodin"
@@ -101,9 +101,10 @@
       "id": "wan",
       "name": "Wan",
       "type": "product",
-      "description": "视频生成模型，文中提及Tripo的世界模型疑似基于其后训练",
+      "description": "视频生成模型，被VAST用于Project Eden的后训练基座",
       "mention_count": 3,
       "aliases": [
+        "Wan2.1",
         "万"
       ],
       "tags": [
@@ -186,17 +187,6 @@
       ]
     },
     {
-      "id": "edenlive",
-      "name": "EdenLive",
-      "type": "product",
-      "description": "VAST(Tripo)推出的世界模型产品",
-      "mention_count": 1,
-      "aliases": [],
-      "tags": [
-        "世界模型"
-      ]
-    },
-    {
       "id": "gpt-astra",
       "name": "GPT Astra",
       "type": "product",
@@ -220,6 +210,20 @@
       ],
       "tags": [
         "大模型"
+      ]
+    },
+    {
+      "id": "project-eden",
+      "name": "Project Eden",
+      "type": "product",
+      "description": "VAST发布的世界模型项目，包含EdenLive实时生成功能",
+      "mention_count": 1,
+      "aliases": [
+        "Eden",
+        "EdenLive"
+      ],
+      "tags": [
+        "世界模型"
       ]
     },
     {
@@ -406,9 +410,9 @@
     },
     {
       "source_id": "tripo",
-      "target_id": "edenlive",
+      "target_id": "project-eden",
       "source": "Tripo",
-      "target": "EdenLive",
+      "target": "Project Eden",
       "relation_type": "develops",
       "label": "VAST(Tripo)开发了EdenLive世界模型",
       "weight": 1

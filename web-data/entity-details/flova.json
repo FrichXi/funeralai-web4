@@ -4,8 +4,8 @@
     "name": "Flova",
     "type": "product",
     "description": "集成了多模态大模型能力的AI视频生成工具，被作者比喻为“AI剪映宝宝”",
-    "mention_count": 52,
-    "article_count": 5,
+    "mention_count": 53,
+    "article_count": 6,
     "aliases": [
       "AI剪映宝宝"
     ],
@@ -18,8 +18,8 @@
       "视频Agent",
       "视频agent"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 6,
+    "source_article_count": 6,
     "source_articles": [
       {
         "article_id": "052",
@@ -49,6 +49,15 @@
         "mention_count": 3
       },
       {
+        "article_id": "165",
+        "title": "偷LibTV算力被判三年",
+        "date": "2026-11-03",
+        "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+        "permalink": "/articles/165",
+        "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "136",
         "title": "AI应用骗钱，哦不融资指南",
         "date": "2026-08-23",
@@ -67,8 +76,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 24,
-    "composite_weight": 0.1995
+    "degree": 26,
+    "composite_weight": 0.2188
   },
   "links": [
     {
@@ -188,6 +197,32 @@
     },
     {
       "source": "flova",
+      "target": "libtv",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "LibTV与Flova在视频Agent领域存在价格竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "165"
+      ],
+      "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "LibTV与Flova在视频Agent领域存在价格竞争关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "flova",
       "target": "medeo",
       "relation_type": "competes_with",
       "type": "competes_with",
@@ -274,6 +309,19 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "libtv",
+      "target": "flova",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "LibTV与Flova在视频Agent领域存在价格竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
     },
     {
       "source": "medeo",
@@ -631,7 +679,7 @@
     {
       "source": "flova",
       "target": "字节跳动",
-      "score": 0.9553,
+      "score": 0.9552,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 7 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -644,24 +692,36 @@
       "status": "suggested"
     },
     {
-      "source": "crepal",
-      "target": "flova",
-      "score": 0.4675,
+      "source": "flova",
+      "target": "即梦",
+      "score": 0.4907,
       "suggested_relation_type": "compares_to",
-      "reason": "共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [],
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "078",
+        "119",
+        "165"
+      ],
       "status": "suggested"
     },
     {
       "source": "flova",
-      "target": "即梦",
-      "score": 0.421,
+      "target": "lovart",
+      "score": 0.4705,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 1 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "078",
-        "119"
+        "165"
       ],
+      "status": "suggested"
+    },
+    {
+      "source": "crepal",
+      "target": "flova",
+      "score": 0.4176,
+      "suggested_relation_type": "compares_to",
+      "reason": "共享 3 个邻居",
+      "evidence_article_ids": [],
       "status": "suggested"
     }
   ]

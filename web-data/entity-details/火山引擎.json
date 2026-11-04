@@ -4,8 +4,8 @@
     "name": "火山引擎",
     "type": "company",
     "description": "字节跳动旗下的云服务平台，接管了扣子团队并开源了Coze Studio。",
-    "mention_count": 18,
-    "article_count": 7,
+    "mention_count": 20,
+    "article_count": 8,
     "aliases": [
       "火山"
     ],
@@ -15,10 +15,11 @@
       "To B",
       "云平台",
       "云服务",
-      "算力平台"
+      "算力平台",
+      "算力提供商"
     ],
-    "references": 7,
-    "source_article_count": 7,
+    "references": 8,
+    "source_article_count": 8,
     "source_articles": [
       {
         "article_id": "065",
@@ -37,6 +38,15 @@
         "permalink": "/articles/106",
         "markdown_link": "articles/106_2026-06-18_沐秋_我来给LibTV道喜了.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "165",
+        "title": "偷LibTV算力被判三年",
+        "date": "2026-11-03",
+        "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+        "permalink": "/articles/165",
+        "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+        "mention_count": 2
       },
       {
         "article_id": "110",
@@ -84,8 +94,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 13,
-    "composite_weight": 0.1103
+    "degree": 15,
+    "composite_weight": 0.1327
   },
   "links": [
     {
@@ -384,15 +394,67 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "演语科技",
+      "target": "火山引擎",
+      "relation_type": "partners_with",
+      "type": "partners_with",
+      "label": "演语科技使用火山引擎的接口和算力服务",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "165"
+      ],
+      "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "演语科技使用火山引擎的接口和算力服务",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "谭待",
+      "target": "火山引擎",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "谭待是火山引擎的老板/负责人",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "165"
+      ],
+      "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "谭待是火山引擎的老板/负责人",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": [
     {
       "source": "火山引擎",
       "target": "豆包",
-      "score": 0.5409,
+      "score": 0.5909,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "040",
         "057",
@@ -403,21 +465,34 @@
       "status": "suggested"
     },
     {
-      "source": "火山引擎",
-      "target": "腾讯",
-      "score": 0.4572,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "source": "lovart",
+      "target": "火山引擎",
+      "score": 0.4594,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "071",
-        "106"
+        "040",
+        "106",
+        "165"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "扣子",
+      "target": "火山引擎",
+      "score": 0.4365,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "017",
+        "071"
       ],
       "status": "suggested"
     },
     {
       "source": "kimi",
       "target": "火山引擎",
-      "score": 0.412,
+      "score": 0.4121,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -425,6 +500,18 @@
         "057",
         "065",
         "110"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "火山引擎",
+      "target": "腾讯",
+      "score": 0.407,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 2 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "071",
+        "106"
       ],
       "status": "suggested"
     }

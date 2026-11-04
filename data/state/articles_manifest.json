@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-02T06:01:27Z",
+  "updatedAt": "2026-11-04T06:06:10Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -3261,6 +3261,46 @@
       "artifact_path": "data/extracted/163.json",
       "raw_path": "data/gemini_raw/163.json",
       "extracted_at": "2026-11-02T06:01:27Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "164": {
+      "article_id": "164",
+      "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+      "title": "Tripo最会打小人",
+      "date": "2026-11-03",
+      "author": "骡子马",
+      "content_hash": "0599247f7968b013ea6f960074241beaa42f368b9accca25140347858bd2af62",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/164.json",
+      "raw_path": "data/gemini_raw/164.json",
+      "extracted_at": "2026-11-04T06:06:10Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "165": {
+      "article_id": "165",
+      "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+      "title": "偷LibTV算力被判三年",
+      "date": "2026-11-03",
+      "author": "沐秋",
+      "content_hash": "4a9ccb1050fbb28759180a4c4e5153e9b1b988e8aa117479eea9b090f3ae2ccd",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/165.json",
+      "raw_path": "data/gemini_raw/165.json",
+      "extracted_at": "2026-11-04T06:06:02Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",

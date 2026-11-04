@@ -4,15 +4,16 @@
     "name": "小云雀",
     "type": "product",
     "description": "字节旗下的AI工具，允许用户直接复制粘贴抖音爆款链接作为生成素材。",
-    "mention_count": 5,
-    "article_count": 4,
+    "mention_count": 6,
+    "article_count": 5,
     "aliases": [],
     "tags": [
       "AI应用",
-      "AI音频/视频"
+      "AI音频/视频",
+      "视频Agent"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
       {
         "article_id": "132",
@@ -22,6 +23,15 @@
         "permalink": "/articles/132",
         "markdown_link": "articles/132_2026-08-12_骡子马_Seedance 2.5自绝于网民.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "165",
+        "title": "偷LibTV算力被判三年",
+        "date": "2026-11-03",
+        "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+        "permalink": "/articles/165",
+        "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+        "mention_count": 1
       },
       {
         "article_id": "151",
@@ -52,7 +62,7 @@
       }
     ],
     "degree": 4,
-    "composite_weight": 0.0444
+    "composite_weight": 0.0528
   },
   "links": [
     {
@@ -61,14 +71,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中评论“LibTV干...小云雀...指日可待”，表明两者存在竞争关系",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "151"
+        "151",
+        "165"
       ],
       "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "LibTV与小云雀在视频Agent领域存在价格竞争关系",
+          "weight": 1
+        },
         {
           "article_id": "151",
           "title": "冕神信仰公开课来了",
@@ -162,21 +183,22 @@
     {
       "source": "即梦",
       "target": "小云雀",
-      "score": 0.5508,
+      "score": 0.6206,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "063",
         "132",
-        "151"
+        "151",
+        "165"
       ],
       "status": "suggested"
     },
     {
       "source": "剪映",
       "target": "小云雀",
-      "score": 0.4808,
+      "score": 0.4806,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -189,7 +211,7 @@
     {
       "source": "小云雀",
       "target": "抖音",
-      "score": 0.4808,
+      "score": 0.4806,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

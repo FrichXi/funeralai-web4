@@ -3,17 +3,27 @@
     "id": "vast",
     "name": "VAST",
     "type": "company",
-    "description": "3D大模型/世界模型公司，被建议MiniMax参考",
-    "mention_count": 5,
-    "article_count": 3,
+    "description": "Tripo的母公司，近期发布世界模型Project Eden",
+    "mention_count": 12,
+    "article_count": 4,
     "aliases": [],
     "tags": [
       "3D生成",
+      "AI 3D",
       "世界模型"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
+      {
+        "article_id": "164",
+        "title": "Tripo最会打小人",
+        "date": "2026-11-03",
+        "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+        "permalink": "/articles/164",
+        "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+        "mention_count": 7
+      },
       {
         "article_id": "117",
         "title": "我来给MiniMax道歉了",
@@ -42,8 +52,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 3,
-    "composite_weight": 0.0367
+    "degree": 4,
+    "composite_weight": 0.0666
   },
   "links": [
     {
@@ -52,15 +62,26 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章建议MiniMax参考VAST做3D/世界模型",
-      "weight": 2,
+      "weight": 3,
       "strength": 2,
-      "effective_weight": 6,
-      "article_count": 2,
+      "effective_weight": 9,
+      "article_count": 3,
       "evidence_articles": [
         "116",
-        "117"
+        "117",
+        "164"
       ],
       "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "文中将VAST的世界模型进度与MiniMax H3进行对比，认为VAST版本落后",
+          "weight": 1
+        },
         {
           "article_id": "117",
           "title": "我来给MiniMax道歉了",
@@ -98,18 +119,55 @@
     },
     {
       "source": "vast",
-      "target": "tripo",
+      "target": "project-eden",
       "relation_type": "develops",
       "type": "develops",
-      "label": "文章在文末鸣谢中以“Tripo AI (VAST)”的形式表明了VAST是Tripo的母公司/开发公司",
+      "label": "VAST发布了世界模型Project Eden",
       "weight": 1,
       "strength": 4,
       "effective_weight": 5,
       "article_count": 1,
       "evidence_articles": [
-        "107"
+        "164"
       ],
       "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "VAST发布了世界模型Project Eden",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "vast",
+      "target": "tripo",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "文章在文末鸣谢中以“Tripo AI (VAST)”的形式表明了VAST是Tripo的母公司/开发公司",
+      "weight": 2,
+      "strength": 4,
+      "effective_weight": 10,
+      "article_count": 2,
+      "evidence_articles": [
+        "107",
+        "164"
+      ],
+      "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "VAST是Tripo的母公司，开发了Tripo产品",
+          "weight": 1
+        },
         {
           "article_id": "107",
           "title": "网吧黑客松将于杭州风光大办",

@@ -1,0 +1,221 @@
+{
+  "article": {
+    "id": "165",
+    "title": "偷LibTV算力被判三年",
+    "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+    "date": "2026-11-03",
+    "author": "沐秋",
+    "content_hash": "4a9ccb1050fbb28759180a4c4e5153e9b1b988e8aa117479eea9b090f3ae2ccd"
+  },
+  "entities": [
+    {
+      "id": "libtv",
+      "name": "LibTV",
+      "type": "product",
+      "description": "演语科技旗下的大模型聚合平台，提供AI绘图和视频生成服务",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "视频Agent",
+        "中转站"
+      ]
+    },
+    {
+      "id": "演语科技",
+      "name": "演语科技",
+      "type": "company",
+      "description": "运营LibTV和Lovart大模型聚合平台的人工智能企业",
+      "mention_count": 5,
+      "aliases": [],
+      "tags": [
+        "AI平台",
+        "API聚合"
+      ]
+    },
+    {
+      "id": "lovart",
+      "name": "Lovart",
+      "type": "product",
+      "description": "演语科技旗下的大模型聚合平台",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": [
+        "中转站"
+      ]
+    },
+    {
+      "id": "seedance",
+      "name": "Seedance",
+      "type": "product",
+      "description": "被演语科技调用的视频生成模型/API服务",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": [
+        "视频生成模型"
+      ]
+    },
+    {
+      "id": "火山引擎",
+      "name": "火山引擎",
+      "type": "company",
+      "description": "为演语科技提供底层算力接口和Seedance API的云服务商",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "云服务",
+        "算力提供商"
+      ]
+    },
+    {
+      "id": "flova",
+      "name": "Flova",
+      "type": "product",
+      "description": "文中提及的视频Agent产品，作为价格战竞争对手",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "视频Agent"
+      ]
+    },
+    {
+      "id": "oiioii",
+      "name": "OiiOii",
+      "type": "product",
+      "description": "文中提及的视频Agent产品，作为价格战竞争对手",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "视频Agent"
+      ]
+    },
+    {
+      "id": "即梦",
+      "name": "即梦",
+      "type": "product",
+      "description": "文中提及的视频Agent产品，作为价格战竞争对手",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "视频Agent"
+      ]
+    },
+    {
+      "id": "小云雀",
+      "name": "小云雀",
+      "type": "product",
+      "description": "文中提及的视频Agent产品，作为价格战竞争对手",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "视频Agent"
+      ]
+    },
+    {
+      "id": "谭待",
+      "name": "谭待",
+      "type": "person",
+      "description": "火山引擎负责人",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "高管"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Flova",
+      "target": "LibTV",
+      "relation_type": "competes_with",
+      "label": "LibTV与Flova在视频Agent领域存在价格竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "LibTV",
+      "target": "OiiOii",
+      "relation_type": "competes_with",
+      "label": "LibTV与OiiOii在视频Agent领域存在价格竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "LibTV",
+      "target": "即梦",
+      "relation_type": "competes_with",
+      "label": "LibTV与即梦在视频Agent领域存在价格竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "LibTV",
+      "target": "小云雀",
+      "relation_type": "competes_with",
+      "label": "LibTV与小云雀在视频Agent领域存在价格竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "演语科技",
+      "target": "LibTV",
+      "relation_type": "develops",
+      "label": "演语科技运营LibTV平台",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "演语科技",
+      "target": "Lovart",
+      "relation_type": "develops",
+      "label": "演语科技运营Lovart平台",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "LibTV",
+      "target": "Seedance",
+      "relation_type": "integrates_with",
+      "label": "LibTV调用Seedance API进行视频生成",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "演语科技",
+      "target": "火山引擎",
+      "relation_type": "partners_with",
+      "label": "演语科技使用火山引擎的接口和算力服务",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "谭待",
+      "target": "火山引擎",
+      "relation_type": "works_at",
+      "label": "谭待是火山引擎的老板/负责人",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 10,
+    "relationship_count": 9,
+    "pruned_entities": [
+      {
+        "name": "MiniMax",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

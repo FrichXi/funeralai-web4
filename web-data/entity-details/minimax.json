@@ -4,8 +4,8 @@
     "name": "MiniMax",
     "type": "company",
     "description": "国内头部大模型公司，开发了M3模型、海螺视频模型及Talkie/星野等C端产品",
-    "mention_count": 302,
-    "article_count": 35,
+    "mention_count": 304,
+    "article_count": 36,
     "aliases": [
       "MinMax",
       "Minimax"
@@ -42,8 +42,8 @@
       "视频生成",
       "视频生成模型"
     ],
-    "references": 35,
-    "source_article_count": 35,
+    "references": 36,
+    "source_article_count": 36,
     "source_articles": [
       {
         "article_id": "117",
@@ -235,6 +235,15 @@
         "mention_count": 3
       },
       {
+        "article_id": "164",
+        "title": "Tripo最会打小人",
+        "date": "2026-11-03",
+        "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+        "permalink": "/articles/164",
+        "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "103",
         "title": "Kimi看天讨饭吃",
         "date": "2026-06-10",
@@ -362,7 +371,7 @@
       }
     ],
     "degree": 56,
-    "composite_weight": 0.7907
+    "composite_weight": 0.7966
   },
   "links": [
     {
@@ -599,15 +608,26 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章建议MiniMax参考VAST做3D/世界模型",
-      "weight": 2,
+      "weight": 3,
       "strength": 2,
-      "effective_weight": 6,
-      "article_count": 2,
+      "effective_weight": 9,
+      "article_count": 3,
       "evidence_articles": [
         "116",
-        "117"
+        "117",
+        "164"
       ],
       "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "文中将VAST的世界模型进度与MiniMax H3进行对比，认为VAST版本落后",
+          "weight": 1
+        },
         {
           "article_id": "117",
           "title": "我来给MiniMax道歉了",
@@ -1981,23 +2001,8 @@
   "suggested_edges": [
     {
       "source": "minimax",
-      "target": "小米",
-      "score": 0.6674,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "057",
-        "109",
-        "128",
-        "131",
-        "162"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "minimax",
       "target": "seedance",
-      "score": 0.6486,
+      "score": 0.6487,
       "suggested_relation_type": "related",
       "reason": "共同出现于 6 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -2012,7 +2017,7 @@
     {
       "source": "anthropic",
       "target": "minimax",
-      "score": 0.6359,
+      "score": 0.636,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 8 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -2026,8 +2031,23 @@
     },
     {
       "source": "minimax",
+      "target": "小米",
+      "score": 0.6175,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "057",
+        "109",
+        "128",
+        "131",
+        "162"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "minimax",
       "target": "豆包",
-      "score": 0.6161,
+      "score": 0.6162,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2040,14 +2060,16 @@
     },
     {
       "source": "minimax",
-      "target": "沐秋",
-      "score": 0.573,
+      "target": "杨植麟",
+      "score": 0.5925,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 3 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "122",
-        "131",
-        "162"
+        "004",
+        "049",
+        "085",
+        "103",
+        "109"
       ],
       "status": "suggested"
     }

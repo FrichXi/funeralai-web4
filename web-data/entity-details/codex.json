@@ -233,7 +233,7 @@
       }
     ],
     "degree": 39,
-    "composite_weight": 0.3867
+    "composite_weight": 0.3854
   },
   "links": [
     {
@@ -1115,7 +1115,7 @@
     {
       "source": "codex",
       "target": "qwen",
-      "score": 0.7782,
+      "score": 0.7783,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1130,7 +1130,7 @@
     {
       "source": "anthropic",
       "target": "codex",
-      "score": 0.7299,
+      "score": 0.73,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1145,7 +1145,7 @@
     {
       "source": "cherry-studio",
       "target": "codex",
-      "score": 0.7082,
+      "score": 0.7083,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1157,30 +1157,30 @@
       "status": "suggested"
     },
     {
-      "source": "codex",
-      "target": "deepseek",
-      "score": 0.6616,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "088",
-        "103",
-        "105",
-        "109",
-        "136"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "bloome",
       "target": "codex",
-      "score": 0.6128,
+      "score": 0.6129,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "089",
         "090",
         "120"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "codex",
+      "target": "deepseek",
+      "score": 0.6117,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
+      "evidence_article_ids": [
+        "088",
+        "103",
+        "105",
+        "109",
+        "136"
       ],
       "status": "suggested"
     }

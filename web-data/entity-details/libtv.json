@@ -4,8 +4,8 @@
     "name": "LibTV",
     "type": "product",
     "description": "AI短剧/视频平台，是Seedance的大客户，也是MiniMax复刻的对象",
-    "mention_count": 94,
-    "article_count": 16,
+    "mention_count": 105,
+    "article_count": 17,
     "aliases": [
       "Liblib",
       "Libtv",
@@ -20,6 +20,7 @@
       "Agentic Generation",
       "KA客户",
       "TV形态",
+      "中转站",
       "开源",
       "短剧",
       "致敬",
@@ -31,8 +32,8 @@
       "视频生成",
       "超长视频"
     ],
-    "references": 16,
-    "source_article_count": 16,
+    "references": 17,
+    "source_article_count": 17,
     "source_articles": [
       {
         "article_id": "106",
@@ -60,6 +61,15 @@
         "permalink": "/articles/119",
         "markdown_link": "articles/119_2026-07-14_沐秋_视频Agent进入大致敬时代.md",
         "mention_count": 12
+      },
+      {
+        "article_id": "165",
+        "title": "偷LibTV算力被判三年",
+        "date": "2026-11-03",
+        "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+        "permalink": "/articles/165",
+        "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+        "mention_count": 11
       },
       {
         "article_id": "136",
@@ -179,8 +189,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 52,
-    "composite_weight": 0.511
+    "degree": 55,
+    "composite_weight": 0.5607
   },
   "links": [
     {
@@ -518,6 +528,45 @@
       "evidences": []
     },
     {
+      "source": "flova",
+      "target": "libtv",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "LibTV与Flova在视频Agent领域存在价格竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "165"
+      ],
+      "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "LibTV与Flova在视频Agent领域存在价格竞争关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "libtv",
+      "target": "flova",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "LibTV与Flova在视频Agent领域存在价格竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "libtv",
       "target": "minimax-hub",
       "relation_type": "competes_with",
@@ -549,14 +598,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为竞争首批接入底层模型的视频agent赛道产品",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "078"
+        "078",
+        "165"
       ],
       "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "LibTV与OiiOii在视频Agent领域存在价格竞争关系",
+          "weight": 1
+        },
         {
           "article_id": "078",
           "title": "Flova和TapNow背对背拥抱",
@@ -653,15 +713,26 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中对比两者接入Seedance模型的速度与价格，存在直接业务竞争",
-      "weight": 2,
+      "weight": 3,
       "strength": 3,
-      "effective_weight": 8,
-      "article_count": 2,
+      "effective_weight": 12,
+      "article_count": 3,
       "evidence_articles": [
         "119",
-        "151"
+        "151",
+        "165"
       ],
       "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "LibTV与即梦在视频Agent领域存在价格竞争关系",
+          "weight": 1
+        },
         {
           "article_id": "151",
           "title": "冕神信仰公开课来了",
@@ -690,14 +761,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中评论“LibTV干...小云雀...指日可待”，表明两者存在竞争关系",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "151"
+        "151",
+        "165"
       ],
       "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "LibTV与小云雀在视频Agent领域存在价格竞争关系",
+          "weight": 1
+        },
         {
           "article_id": "151",
           "title": "冕神信仰公开课来了",
@@ -1008,6 +1090,32 @@
       ]
     },
     {
+      "source": "演语科技",
+      "target": "libtv",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "演语科技运营LibTV平台",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "165"
+      ],
+      "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "演语科技运营LibTV平台",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "陈冕",
       "target": "libtv",
       "relation_type": "founder_of",
@@ -1113,17 +1221,28 @@
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "Libtv接入了Seedance大模型",
-      "weight": 4,
+      "weight": 5,
       "strength": 2,
-      "effective_weight": 12,
-      "article_count": 4,
+      "effective_weight": 15,
+      "article_count": 5,
       "evidence_articles": [
         "078",
         "099",
         "106",
-        "136"
+        "136",
+        "165"
       ],
       "evidences": [
+        {
+          "article_id": "165",
+          "title": "偷LibTV算力被判三年",
+          "permalink": "/articles/165",
+          "markdown_link": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "path": "articles/165_2026-11-03_沐秋_偷LibTV算力被判三年.md",
+          "date": "2026-11-03",
+          "label": "LibTV调用Seedance API进行视频生成",
+          "weight": 1
+        },
         {
           "article_id": "136",
           "title": "AI应用骗钱，哦不融资指南",
@@ -1431,7 +1550,7 @@
     {
       "source": "libtv",
       "target": "manus",
-      "score": 0.5764,
+      "score": 0.5758,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -1444,7 +1563,7 @@
     {
       "source": "libtv",
       "target": "minimax",
-      "score": 0.5654,
+      "score": 0.5655,
       "suggested_relation_type": "related",
       "reason": "共同出现于 9 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -1459,7 +1578,7 @@
     {
       "source": "kimi",
       "target": "libtv",
-      "score": 0.5409,
+      "score": 0.541,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 6 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -1489,7 +1608,7 @@
     {
       "source": "libtv",
       "target": "智谱ai",
-      "score": 0.4941,
+      "score": 0.4942,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 2 个邻居",
       "evidence_article_ids": [

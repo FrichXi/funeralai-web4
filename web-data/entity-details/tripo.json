@@ -4,8 +4,8 @@
     "name": "Tripo",
     "type": "company",
     "description": "AI 3D生成公司，开发了Tripo3D产品，近期获得国资投资并计划港股上市",
-    "mention_count": 41,
-    "article_count": 7,
+    "mention_count": 88,
+    "article_count": 8,
     "aliases": [
       "Tirpo",
       "Tripo AI",
@@ -23,9 +23,18 @@
       "港股",
       "赞助方"
     ],
-    "references": 7,
-    "source_article_count": 7,
+    "references": 8,
+    "source_article_count": 8,
     "source_articles": [
+      {
+        "article_id": "164",
+        "title": "Tripo最会打小人",
+        "date": "2026-11-03",
+        "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+        "permalink": "/articles/164",
+        "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+        "mention_count": 47
+      },
       {
         "article_id": "163",
         "title": "AI 3D公司纯在底层互害",
@@ -90,8 +99,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 16,
-    "composite_weight": 0.2104
+    "degree": 23,
+    "composite_weight": 0.3209
   },
   "links": [
     {
@@ -121,11 +130,50 @@
       ]
     },
     {
+      "source": "muse",
+      "target": "tripo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Tripo的人工修复模型服务与Muse的人工客服功能进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "164"
+      ],
+      "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "文中将Tripo的人工修复模型服务与Muse的人工客服功能进行类比",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "tripo",
       "target": "meshy",
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "两者同属AI 3D模型公司转型世界模型并获得融资的案例",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "tripo",
+      "target": "muse",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Tripo的人工修复模型服务与Muse的人工客服功能进行类比",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -217,14 +265,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "Tripo与Meshy是直接竞品，Tripo在官网列出Meshy缺点进行攻击",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "163"
+        "163",
+        "164"
       ],
       "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "两者均为AI 3D生成领域的竞争产品",
+          "weight": 1
+        },
         {
           "article_id": "163",
           "title": "AI 3D公司纯在底层互害",
@@ -238,11 +297,50 @@
       ]
     },
     {
+      "source": "rodin",
+      "target": "tripo",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者均为AI 3D生成领域的竞争产品",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "164"
+      ],
+      "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "两者均为AI 3D生成领域的竞争产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "tripo",
       "target": "meshy",
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "Tripo与Meshy是直接竞品，Tripo在官网列出Meshy缺点进行攻击",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "tripo",
+      "target": "rodin",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者均为AI 3D生成领域的竞争产品",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -373,14 +471,25 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "文章在文末鸣谢中以“Tripo AI (VAST)”的形式表明了VAST是Tripo的母公司/开发公司",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "107"
+        "107",
+        "164"
       ],
       "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "VAST是Tripo的母公司，开发了Tripo产品",
+          "weight": 1
+        },
         {
           "article_id": "107",
           "title": "网吧黑客松将于杭州风光大办",
@@ -420,6 +529,32 @@
       ]
     },
     {
+      "source": "project-eden",
+      "target": "tripo",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Project Eden使用了在Tripo积累的3D模型能力",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "164"
+      ],
+      "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "Project Eden使用了在Tripo积累的3D模型能力",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "monolith",
       "target": "tripo",
       "relation_type": "partners_with",
@@ -431,19 +566,72 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "tripo",
+      "target": "燕云十六声",
+      "relation_type": "partners_with",
+      "type": "partners_with",
+      "label": "Tripo曾与燕云十六声进行过联动合作",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "164"
+      ],
+      "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "Tripo曾与燕云十六声进行过联动合作",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "tripo",
+      "target": "蛋仔派对",
+      "relation_type": "partners_with",
+      "type": "partners_with",
+      "label": "Tripo曾与蛋仔派对进行过联动合作",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "164"
+      ],
+      "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "Tripo曾与蛋仔派对进行过联动合作",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": [
     {
       "source": "minimax",
       "target": "tripo",
-      "score": 0.4882,
+      "score": 0.5065,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
         "100",
         "152",
-        "163"
+        "163",
+        "164"
       ],
       "status": "suggested"
     }

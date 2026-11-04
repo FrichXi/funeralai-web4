@@ -1,0 +1,114 @@
+{
+  "node": {
+    "id": "project-eden",
+    "name": "Project Eden",
+    "type": "product",
+    "description": "VAST发布的世界模型项目，包含EdenLive实时生成功能",
+    "mention_count": 4,
+    "article_count": 1,
+    "aliases": [
+      "Eden",
+      "EdenLive"
+    ],
+    "tags": [
+      "世界模型",
+      "实时生成"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "164",
+        "title": "Tripo最会打小人",
+        "date": "2026-11-03",
+        "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+        "permalink": "/articles/164",
+        "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+        "mention_count": 4
+      }
+    ],
+    "degree": 3,
+    "composite_weight": 0.0336
+  },
+  "links": [
+    {
+      "source": "vast",
+      "target": "project-eden",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "VAST发布了世界模型Project Eden",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "164"
+      ],
+      "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "VAST发布了世界模型Project Eden",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "project-eden",
+      "target": "tripo",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Project Eden使用了在Tripo积累的3D模型能力",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "164"
+      ],
+      "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "Project Eden使用了在Tripo积累的3D模型能力",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "project-eden",
+      "target": "wan",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Project Eden本质是基于Wan模型进行后训练的",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "164"
+      ],
+      "evidences": [
+        {
+          "article_id": "164",
+          "title": "Tripo最会打小人",
+          "permalink": "/articles/164",
+          "markdown_link": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "path": "articles/164_2026-11-03_骡子马_Tripo最会打小人.md",
+          "date": "2026-11-03",
+          "label": "Project Eden本质是基于Wan模型进行后训练的",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}
