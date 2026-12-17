@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- 修复 Substack 游标翻页，按北京时间导入公开文章，保留未署名状态。补齐 166–190，核对 121 篇 Substack 原文链接并保留早期公众号版本。
+
 - Content update through 165: 164 articles; latest: 偷LibTV算力被判三年.
 
 - Content update through 163: 162 articles; latest: AI 3D公司纯在底层互害.

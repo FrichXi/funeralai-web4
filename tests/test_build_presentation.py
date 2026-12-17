@@ -69,6 +69,19 @@ def _graph() -> dict:
 
 
 class TestBuildArticlePayloads:
+    def test_source_links_for_legacy_and_new_posts(self, tmp_path, monkeypatch):
+        monkeypatch.setattr("build_presentation.PROJECT_ROOT", tmp_path)
+        (tmp_path / "articles").mkdir()
+        base = "https://funeralai.substack.com/p/"
+        (tmp_path / "articles/00_目录索引.md").write_text(
+            f"| 001 | date | name | title | [原文]({base}old) |\n")
+        old, new = _article("001", "One"), _article("002", "Two")
+        new["raw_text"] = f"# Two\n[Substack 原文]({base}new)\n---\n正文"
+        with patch("build_presentation.load_json", return_value={}):
+            payloads, _ = build_article_payloads([old, new], _graph())
+        for item, slug in zip(payloads, ["old", "new"]):
+            assert item["body_markdown"].endswith(f"[Substack 原文]({base}{slug})")
+
     def test_normalizes_body_markdown_but_keeps_raw_markdown(self):
         source_articles = [
             {

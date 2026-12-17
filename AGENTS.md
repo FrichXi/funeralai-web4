@@ -160,6 +160,7 @@ articles/*.md
 ## 文章源
 
 - 葬AI 实时文章源：`https://funeralai.substack.com/`
+- Substack 原文链接取自新稿头部或历史稿件的 `articles/00_目录索引.md`，仅在展示时追加。导入使用游标分页，日期为北京时间。
 - Substack feed：`https://funeralai.substack.com/feed`
 - 本机文章库：`/Users/xixiangyu/Documents/咸鱼写作文本/葬AI`（由 `pipeline.local.toml` 的 `[articles].source_dir` 配置）
 - 导入新文章：`python -m scripts.import_substack_articles`

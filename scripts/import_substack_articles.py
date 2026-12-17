@@ -22,7 +22,7 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -223,11 +223,14 @@ def fetch_text(url: str) -> str:
     print(f"HTTP fetch failed; trying Ego Lite: {url} ({last_error})", file=sys.stderr)
     task = json.dumps(_ego_task_id or f"葬AI文章导入-{os.getpid()}")
     script = (
-        f"const task = await useOrCreateTaskSpace({task});\n"
-        "cliLog('EGO_TASK:' + task.id);\n"
-        f"await openOrReuseTab({json.dumps(_PIPELINE_CONFIG['article_source']['base_url'])}, {{wait:true, timeout:20}});\n"
-        f"const text = await browserFetch({json.dumps(url)});\n"
-        "cliLog('EGO_BODY:' + JSON.stringify(text));"
+        f"const task = await taskSpace({task});\n"
+        "console.log('EGO_TASK:' + task.spaceId);\n"
+        "const page = task.page('p1');\n"
+        f"const base = {json.dumps(_PIPELINE_CONFIG['article_source']['base_url'])};\n"
+        "if (new URL(await page.url()).origin !== new URL(base).origin) "
+        "await page.goto(base, {timeout: 20000});\n"
+        f"const result = await page.fetch({json.dumps(url)}, {{timeout: 20000}});\n"
+        "if (result.ok) console.log('EGO_BODY:' + JSON.stringify(result.body));"
     )
     try:
         output = ego_script(script)
@@ -246,7 +249,7 @@ def fetch_text(url: str) -> str:
 def close_ego_task() -> None:
     global _ego_task_id
     if _ego_task_id is not None:
-        ego_script(f"cliLog(await completeTaskSpace({_ego_task_id}, {{keep:false}}));")
+        ego_script(f"await (await taskSpace({_ego_task_id})).finish({{keep:[]}});")
         _ego_task_id = None
 
 
@@ -281,7 +284,7 @@ def display_date(date_str: str) -> str:
 def post_date_from_iso(value: str) -> str:
     normalized = value.replace("Z", "+00:00")
     parsed = datetime.fromisoformat(normalized)
-    return parsed.astimezone(timezone.utc).date().isoformat()
+    return parsed.astimezone(timezone(timedelta(hours=8))).date().isoformat()
 
 
 def parse_existing_articles(source_dir: Path) -> list[ExistingArticle]:
@@ -302,11 +305,27 @@ def parse_existing_articles(source_dir: Path) -> list[ExistingArticle]:
     return articles
 
 
-def parse_archive_posts(archive_url: str) -> list[dict]:
-    payload = json.loads(fetch_text(archive_url))
-    if not isinstance(payload, list):
-        raise ValueError("Substack archive API returned a non-list payload")
-    return payload
+def archive_pages(archive_url: str):
+    """Follow opaque cursors, including on short pages. Old configs may contain offset."""
+    parts = urlsplit(archive_url)
+    query = dict(parse_qsl(parts.query))
+    query.pop("offset", None)
+    query.pop("cursor", None)
+    query.setdefault("limit", "20")
+    seen = set()
+    while True:
+        url = urlunsplit((*parts[:3], urlencode(query), parts.fragment))
+        payload = json.loads(fetch_text(url))
+        if not isinstance(payload, dict) or not isinstance(payload.get("posts"), list):
+            raise ValueError("Invalid Substack archive response: missing posts list")
+        yield payload["posts"]
+        cursor = payload.get("nextCursor")
+        if not cursor:
+            return
+        if not isinstance(cursor, str) or cursor in seen:
+            raise ValueError("Invalid or repeated Substack archive cursor")
+        seen.add(cursor)
+        query["cursor"] = cursor
 
 
 def parse_feed_posts(feed_url: str) -> dict[str, str]:
@@ -361,7 +380,7 @@ def archive_to_post(post: dict, feed_content: dict[str, str]) -> SubstackPost:
             raise ValueError(f"Missing public article body for {title}: {url}")
     return SubstackPost(
         title=title,
-        author=archive_author(post),
+        author=archive_author(post) or "未署名",
         date=post_date_from_iso(str(post["post_date"])),
         url=url,
         body_markdown=body,
@@ -376,6 +395,7 @@ def render_article(article_id: int, post: SubstackPost) -> tuple[str, str]:
     content = (
         f"# {post.title}\n\n"
         f"{display_date(post.date)} {post.author} 葬AI\n\n"
+        f"[Substack 原文]({post.url})\n\n"
         "---\n\n"
         f"{post.body_markdown.strip()}\n"
     )
@@ -437,16 +457,11 @@ def import_posts(
 
     new_archive_posts: list[dict] = []
     seen = set(existing_by_title)
-    offset = 0
-    while True:
-        parts = urlsplit(str(archive_url))
-        query = dict(parse_qsl(parts.query))
-        query.update(offset=str(offset), limit="20")
-        posts = parse_archive_posts(urlunsplit((*parts[:3], urlencode(query), parts.fragment)))
-        if not posts:
-            break
+    for posts in archive_pages(str(archive_url)):
         reached_existing = False
         for post in posts:
+            if post.get("audience", "everyone") != "everyone":
+                continue
             title = str(post.get("title") or "").strip()
             key = title_key(title)
             if not key:
@@ -455,14 +470,13 @@ def import_posts(
             if existing_article:
                 reached_existing = True
                 # Author correction is opt-in; never rename the user's corpus by default.
-                if sync_authors:
+                if sync_authors and archive_author(post):
                     rewrite_author(existing_article, archive_author(post), dry_run=dry_run)
             elif key not in seen:
                 new_archive_posts.append(post)
             seen.add(key)
-        if reached_existing or len(posts) < 20:
+        if reached_existing:
             break
-        offset += len(posts)
 
     new_archive_posts.sort(key=lambda post: post["post_date"])
     if limit is not None:

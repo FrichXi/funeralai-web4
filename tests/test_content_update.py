@@ -106,10 +106,18 @@ def test_import_is_idempotent_and_handles_pagination(tmp_path, monkeypatch):
     posts = [{"title": f"new{i}", "post_date": f"2026-08-{i+2:02}T00:00:00Z",
               "canonical_url": f"https://funeralai.substack.com/p/{i}", "author": "author"} for i in range(21)]
     pages = [list(reversed(posts[1:])), [posts[0], {"title": "old"}]]
-    monkeypatch.setattr(importer, "parse_archive_posts", lambda _: pages.pop(0))
+    requests = []
+
+    def fetch(url):
+        query = dict(importer.parse_qsl(importer.urlsplit(url).query))
+        assert "offset" not in query
+        requests.append(query.get("cursor"))
+        return json.dumps({"posts": pages.pop(0), "nextCursor": "a+/=" if pages else None})
+    monkeypatch.setattr(importer, "fetch_text", fetch)
     monkeypatch.setattr(importer, "parse_feed_posts", lambda _: {p["canonical_url"]: "body" for p in posts})
     imported = importer.import_posts(source_dir=tmp_path, dry_run=False, limit=None, sync_authors=False)
     assert len(imported) == 21 and imported[0].name.startswith("002_")
+    assert requests == [None, "a+/="]
     pages[:] = [list(reversed(posts[-20:]))]
     assert importer.import_posts(source_dir=tmp_path, dry_run=False, limit=None, sync_authors=False) == []
 
@@ -173,3 +181,27 @@ def test_glm_balance_error_429_switches_without_retry(monkeypatch):
     monkeypatch.setattr(httpx, "AsyncClient", lambda **kwargs: client_type(transport=httpx.MockTransport(handler)))
     _, _, provider = asyncio.run(extractor.call_model("extract"))
     assert calls == ["glm", "kimi"] and provider.name == "kimi"
+
+
+def test_cursor_handles_short_pages_and_rejects_loops(monkeypatch):
+    urls = []
+    def fetch(url):
+        urls.append(url)
+        return json.dumps({"posts": [{"title": "one"}], "nextCursor": "same"})
+    monkeypatch.setattr(importer, "fetch_text", fetch)
+    with pytest.raises(ValueError, match="repeated"):
+        list(importer.archive_pages("https://example.org/archive?offset=0&sort=new"))
+    assert urls == ["https://example.org/archive?sort=new&limit=20",
+                    "https://example.org/archive?sort=new&limit=20&cursor=same"]
+
+
+def test_unsigned_post_and_shanghai_date(tmp_path, monkeypatch):
+    url = "https://funeralai.substack.com/p/article"
+    post = {"title": "未署名稿", "canonical_url": url, "publishedBylines": [],
+            "post_date": "2026-11-08T17:17:52Z", "audience": "everyone"}
+    monkeypatch.setattr(importer, "archive_pages", lambda _: [[post, dict(post, title="付费", audience="only_paid")]])
+    monkeypatch.setattr(importer, "parse_feed_posts", lambda _: {url: "完整正文"})
+    paths = importer.import_posts(source_dir=tmp_path, dry_run=False, limit=None, sync_authors=False)
+    assert [path.name for path in paths] == ["001_2026-11-09_未署名_未署名稿.md"]
+    assert url in paths[0].read_text()
+    assert importer.parse_existing_articles(tmp_path)[0].author == "未署名"

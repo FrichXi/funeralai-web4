@@ -676,6 +676,13 @@ def build_article_payloads(
     payloads: list[dict] = []
     missing_artifact_ids: list[str] = []
 
+    # Legacy manuscripts predate the importer. Their links live in the corpus index.
+    catalog = PROJECT_ROOT / "articles/00_目录索引.md"
+    sources = dict(re.findall(
+        r"^\| (\d{3}) \| .*?\| \[原文\]\((https://funeralai\.substack\.com/p/[\w-]+)\) \|$",
+        catalog.read_text(encoding="utf-8") if catalog.exists() else "", re.MULTILINE,
+    ))
+
     for article in source_articles:
         article_id = article["id"]
         if article_id in EXCLUDED_ARTICLES:
@@ -771,6 +778,13 @@ def build_article_payloads(
         )
 
         body_markdown = normalize_article_markdown(article["text"])
+        # Keep the source link out of extraction and show media in the original post.
+        source = re.search(r"^\[Substack 原文\]\(https://funeralai\.substack\.com/p/[\w-]+\)$",
+                           article["raw_text"].partition("\n---\n")[0], re.MULTILINE)
+        if source:
+            body_markdown += "\n\n" + source.group()
+        elif article_id in sources:
+            body_markdown += f"\n\n[Substack 原文]({sources[article_id]})"
 
         payloads.append({
             "id": article_id,
