@@ -3,18 +3,30 @@
     "id": "artificial-analysis",
     "name": "Artificial Analysis",
     "type": "company",
-    "description": "AI模型评测榜单机构",
-    "mention_count": 2,
-    "article_count": 1,
+    "description": "发布AI模型评测榜单的机构，被文中批评为存在题目缺陷和数据倒卖问题",
+    "mention_count": 10,
+    "article_count": 2,
     "aliases": [
-      "AA"
+      "AA",
+      "AA Index"
     ],
     "tags": [
+      "Benchmark榜单",
+      "评测机构",
       "评测榜单"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "188",
+        "title": "一切Bench都该被Bench",
+        "date": "2026-12-14",
+        "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "permalink": "/articles/188",
+        "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "mention_count": 8
+      },
       {
         "article_id": "153",
         "title": "阶跃应该在桌上而不是桌底",
@@ -25,10 +37,62 @@
         "mention_count": 2
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0152
+    "degree": 3,
+    "composite_weight": 0.0439
   },
   "links": [
+    {
+      "source": "benchmarks-last-exam",
+      "target": "artificial-analysis",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BLE项目专门针对AA Index等榜单进行审计，指出其部分Benchmark缺陷率极高",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "BLE项目专门针对AA Index等榜单进行审计，指出其部分Benchmark缺陷率极高",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "james",
+      "target": "artificial-analysis",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "James撰文及在项目中批评AA榜单被hack、题目不合理且存在数据倒卖现象",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "James撰文及在项目中批评AA榜单被hack、题目不合理且存在数据倒卖现象",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "kk",
       "target": "artificial-analysis",

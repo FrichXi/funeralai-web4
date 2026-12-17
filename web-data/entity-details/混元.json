@@ -1,0 +1,101 @@
+{
+  "node": {
+    "id": "混元",
+    "name": "混元",
+    "type": "product",
+    "description": "腾讯开发的大模型系列，包含Hy4等版本",
+    "mention_count": 23,
+    "article_count": 1,
+    "aliases": [
+      "Hy3-preview-Base",
+      "Hy4"
+    ],
+    "tags": [
+      "Flash模型",
+      "大模型"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 23
+      }
+    ],
+    "degree": 3,
+    "composite_weight": 0.0624
+  },
+  "links": [
+    {
+      "source": "kimi",
+      "target": "混元",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章标题及正文指出混元是理想中的Kimi Flash，且Hy4平替Kimi",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "168"
+      ],
+      "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "文章标题及正文指出混元是理想中的Kimi Flash，且Hy4平替Kimi",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "混元",
+      "target": "kimi",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章标题及正文指出混元是理想中的Kimi Flash，且Hy4平替Kimi",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "腾讯",
+      "target": "混元",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "腾讯开发混元大模型",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "168"
+      ],
+      "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "腾讯开发混元大模型",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

@@ -1,0 +1,314 @@
+{
+  "article": {
+    "id": "183",
+    "title": "MiniMax复活",
+    "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+    "date": "2026-12-04",
+    "author": "葬爱咸鱼",
+    "content_hash": "5fbc151b5ffa01ec20b558c336765c41f2a9501fbdea2c7671037ddad5d4ace2"
+  },
+  "entities": [
+    {
+      "id": "minimax-m4",
+      "name": "Minimax M4",
+      "type": "product",
+      "description": "MiniMax推出的通用大模型，在多项Benchmark中表现优异，支持国产芯片推理",
+      "mention_count": 40,
+      "aliases": [
+        "M4",
+        "MiniMax M4"
+      ],
+      "tags": [
+        "开源模型",
+        "Agent",
+        "国产芯片适配"
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "type": "company",
+      "description": "由闫俊杰创立的AI公司，开发了MiniMax M4模型",
+      "mention_count": 16,
+      "aliases": [
+        "稀宇科技"
+      ],
+      "tags": [
+        "大模型",
+        "开源",
+        "强化学习"
+      ]
+    },
+    {
+      "id": "闫俊杰",
+      "name": "闫俊杰",
+      "type": "person",
+      "description": "MiniMax创始人，主导了3T参数模型不蒸馏及大规模RL技术路线",
+      "mention_count": 15,
+      "aliases": [
+        "闫神"
+      ],
+      "tags": [
+        "技术决策者"
+      ]
+    },
+    {
+      "id": "seed",
+      "name": "Seed",
+      "type": "product",
+      "description": "字节跳动旗下的大模型团队及产品代号",
+      "mention_count": 7,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "不蒸馏"
+      ]
+    },
+    {
+      "id": "ego-lite",
+      "name": "ego(lite)",
+      "type": "product",
+      "description": "AI浏览器产品，提供了针对模型浏览器调用能力的私有Benchmark",
+      "mention_count": 5,
+      "aliases": [],
+      "tags": [
+        "AI应用",
+        "测评工具"
+      ]
+    },
+    {
+      "id": "凯一",
+      "name": "凯一",
+      "type": "person",
+      "description": "AI行业评论者，对MiniMax M4进行了视觉Bench测试并给予高度评价",
+      "mention_count": 5,
+      "aliases": [],
+      "tags": [
+        "测评者",
+        "行业KOL"
+      ]
+    },
+    {
+      "id": "华为",
+      "name": "华为",
+      "type": "company",
+      "description": "提供950DT芯片，MiniMax M4在其上实现了高效推理",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "芯片厂商",
+        "国产算力"
+      ]
+    },
+    {
+      "id": "尚晋",
+      "name": "尚晋",
+      "type": "person",
+      "description": "MiuLifeBench开发者，测试了MiniMax M4的Personal Agent能力",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "开发者",
+        "Benchmark作者"
+      ]
+    },
+    {
+      "id": "英伟达",
+      "name": "英伟达",
+      "type": "company",
+      "description": "全球AI芯片巨头，文中提及GB300作为性能对比基准",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "芯片厂商",
+        "算力基建"
+      ]
+    },
+    {
+      "id": "kimi-k3-1",
+      "name": "Kimi K3.1",
+      "type": "product",
+      "description": "月之暗面旗下模型，文中用于对比在英伟达GB300上的推理吞吐",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "国产模型",
+        "竞品"
+      ]
+    },
+    {
+      "id": "字节跳动",
+      "name": "字节跳动",
+      "type": "company",
+      "description": "拥有Seed模型团队的互联网巨头",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大厂",
+        "闭源模型"
+      ]
+    },
+    {
+      "id": "平头哥",
+      "name": "平头哥",
+      "type": "company",
+      "description": "提供真武M890超节点，MiniMax M4适配了其硬件",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "芯片厂商",
+        "国产算力"
+      ]
+    },
+    {
+      "id": "张一鸣",
+      "name": "张一鸣",
+      "type": "person",
+      "description": "字节跳动创始人，计划2029年追平顶尖闭源模型",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "行业人物"
+      ]
+    },
+    {
+      "id": "黄仁勋",
+      "name": "黄仁勋",
+      "type": "person",
+      "description": "英伟达CEO，文中被提及作为AI产业代表人物",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "CEO",
+        "行业领袖"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Kimi K3.1",
+      "target": "Minimax M4",
+      "relation_type": "compares_to",
+      "label": "文中引用SemiAnalysis数据，对比M4在华为950DT上的吞吐与Kimi K3.1在GB300上的表现",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "Minimax M4",
+      "target": "Seed",
+      "relation_type": "compares_to",
+      "label": "文章标题及正文反复讨论MiniMax是否为“民办Seed”，并将两者技术路线（不蒸馏）进行类比",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "MiniMax",
+      "target": "字节跳动",
+      "relation_type": "competes_with",
+      "label": "文中将MiniMax与字节Seed进行路线对比，且MiniMax资源全面不如Seed但试图另开一桌，存在竞争/对标关系",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "MiniMax",
+      "target": "Minimax M4",
+      "relation_type": "develops",
+      "label": "MiniMax M4是MiniMax公司推出的核心产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "字节跳动",
+      "target": "Seed",
+      "relation_type": "develops",
+      "label": "文中提到“字节Seed”，Seed是字节跳动的模型团队/产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "张一鸣",
+      "target": "字节跳动",
+      "relation_type": "founder_of",
+      "label": "张一鸣为字节跳动创始人，文中提及其对模型发展的规划",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "闫俊杰",
+      "target": "MiniMax",
+      "relation_type": "founder_of",
+      "label": "文中明确提到“闫俊杰阁下”、“闫神”创造了MiniMax，且为其技术路线做决策",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "Minimax M4",
+      "target": "华为",
+      "relation_type": "integrates_with",
+      "label": "M4通过架构创新充分利用华为950DT进行推理部署",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Minimax M4",
+      "target": "平头哥",
+      "relation_type": "integrates_with",
+      "label": "M4适配了平头哥真武M890超节点",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "凯一",
+      "target": "Minimax M4",
+      "relation_type": "praises",
+      "label": "凯一评价“我服了”、“肌肉长得比梁圣还大了”、“伟大”，并制作视觉Bench验证其能力",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "尚晋",
+      "target": "Minimax M4",
+      "relation_type": "praises",
+      "label": "尚晋通过MiuLifeBench测试证明M4在Agent能力上显著领先，属于正面评价",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Minimax M4",
+      "target": "ego(lite)",
+      "relation_type": "related",
+      "label": "ego(lite)提供了私有Bench对M4进行浏览器调用和长程任务测试",
+      "weight": 1,
+      "strength": 1,
+      "confidence": "high"
+    },
+    {
+      "source": "黄仁勋",
+      "target": "英伟达",
+      "relation_type": "works_at",
+      "label": "黄仁勋是英伟达的代表人物（CEO），文中将其与英伟达基建绑定提及",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 14,
+    "relationship_count": 13,
+    "pruned_entities": [],
+    "provider": "dashscope"
+  }
+}

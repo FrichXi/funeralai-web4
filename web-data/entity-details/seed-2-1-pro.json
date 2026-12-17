@@ -1,0 +1,74 @@
+{
+  "node": {
+    "id": "seed-2-1-pro",
+    "name": "Seed 2.1 Pro",
+    "type": "product",
+    "description": "字节跳动旗下模型(豆包)，在通人性Benchmark中排名第4",
+    "mention_count": 3,
+    "article_count": 1,
+    "aliases": [
+      "豆包"
+    ],
+    "tags": [
+      "大模型",
+      "通人性评测"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "187",
+        "title": "发一个模型通人性Benchmark",
+        "date": "2026-12-13",
+        "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+        "permalink": "/articles/187",
+        "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+        "mention_count": 3
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0215
+  },
+  "links": [
+    {
+      "source": "seed-2-1-pro",
+      "target": "文心一言",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "在通人性Benchmark中文心一言表现优于Seed 2.1 Pro(豆包)",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "187"
+      ],
+      "evidences": [
+        {
+          "article_id": "187",
+          "title": "发一个模型通人性Benchmark",
+          "permalink": "/articles/187",
+          "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "date": "2026-12-13",
+          "label": "在通人性Benchmark中文心一言表现优于Seed 2.1 Pro(豆包)",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "文心一言",
+      "target": "seed-2-1-pro",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "在通人性Benchmark中文心一言表现优于Seed 2.1 Pro(豆包)",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

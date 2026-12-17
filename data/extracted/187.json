@@ -1,0 +1,206 @@
+{
+  "article": {
+    "id": "187",
+    "title": "发一个模型通人性Benchmark",
+    "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+    "date": "2026-12-13",
+    "author": "沐秋",
+    "content_hash": "c5cdcbdd8376bd7540767cfed29629bebbf1d9d80a83924a08f7200ecc4e4b9b"
+  },
+  "entities": [
+    {
+      "id": "emochi",
+      "name": "Emochi",
+      "type": "company",
+      "description": "开发模型通人性Benchmark的AI陪伴公司",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": [
+        "AI陪伴",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "文心一言",
+      "name": "文心一言",
+      "type": "product",
+      "description": "百度旗下模型，在通人性Benchmark中国模表现最好",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "通人性评测"
+      ]
+    },
+    {
+      "id": "baidu",
+      "name": "Baidu",
+      "type": "company",
+      "description": "文心一言的开发商，在本次通人性Benchmark中国模表现最好",
+      "mention_count": 3,
+      "aliases": [
+        "百度"
+      ],
+      "tags": [
+        "大模型厂商"
+      ]
+    },
+    {
+      "id": "seed-2-1-pro",
+      "name": "Seed 2.1 Pro",
+      "type": "product",
+      "description": "字节跳动旗下模型(豆包)，在通人性Benchmark中排名第4",
+      "mention_count": 3,
+      "aliases": [
+        "豆包"
+      ],
+      "tags": [
+        "大模型",
+        "通人性评测"
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "type": "company",
+      "description": "Gemini系列模型的开发商",
+      "mention_count": 2,
+      "aliases": [
+        "谷歌"
+      ],
+      "tags": [
+        "大模型厂商"
+      ]
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "type": "product",
+      "description": "月之暗面旗下模型，被评价为力工大模型、说话没情商",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "通人性评测"
+      ]
+    },
+    {
+      "id": "mimo-v2-6-pro",
+      "name": "Mimo V2.6 Pro",
+      "type": "product",
+      "description": "小米旗下模型，在通人性Benchmark中排名倒数第一",
+      "mention_count": 2,
+      "aliases": [
+        "MiMo V2.6 Pro"
+      ],
+      "tags": [
+        "大模型",
+        "通人性评测"
+      ]
+    },
+    {
+      "id": "孙圣",
+      "name": "孙圣",
+      "type": "person",
+      "description": "百度相关负责人，被提及独立做出文心一言的高质量输出",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "百度高管"
+      ]
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi",
+      "type": "company",
+      "description": "MiMo模型开发商，在本次评测中排名倒数第一",
+      "mention_count": 1,
+      "aliases": [
+        "小米"
+      ],
+      "tags": [
+        "大模型厂商"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Seed 2.1 Pro",
+      "target": "文心一言",
+      "relation_type": "compares_to",
+      "label": "在通人性Benchmark中文心一言表现优于Seed 2.1 Pro(豆包)",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Baidu",
+      "target": "文心一言",
+      "relation_type": "develops",
+      "label": "百度开发文心一言模型",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "Xiaomi",
+      "target": "Mimo V2.6 Pro",
+      "relation_type": "develops",
+      "label": "小米开发MiMo V2.6 Pro模型",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "孙圣",
+      "target": "Baidu",
+      "relation_type": "works_at",
+      "label": "孙圣是百度相关负责人，负责文心一言模型",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "medium"
+    },
+    {
+      "source": "孙圣",
+      "target": "文心一言",
+      "relation_type": "works_on",
+      "label": "孙圣独立做出了文心一言的高质量输出结果",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 9,
+    "relationship_count": 5,
+    "pruned_entities": [
+      {
+        "name": "Alibaba Cloud",
+        "reason": "not-in-body"
+      },
+      {
+        "name": "Anthropic",
+        "reason": "not-in-body"
+      },
+      {
+        "name": "Artificial Analysis",
+        "reason": "low-signal"
+      },
+      {
+        "name": "OpenAI",
+        "reason": "not-in-body"
+      },
+      {
+        "name": "字节跳动",
+        "reason": "not-in-body"
+      },
+      {
+        "name": "月之暗面",
+        "reason": "not-in-body"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

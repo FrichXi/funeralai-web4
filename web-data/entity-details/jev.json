@@ -1,0 +1,59 @@
+{
+  "node": {
+    "id": "jev",
+    "name": "Jev",
+    "type": "product",
+    "description": "用于语义判断和测评的高效模型，将单篇测评时间缩短至2.6秒",
+    "mention_count": 2,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "测评工具",
+      "语义判断"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "184",
+        "title": "我发起了一场大模型文风整顿运动",
+        "date": "2026-12-08",
+        "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "permalink": "/articles/184",
+        "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0141
+  },
+  "links": [
+    {
+      "source": "chinese-writing-naturalness-benchmark",
+      "target": "jev",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "该基准使用Jev进行语义判断测评",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "184"
+      ],
+      "evidences": [
+        {
+          "article_id": "184",
+          "title": "我发起了一场大模型文风整顿运动",
+          "permalink": "/articles/184",
+          "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "date": "2026-12-08",
+          "label": "该基准使用Jev进行语义判断测评",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

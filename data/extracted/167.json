@@ -1,0 +1,131 @@
+{
+  "article": {
+    "id": "167",
+    "title": "实践是检验AI的唯一标准",
+    "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+    "date": "2026-11-09",
+    "author": "未署名",
+    "content_hash": "6d5be52d911efe4107f42c83a7adb6f73f773e7b154b2ad53a4fe0ca9e62e85e"
+  },
+  "entities": [
+    {
+      "id": "glm",
+      "name": "GLM",
+      "type": "product",
+      "description": "智谱AI开发的大语言模型，文中被批评Coding能力不足及存在偏科问题",
+      "mention_count": 3,
+      "aliases": [
+        "ChatGLM"
+      ],
+      "tags": [
+        "大模型",
+        "国产模型"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "type": "company",
+      "description": "AI公司，文中提及其产品Coding能力被作者批评",
+      "mention_count": 2,
+      "aliases": [
+        "DS",
+        "深度求索"
+      ],
+      "tags": [
+        "大模型厂商"
+      ]
+    },
+    {
+      "id": "workbuddy",
+      "name": "Workbuddy",
+      "type": "product",
+      "description": "文中提到的AI助手工具，用于自动化运行Benchmark",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI Agent",
+        "办公工具"
+      ]
+    },
+    {
+      "id": "千问办公",
+      "name": "千问办公",
+      "type": "product",
+      "description": "阿里云旗下的AI办公助手，文中作为自动化测试工具提及",
+      "mention_count": 1,
+      "aliases": [
+        "通义千问"
+      ],
+      "tags": [
+        "AI Agent",
+        "办公工具"
+      ]
+    },
+    {
+      "id": "豆包工作",
+      "name": "豆包工作",
+      "type": "product",
+      "description": "字节跳动旗下的AI办公助手，文中作为自动化测试工具提及",
+      "mention_count": 1,
+      "aliases": [
+        "豆包"
+      ],
+      "tags": [
+        "AI Agent",
+        "办公工具"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DeepSeek",
+      "target": "GLM",
+      "relation_type": "compares_to",
+      "label": "作者在个人Benchmark中同时评测并批评了这两个模型的能力短板",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Workbuddy",
+      "target": "千问办公",
+      "relation_type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Workbuddy",
+      "target": "豆包工作",
+      "relation_type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "千问办公",
+      "target": "豆包工作",
+      "relation_type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 5,
+    "relationship_count": 4,
+    "pruned_entities": [
+      {
+        "name": "ChatGPT",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

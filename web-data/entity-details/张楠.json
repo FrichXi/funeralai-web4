@@ -4,13 +4,37 @@
     "name": "张楠",
     "type": "person",
     "description": "字节跳动高管，在即梦平台上找人测试打样合拍功能。",
-    "mention_count": 1,
-    "article_count": 1,
-    "aliases": [],
-    "tags": [],
-    "references": 1,
-    "source_article_count": 1,
+    "mention_count": 38,
+    "article_count": 3,
+    "aliases": [
+      "Kelly",
+      "Kelly老师",
+      "楠姐"
+    ],
+    "tags": [
+      "前高管"
+    ],
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 33
+      },
+      {
+        "article_id": "185",
+        "title": "字节无神论",
+        "date": "2026-12-09",
+        "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "permalink": "/articles/185",
+        "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "mention_count": 4
+      },
       {
         "article_id": "062",
         "title": "Seedance 2.0让字节元神启动",
@@ -21,24 +45,111 @@
         "mention_count": 1
       }
     ],
-    "degree": 2,
-    "composite_weight": 0.0145
+    "degree": 7,
+    "composite_weight": 0.1065
   },
   "links": [
+    {
+      "source": "周受资",
+      "target": "张楠",
+      "relation_type": "collaborates_with",
+      "type": "collaborates_with",
+      "label": "文中称周受资是Kelly楠姐的好朋友",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "文中称周受资是Kelly楠姐的好朋友",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "张楠",
+      "target": "龙哥",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到张楠在字节的生态位相当于腾讯龙哥的生态位",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "文中提到张楠在字节的生态位相当于腾讯龙哥的生态位",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "龙哥",
+      "target": "张楠",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到张楠在字节的生态位相当于腾讯龙哥的生态位",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "张楠",
       "target": "字节跳动",
       "relation_type": "works_at",
       "type": "works_at",
       "label": "张楠是字节跳动的高管。",
-      "weight": 1,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
-        "062"
+        "062",
+        "181",
+        "185"
       ],
       "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "张楠曾任抖音集团CEO，2024年辞任",
+          "weight": 1
+        },
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "张楠曾任字节跳动高管，负责抖音及即梦业务，现已卸任",
+          "weight": 1
+        },
         {
           "article_id": "062",
           "title": "Seedance 2.0让字节元神启动",
@@ -53,18 +164,55 @@
     },
     {
       "source": "张楠",
-      "target": "即梦",
+      "target": "剪映",
       "relation_type": "works_on",
       "type": "works_on",
-      "label": "张楠在即梦平台中频繁进行合拍功能的打样和测试。",
+      "label": "张楠主导推出剪映等工具",
       "weight": 1,
       "strength": 3,
       "effective_weight": 4,
       "article_count": 1,
       "evidence_articles": [
-        "062"
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "张楠主导推出剪映等工具",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "张楠",
+      "target": "即梦",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "张楠在即梦平台中频繁进行合拍功能的打样和测试。",
+      "weight": 2,
+      "strength": 3,
+      "effective_weight": 8,
+      "article_count": 2,
+      "evidence_articles": [
+        "062",
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "张楠是即梦代言人及核心负责人",
+          "weight": 1
+        },
         {
           "article_id": "062",
           "title": "Seedance 2.0让字节元神启动",
@@ -76,7 +224,46 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "张楠",
+      "target": "抖音",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "张楠2016年带队做抖音并使其超越快手",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "张楠2016年带队做抖音并使其超越快手",
+          "weight": 1
+        }
+      ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "seedance",
+      "target": "张楠",
+      "score": 0.4739,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "062",
+        "181"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

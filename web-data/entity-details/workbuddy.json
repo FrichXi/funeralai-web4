@@ -3,18 +3,22 @@
     "id": "workbuddy",
     "name": "WorkBuddy",
     "type": "product",
-    "description": "腾讯推出的办公Agent产品，插件复杂但模型切换灵活",
-    "mention_count": 30,
-    "article_count": 8,
+    "description": "文中提到的AI助手工具，用于自动化运行Benchmark",
+    "mention_count": 33,
+    "article_count": 10,
     "aliases": [
       "Workbuddy"
     ],
     "tags": [
+      "AI Agent",
       "AI办公",
       "AI工具",
       "Agent",
+      "Personal Agent",
       "办公",
       "办公Agent",
+      "办公工具",
+      "国产AI",
       "开放生态",
       "本地工具",
       "生产力工具",
@@ -22,8 +26,8 @@
       "编程工具",
       "腾讯云团队"
     ],
-    "references": 8,
-    "source_article_count": 8,
+    "references": 10,
+    "source_article_count": 10,
     "source_articles": [
       {
         "article_id": "145",
@@ -62,6 +66,15 @@
         "mention_count": 3
       },
       {
+        "article_id": "174",
+        "title": "Personal Agent是我的赛博爹",
+        "date": "2026-11-19",
+        "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "permalink": "/articles/174",
+        "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "131",
         "title": "大模型能干，懂模帝会飞",
         "date": "2026-08-10",
@@ -69,6 +82,15 @@
         "permalink": "/articles/131",
         "markdown_link": "articles/131_2026-08-10_沐秋_大模型能干，懂模帝会飞.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "167",
+        "title": "实践是检验AI的唯一标准",
+        "date": "2026-11-09",
+        "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "permalink": "/articles/167",
+        "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "mention_count": 1
       },
       {
         "article_id": "128",
@@ -98,8 +120,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 21,
-    "composite_weight": 0.2123
+    "degree": 27,
+    "composite_weight": 0.2175
   },
   "links": [
     {
@@ -129,6 +151,32 @@
       ]
     },
     {
+      "source": "codex",
+      "target": "workbuddy",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Workbuddy与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "文中将Workbuddy与Codex并列，认为其占据电脑端具有先发优势",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "qclaw",
       "target": "workbuddy",
       "relation_type": "compares_to",
@@ -153,6 +201,19 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "workbuddy",
+      "target": "codex",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Workbuddy与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
     },
     {
       "source": "workbuddy",
@@ -189,6 +250,32 @@
           "path": "articles/111_2026-06-25_骡子马_用豆包办公得坐小孩那桌.md",
           "date": "2026-06-25",
           "label": "在办公场景下，腾讯开始用WorkBuddy平替/取代元宝的生态定位",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "workbuddy",
+      "target": "千问办公",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "167"
+      ],
+      "evidences": [
+        {
+          "article_id": "167",
+          "title": "实践是检验AI的唯一标准",
+          "permalink": "/articles/167",
+          "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "date": "2026-11-09",
+          "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
           "weight": 1
         }
       ]
@@ -246,11 +333,50 @@
       ]
     },
     {
+      "source": "workbuddy",
+      "target": "豆包工作",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "167"
+      ],
+      "evidences": [
+        {
+          "article_id": "167",
+          "title": "实践是检验AI的唯一标准",
+          "permalink": "/articles/167",
+          "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "date": "2026-11-09",
+          "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "元宝",
       "target": "workbuddy",
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "在办公场景下，腾讯开始用WorkBuddy平替/取代元宝的生态定位",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "千问办公",
+      "target": "workbuddy",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -277,6 +403,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文中认为秒哒3.0不如WorkBuddy",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "豆包工作",
+      "target": "workbuddy",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -569,7 +708,7 @@
     {
       "source": "workbuddy",
       "target": "百度",
-      "score": 0.6315,
+      "score": 0.6324,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -582,9 +721,22 @@
       "status": "suggested"
     },
     {
+      "source": "qoder",
+      "target": "workbuddy",
+      "score": 0.5821,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "128",
+        "144",
+        "145"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "workbuddy",
       "target": "阿里巴巴",
-      "score": 0.5662,
+      "score": 0.5529,
       "suggested_relation_type": "related",
       "reason": "共同出现于 6 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -597,22 +749,9 @@
       "status": "suggested"
     },
     {
-      "source": "qoder",
-      "target": "workbuddy",
-      "score": 0.5286,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 2 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "128",
-        "144",
-        "145"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "workbuddy",
       "target": "字节跳动",
-      "score": 0.5162,
+      "score": 0.5084,
       "suggested_relation_type": "related",
       "reason": "共同出现于 6 篇文章；共享 2 个邻居",
       "evidence_article_ids": [

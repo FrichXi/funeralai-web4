@@ -3,28 +3,34 @@
     "id": "seed",
     "name": "Seed",
     "type": "product",
-    "description": "字节跳动的基础大模型系列，文中评价其基模能力弱于产品表现",
-    "mention_count": 85,
-    "article_count": 5,
+    "description": "字节跳动旗下的大模型研发团队/部门，被视为当前最重要的业务",
+    "mention_count": 120,
+    "article_count": 9,
     "aliases": [
       "Doubao-Seed-2.0-pro",
       "Doubao-Seed-2.1-pro",
       "Seed 2.1",
       "Seed 2.1 Pro",
       "Seed 2.1 pro",
+      "Seed-Evolving",
+      "Seedance",
       "Seed模型",
       "Seed系列"
     ],
     "tags": [
+      "AI基础设施",
+      "LLM",
+      "不蒸馏",
       "二流国模",
+      "基座模型",
       "基础模型",
       "多模态大模型",
       "大模型",
       "编程能力",
       "长程任务"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 9,
+    "source_article_count": 9,
     "source_articles": [
       {
         "article_id": "110",
@@ -54,6 +60,42 @@
         "mention_count": 13
       },
       {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 10
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 10
+      },
+      {
+        "article_id": "185",
+        "title": "字节无神论",
+        "date": "2026-12-09",
+        "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "permalink": "/articles/185",
+        "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "mention_count": 8
+      },
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 7
+      },
+      {
         "article_id": "112",
         "title": "老天保佑Qwen救救阿里巴巴",
         "date": "2026-07-02",
@@ -72,8 +114,8 @@
         "mention_count": 3
       }
     ],
-    "degree": 26,
-    "composite_weight": 0.2748
+    "degree": 39,
+    "composite_weight": 0.3771
   },
   "links": [
     {
@@ -166,19 +208,82 @@
       ]
     },
     {
-      "source": "qwen",
+      "source": "minimax",
       "target": "seed",
       "relation_type": "compares_to",
       "type": "compares_to",
-      "label": "文中认为Qwen显著领先字节的Seed模型",
+      "label": "文章将Seed与MiniMax对比，指出MiniMax做出了国模SOTA而Seed尚未做出",
       "weight": 1,
       "strength": 2,
       "effective_weight": 3,
       "article_count": 1,
       "evidence_articles": [
-        "112"
+        "185"
       ],
       "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "文章将Seed与MiniMax对比，指出MiniMax做出了国模SOTA而Seed尚未做出",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "minimax-m4",
+      "target": "seed",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章标题及正文反复讨论MiniMax是否为“民办Seed”，并将两者技术路线（不蒸馏）进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "文章标题及正文反复讨论MiniMax是否为“民办Seed”，并将两者技术路线（不蒸馏）进行类比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "qwen",
+      "target": "seed",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中认为Qwen显著领先字节的Seed模型",
+      "weight": 2,
+      "strength": 2,
+      "effective_weight": 6,
+      "article_count": 2,
+      "evidence_articles": [
+        "112",
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "对比阿里Qwen与字节Seed的发展现状与困境",
+          "weight": 1
+        },
         {
           "article_id": "112",
           "title": "老天保佑Qwen救救阿里巴巴",
@@ -223,6 +328,32 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "在开发世界杯足球游戏的测试中，Seed与Gemini的表现被拿来直接对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seed",
+      "target": "minimax",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将Seed与MiniMax对比，指出MiniMax做出了国模SOTA而Seed尚未做出",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seed",
+      "target": "minimax-m4",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章标题及正文反复讨论MiniMax是否为“民办Seed”，并将两者技术路线（不蒸馏）进行类比",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -340,14 +471,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为参加基准测试的竞品模型",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "110"
+        "110",
+        "168"
       ],
       "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "文中对比Qwen性能领先字节Seed",
+          "weight": 1
+        },
         {
           "article_id": "110",
           "title": "葬AI基准测试更新：Seed 2.1 Pro急需摆脱平庸的重力",
@@ -470,18 +612,62 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发了Seed基础模型",
-      "weight": 5,
+      "weight": 9,
       "strength": 4,
-      "effective_weight": 25,
-      "article_count": 5,
+      "effective_weight": 45,
+      "article_count": 9,
       "evidence_articles": [
         "065",
         "110",
         "111",
         "112",
-        "144"
+        "144",
+        "168",
+        "183",
+        "185",
+        "190"
       ],
       "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "字节开发Seed大模型",
+          "weight": 1
+        },
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "Seed是字节跳动的大模型研发团队/产品",
+          "weight": 1
+        },
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "文中提到“字节Seed”，Seed是字节跳动的模型团队/产品",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "字节跳动开发Seed基座模型",
+          "weight": 1
+        },
         {
           "article_id": "144",
           "title": "客观评价字节阿里腾讯之Agent大战",
@@ -681,14 +867,25 @@
       "relation_type": "works_on",
       "type": "works_on",
       "label": "吴永辉负责接管和调教Seed模型团队",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "065"
+        "065",
+        "185"
       ],
       "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "吴永辉是Seed大总管",
+          "weight": 1
+        },
         {
           "article_id": "065",
           "title": "豆包有Seed，火山有种",
@@ -700,58 +897,297 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "周畅",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "周畅负责Seed的多模态交互与世界模型",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "周畅负责Seed的多模态交互与世界模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "唐晟宇",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "唐晟宇负责Seed强化学习",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "唐晟宇负责Seed强化学习",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "朱文佳",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "朱文佳负责Seed对话场景后训练",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "朱文佳负责Seed对话场景后训练",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "李成刚",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "李成刚负责Seed预训练",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "李成刚负责Seed预训练",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "梁汝波",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "梁汝波亲自对接Seed部门9个核心负责人以确保上下文无损耗",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "梁汝波亲自对接Seed部门9个核心负责人以确保上下文无损耗",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "王赢磊",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "王赢磊负责Seed AI数据与安全",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "王赢磊负责Seed AI数据与安全",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "王雨轩",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "王雨轩负责Seed语音",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "王雨轩负责Seed语音",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "秦禹嘉",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "秦禹嘉负责Seed办公场景后训练",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "秦禹嘉负责Seed办公场景后训练",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "项亮",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "项亮负责Seed Infra",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "项亮负责Seed Infra",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": [
     {
-      "source": "codex",
-      "target": "seed",
-      "score": 0.531,
-      "suggested_relation_type": "compares_to",
-      "reason": "共享 6 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [],
+      "source": "seed",
+      "target": "阿里巴巴",
+      "score": 0.7088,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 6 篇文章；共享 5 个邻居",
+      "evidence_article_ids": [
+        "065",
+        "112",
+        "144",
+        "168",
+        "185"
+      ],
       "status": "suggested"
     },
     {
       "source": "deepseek",
       "target": "seed",
-      "score": 0.52,
+      "score": 0.6149,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 1 篇文章；共享 6 个邻居",
+      "reason": "共同出现于 2 篇文章；共享 8 个邻居",
       "evidence_article_ids": [
-        "110"
+        "110",
+        "168"
       ],
-      "status": "suggested"
-    },
-    {
-      "source": "cherry-studio",
-      "target": "seed",
-      "score": 0.4941,
-      "suggested_relation_type": "compares_to",
-      "reason": "共享 7 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [],
       "status": "suggested"
     },
     {
       "source": "seed",
       "target": "阶跃星辰",
-      "score": 0.4571,
+      "score": 0.5191,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 1 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 1 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "110"
       ],
       "status": "suggested"
     },
     {
-      "source": "grok",
+      "source": "codex",
       "target": "seed",
-      "score": 0.4137,
+      "score": 0.4548,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 1 篇文章；共享 4 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "110"
-      ],
+      "reason": "共享 6 个邻居",
+      "evidence_article_ids": [],
+      "status": "suggested"
+    },
+    {
+      "source": "cherry-studio",
+      "target": "seed",
+      "score": 0.4411,
+      "suggested_relation_type": "compares_to",
+      "reason": "共享 7 个邻居",
+      "evidence_article_ids": [],
       "status": "suggested"
     }
   ]

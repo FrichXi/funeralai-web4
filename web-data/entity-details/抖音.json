@@ -4,12 +4,14 @@
     "name": "抖音",
     "type": "product",
     "description": "短视频内容平台，作者提到用Medeo生成的解说视频适合发布在该平台上做营销号起号。",
-    "mention_count": 64,
-    "article_count": 9,
+    "mention_count": 74,
+    "article_count": 10,
     "aliases": [
       "TikTok"
     ],
     "tags": [
+      "内容平台",
+      "出海",
       "字节跳动",
       "数据源",
       "本地生活",
@@ -19,8 +21,8 @@
       "社交",
       "营销号"
     ],
-    "references": 9,
-    "source_article_count": 9,
+    "references": 10,
+    "source_article_count": 10,
     "source_articles": [
       {
         "article_id": "062",
@@ -39,6 +41,15 @@
         "permalink": "/articles/160",
         "markdown_link": "articles/160_2026-10-22_葬爱咸鱼_豆包手机纯属豆姐痛机.md",
         "mention_count": 17
+      },
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 10
       },
       {
         "article_id": "063",
@@ -104,8 +115,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 12,
-    "composite_weight": 0.1881
+    "degree": 16,
+    "composite_weight": 0.1898
   },
   "links": [
     {
@@ -213,11 +224,50 @@
       ]
     },
     {
+      "source": "快手",
+      "target": "抖音",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "抖音两年时间超过了快手",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "抖音两年时间超过了快手",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "抖音",
       "target": "libtv",
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中评论“最后干抖音指日可待”，暗示LibTV未来可能与抖音形成竞争或替代关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "抖音",
+      "target": "快手",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "抖音两年时间超过了快手",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -257,18 +307,29 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动旗下拥有抖音",
-      "weight": 5,
+      "weight": 6,
       "strength": 4,
-      "effective_weight": 25,
-      "article_count": 5,
+      "effective_weight": 30,
+      "article_count": 6,
       "evidence_articles": [
         "040",
         "062",
         "063",
         "085",
-        "088"
+        "088",
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "抖音是字节跳动核心产品",
+          "weight": 1
+        },
         {
           "article_id": "088",
           "title": "读过豆包赚钱手册才敢自称懂AI",
@@ -424,27 +485,94 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "周受资",
+      "target": "抖音",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "周受资是TikTok负责人，剪映系业务向其汇报",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "周受资是TikTok负责人，剪映系业务向其汇报",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "张楠",
+      "target": "抖音",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "张楠2016年带队做抖音并使其超越快手",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "张楠2016年带队做抖音并使其超越快手",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": [
     {
       "source": "即梦",
       "target": "抖音",
-      "score": 0.5506,
+      "score": 0.7124,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "062",
+        "063",
+        "088",
+        "151",
+        "181"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "小云雀",
+      "target": "抖音",
+      "score": 0.5469,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "063",
-        "088",
-        "151"
+        "151",
+        "181"
       ],
       "status": "suggested"
     },
     {
       "source": "抖音",
       "target": "飞书",
-      "score": 0.4844,
+      "score": 0.4833,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -455,15 +583,15 @@
       "status": "suggested"
     },
     {
-      "source": "小云雀",
-      "target": "抖音",
-      "score": 0.4806,
-      "suggested_relation_type": "compares_to",
+      "source": "抖音",
+      "target": "陈冕",
+      "score": 0.4547,
+      "suggested_relation_type": "related",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "062",
-        "063",
-        "151"
+        "085",
+        "151",
+        "181"
       ],
       "status": "suggested"
     }

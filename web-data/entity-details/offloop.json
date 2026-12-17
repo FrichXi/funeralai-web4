@@ -1,0 +1,119 @@
+{
+  "node": {
+    "id": "offloop",
+    "name": "Offloop",
+    "type": "product",
+    "description": "尚晋创立的公司，正在构建Personal Agent产品",
+    "mention_count": 3,
+    "article_count": 2,
+    "aliases": [],
+    "tags": [
+      "Agent"
+    ],
+    "references": 2,
+    "source_article_count": 2,
+    "source_articles": [
+      {
+        "article_id": "178",
+        "title": "东半球首个 Personal Agent 大评测",
+        "date": "2026-11-25",
+        "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "permalink": "/articles/178",
+        "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "176",
+        "title": "Agent大评测指南",
+        "date": "2026-11-23",
+        "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "permalink": "/articles/176",
+        "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 3,
+    "composite_weight": 0.0305
+  },
+  "links": [
+    {
+      "source": "offloop",
+      "target": "miulifebench",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "Offloop（尚晋）开发并开源了MiuLifeBench",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "Offloop（尚晋）开发并开源了MiuLifeBench",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "尚晋",
+      "target": "offloop",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "尚晋是Offloop的创始人兼CEO",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "尚晋是Offloop的创始人兼CEO",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "凯一",
+      "target": "offloop",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "凯一过去半年给Offloop做过评测相关工作或进行过交流",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "176"
+      ],
+      "evidences": [
+        {
+          "article_id": "176",
+          "title": "Agent大评测指南",
+          "permalink": "/articles/176",
+          "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "date": "2026-11-23",
+          "label": "凯一过去半年给Offloop做过评测相关工作或进行过交流",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

@@ -4,9 +4,11 @@
     "name": "微信",
     "type": "product",
     "description": "腾讯旗下国民社交软件，文中指出其未对Today.ai开放连接权限",
-    "mention_count": 31,
-    "article_count": 8,
-    "aliases": [],
+    "mention_count": 33,
+    "article_count": 9,
+    "aliases": [
+      "WeChat"
+    ],
     "tags": [
       "IM",
       "前端All in One",
@@ -14,10 +16,11 @@
       "社交",
       "社交平台",
       "社交软件",
+      "超级App",
       "通讯软件"
     ],
-    "references": 8,
-    "source_article_count": 8,
+    "references": 9,
+    "source_article_count": 9,
     "source_articles": [
       {
         "article_id": "064",
@@ -54,6 +57,15 @@
         "permalink": "/articles/097",
         "markdown_link": "articles/097_2026-05-28_沐秋_光帆耳机拒绝长发男.md",
         "mention_count": 4
+      },
+      {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 2
       },
       {
         "article_id": "067",
@@ -93,7 +105,7 @@
       }
     ],
     "degree": 10,
-    "composite_weight": 0.1228
+    "composite_weight": 0.1054
   },
   "links": [
     {
@@ -219,15 +231,26 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "腾讯拥有微信",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "055",
-        "102"
+        "102",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "微信是腾讯开发的社交产品",
+          "weight": 1
+        },
         {
           "article_id": "102",
           "title": "腾讯做了一堆情感陪伴Agent",
@@ -308,14 +331,25 @@
       "relation_type": "works_on",
       "type": "works_on",
       "label": "张小龙与微信高度绑定",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "064"
+        "064",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "张小龙（龙哥）是微信的核心负责人",
+          "weight": 1
+        },
         {
           "article_id": "064",
           "title": "Elys应该做成AI内涵段子",
@@ -333,7 +367,7 @@
     {
       "source": "微信",
       "target": "飞书",
-      "score": 0.5337,
+      "score": 0.5345,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -342,6 +376,20 @@
         "097",
         "102",
         "154"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "微信",
+      "target": "豆包",
+      "score": 0.4661,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "064",
+        "097",
+        "154",
+        "175"
       ],
       "status": "suggested"
     }

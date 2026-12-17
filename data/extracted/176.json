@@ -1,0 +1,188 @@
+{
+  "article": {
+    "id": "176",
+    "title": "Agent大评测指南",
+    "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+    "date": "2026-11-23",
+    "author": "沐秋",
+    "content_hash": "54a7a03cc1a7a93c8ef46796e5c60090a2b25a075a1b7d98cc3ebd81dbc4d792"
+  },
+  "entities": [
+    {
+      "id": "凯一",
+      "name": "凯一",
+      "type": "person",
+      "description": "本文实际作者，拥有Agent项目评测经验，曾为多个创业项目提供评测服务",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": [
+        "Agent评测专家"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "company",
+      "description": "发布了Agent评测工程实践文章及Claude模型的公司",
+      "mention_count": 3,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "Agent评测"
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "type": "product",
+      "description": "Anthropic开发的大语言模型，文中提及训练了大量设计风格数据",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "manus",
+      "name": "Manus",
+      "type": "product",
+      "description": "文中作为Agent评测案例提及的公司，提出了基于语言学的隐喻率指标",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "id": "offloop",
+      "name": "Offloop",
+      "type": "product",
+      "description": "凯一曾进行过评测或交流的通用Agent形态项目",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "peak",
+      "name": "Peak",
+      "type": "person",
+      "description": "被描述为了解模型、落地及产品，适合负责Agent项目的关键人物",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "Agent负责人",
+        "产品专家"
+      ]
+    },
+    {
+      "id": "persom",
+      "name": "Persom",
+      "type": "product",
+      "description": "凯一曾进行过评测或交流的通用Agent形态项目",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "tabbit-browser",
+      "name": "Tabbit Browser",
+      "type": "product",
+      "description": "凯一曾进行过评测或交流的通用Agent形态项目",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "Agent",
+        "浏览器"
+      ]
+    },
+    {
+      "id": "小红",
+      "name": "小红",
+      "type": "person",
+      "description": "文中提到的负责搞公司战略的战略家",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "战略家"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Manus",
+      "target": "Peak",
+      "relation_type": "compares_to",
+      "label": "文中以Manus为例，指出搞Agent需要像Peak这样懂模型和产品的人",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "Manus",
+      "target": "小红",
+      "relation_type": "compares_to",
+      "label": "文中以Manus为例，指出搞公司需要像小红这样的战略家",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "Anthropic",
+      "target": "Claude",
+      "relation_type": "develops",
+      "label": "Claude是Anthropic开发的模型产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "凯一",
+      "target": "Offloop",
+      "relation_type": "works_on",
+      "label": "凯一过去半年给Offloop做过评测相关工作或进行过交流",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "凯一",
+      "target": "Persom",
+      "relation_type": "works_on",
+      "label": "凯一过去半年给Persom做过评测相关工作或进行过交流",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "凯一",
+      "target": "Tabbit Browser",
+      "relation_type": "works_on",
+      "label": "凯一过去半年给Tabbit Browser做过评测相关工作或进行过交流",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 9,
+    "relationship_count": 6,
+    "pruned_entities": [
+      {
+        "name": "OpenAI",
+        "reason": "low-signal"
+      },
+      {
+        "name": "沐秋",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

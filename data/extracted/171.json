@@ -1,0 +1,217 @@
+{
+  "article": {
+    "id": "171",
+    "title": "Kimi开启模型大外包时代",
+    "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+    "date": "2026-11-13",
+    "author": "骡子马",
+    "content_hash": "e4d53ed10068bada0640bd0cf530f006983fa18db7b88f20aac35160829d932c"
+  },
+  "entities": [
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "type": "product",
+      "description": "月之暗面开发的人工智能助手产品，文中重点讨论其3D生成能力与模型外包策略",
+      "mention_count": 44,
+      "aliases": [
+        "Kimi 3.1 Pro"
+      ],
+      "tags": [
+        "AI助手",
+        "3D生成",
+        "模型外包"
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "type": "product",
+      "description": "OpenAI开发的AI产品，文中作为Kimi在3D游戏生成方面的对比对象",
+      "mention_count": 17,
+      "aliases": [
+        "ChatGPT 6 Astra"
+      ],
+      "tags": [
+        "AI助手",
+        "3D生成"
+      ]
+    },
+    {
+      "id": "tripo",
+      "name": "Tripo",
+      "type": "product",
+      "description": "3D模型生成工具，被Kimi集成用于人物/动物等高模生成",
+      "mention_count": 14,
+      "aliases": [],
+      "tags": [
+        "3D生成",
+        "API服务"
+      ]
+    },
+    {
+      "id": "沐秋",
+      "name": "沐秋",
+      "type": "person",
+      "description": "行业评论者，对Kimi调用Tripo生成3D模型的实用性提出批评",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": [
+        "行业评论"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "company",
+      "description": "AI公司，文中被提及作为行业对标对象",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "大模型公司"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "company",
+      "description": "ChatGPT的开发公司，文中被提及作为行业对标对象",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "大模型公司"
+      ]
+    },
+    {
+      "id": "hy4",
+      "name": "Hy4",
+      "type": "company",
+      "description": "由姚顺雨带领的团队/公司，在3D游戏领域紧随Kimi之后",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "姚顺雨",
+      "name": "姚顺雨",
+      "type": "person",
+      "description": "Hy4项目的负责人，被提及跟随Kimi进行3D游戏运动探索",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": []
+    },
+    {
+      "id": "月之暗面",
+      "name": "月之暗面",
+      "type": "company",
+      "description": "Kimi的母公司，被指在3D建模上调用外部工具Tripo",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大模型公司"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ChatGPT",
+      "target": "Kimi",
+      "relation_type": "compares_to",
+      "label": "文章通过多个案例详细对比了Kimi与ChatGPT在3D游戏生成方面的效果差异",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Hy4",
+      "target": "Kimi",
+      "relation_type": "compares_to",
+      "label": "Hy4被描述为紧随Kimi之后在3D游戏运动方面跟风",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "Kimi",
+      "relation_type": "competes_with",
+      "label": "两者在3D生成和游戏制作领域存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "沐秋",
+      "target": "Kimi",
+      "relation_type": "criticizes",
+      "label": "沐秋认为Kimi调用Tripo生成3D壳子没有实际用处，只是hack心智的工具",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "OpenAI",
+      "target": "ChatGPT",
+      "relation_type": "develops",
+      "label": "OpenAI是ChatGPT的开发公司（基于常识及文中语境推断）",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "月之暗面",
+      "target": "Kimi",
+      "relation_type": "develops",
+      "label": "月之暗面是Kimi的开发公司",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "姚顺雨",
+      "target": "Hy4",
+      "relation_type": "founder_of",
+      "label": "文中明确提到'姚顺雨带领的Hy4'",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "Kimi",
+      "target": "Tripo",
+      "relation_type": "integrates_with",
+      "label": "Kimi在生成人物/动物3D模型时调用Tripo服务",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Tripo",
+      "target": "月之暗面",
+      "relation_type": "partners_with",
+      "label": "文章指出月之暗面（Kimi）与Tripo进行强强联合的商业合作",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 9,
+    "relationship_count": 9,
+    "pruned_entities": [
+      {
+        "name": "Meshy",
+        "reason": "low-signal"
+      },
+      {
+        "name": "Rodin",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

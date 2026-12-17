@@ -1,0 +1,59 @@
+{
+  "node": {
+    "id": "terminal-bench-4-0",
+    "name": "Terminal-Bench 4.0",
+    "type": "product",
+    "description": "被BLE项目审查出存在严重参考答案错误和评分逻辑缺陷的Benchmark数据集",
+    "mention_count": 6,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "Benchmark",
+      "缺陷案例"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "188",
+        "title": "一切Bench都该被Bench",
+        "date": "2026-12-14",
+        "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "permalink": "/articles/188",
+        "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "mention_count": 6
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0228
+  },
+  "links": [
+    {
+      "source": "benchmarks-last-exam",
+      "target": "terminal-bench-4-0",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BLE审查发现Terminal-Bench 4.0存在参考答案自相矛盾、版本错配及时间轴硬截断等严重缺陷",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "BLE审查发现Terminal-Bench 4.0存在参考答案自相矛盾、版本错配及时间轴硬截断等严重缺陷",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

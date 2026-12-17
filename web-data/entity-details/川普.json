@@ -4,21 +4,23 @@
     "name": "川普",
     "type": "person",
     "description": "在文中被用来衡量马斯克的舆论影响力和炒作能力的政治人物。",
-    "mention_count": 10,
-    "article_count": 3,
+    "mention_count": 14,
+    "article_count": 4,
     "aliases": [
       "Trump",
       "川子",
       "特朗普"
     ],
     "tags": [
+      "AI监管",
       "意见领袖",
+      "政治",
       "比喻对象",
       "股神",
       "高权重节点"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
       {
         "article_id": "060",
@@ -39,6 +41,15 @@
         "mention_count": 6
       },
       {
+        "article_id": "180",
+        "title": "Anthropic做烂AI行业",
+        "date": "2026-11-27",
+        "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "permalink": "/articles/180",
+        "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "mention_count": 4
+      },
+      {
         "article_id": "028",
         "title": "a16z是一家媒体公司",
         "date": "2025-10-14",
@@ -48,8 +59,8 @@
         "mention_count": 3
       }
     ],
-    "degree": 4,
-    "composite_weight": 0.0369
+    "degree": 5,
+    "composite_weight": 0.048
   },
   "links": [
     {
@@ -129,6 +140,32 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "川普",
+      "target": "dario-amodei",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "特朗普批评Dario假装完美小天使，并争夺AI管控定义权",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "180"
+      ],
+      "evidences": [
+        {
+          "article_id": "180",
+          "title": "Anthropic做烂AI行业",
+          "permalink": "/articles/180",
+          "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "date": "2026-11-27",
+          "label": "特朗普批评Dario假装完美小天使，并争夺AI管控定义权",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": []

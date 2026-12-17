@@ -1,0 +1,300 @@
+{
+  "article": {
+    "id": "166",
+    "title": "梁圣做空Anthropic",
+    "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+    "date": "2026-11-06",
+    "author": "葬爱咸鱼",
+    "content_hash": "685c2e01d1a7cd9cd6f3915db873beec822456187bd807b6953e8300a9c9c697"
+  },
+  "entities": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "company",
+      "description": "AI模型公司，Claude开发商，文中被指估值过高、算力支出过大",
+      "mention_count": 8,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "Tokenmaxxing"
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "type": "product",
+      "description": "Anthropic开发的大模型产品，文中作为Tokenmaxxing的代表被讨论",
+      "mention_count": 7,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "编程Agent"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "type": "company",
+      "description": "AI模型公司，文中提及其v4.1 flash模型满足了绝大部分任务需求",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "高性价比"
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek v4.1 flash",
+      "type": "product",
+      "description": "DeepSeek推出的模型版本，文中认为其卡住了快好省的生态位",
+      "mention_count": 5,
+      "aliases": [],
+      "tags": [
+        "推理模型",
+        "高性价比"
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "type": "product",
+      "description": "OpenAI旗下AI应用，文中指出其周活超9亿但付费率不到6%",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "AI应用",
+        "C端产品"
+      ]
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "type": "person",
+      "description": "Anthropic创始人，文中被称为Dario，被批评妄想把税收到2030年之后",
+      "mention_count": 2,
+      "aliases": [
+        "Dario"
+      ],
+      "tags": [
+        "CEO"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "company",
+      "description": "ChatGPT开发商，文中提及准备上市且市值上万亿",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "AI巨头"
+      ]
+    },
+    {
+      "id": "拼多多",
+      "name": "拼多多",
+      "type": "company",
+      "description": "电商平台，文中作为比喻对象，用于类比梁圣做空Anthropic的行为",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "互联网大厂",
+        "比喻对象"
+      ]
+    },
+    {
+      "id": "dax",
+      "name": "Dax",
+      "type": "person",
+      "description": "OpenCode联合创始人，实测了GB300机柜处理DeepSeek token的能力",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "联合创始人"
+      ]
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "type": "product",
+      "description": "流行的编程Agent工具，其联合创始人Dax进行了算力测算",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "编程Agent"
+      ]
+    },
+    {
+      "id": "梁圣",
+      "name": "梁圣",
+      "type": "person",
+      "description": "文章标题及结尾提及的人物，被描述为做空Anthropic的复仇者赛道人物",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "做空"
+      ]
+    },
+    {
+      "id": "英伟达",
+      "name": "英伟达",
+      "type": "company",
+      "description": "AI算力芯片厂商，文中提到其与模型厂存在循环合同关系",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "算力",
+        "芯片"
+      ]
+    },
+    {
+      "id": "豆包app",
+      "name": "豆包App",
+      "type": "product",
+      "description": "字节跳动旗下AI应用，文中举例说明其满足了普通人的日常AGI需求",
+      "mention_count": 1,
+      "aliases": [
+        "豆包"
+      ],
+      "tags": [
+        "AI应用",
+        "C端产品"
+      ]
+    },
+    {
+      "id": "阿里巴巴",
+      "name": "阿里巴巴",
+      "type": "company",
+      "description": "电商/科技公司，文中作为比喻对象，指代被拼多多做空的标的",
+      "mention_count": 1,
+      "aliases": [
+        "阿里"
+      ],
+      "tags": [
+        "互联网大厂",
+        "比喻对象"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Dax",
+      "target": "OpenCode",
+      "relation_type": "co_founded",
+      "label": "文中明确陈述“它的联合创始人Dax”",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "Anthropic",
+      "target": "OpenAI",
+      "relation_type": "compares_to",
+      "label": "文中将两者并列为美股即将承接的上万亿市值AI公司，且都面临泡沫破裂风险",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "豆包App",
+      "relation_type": "compares_to",
+      "label": "文中分别以豆包App和ChatGPT为例，说明国内外普通人AGI需求已被满足的现状，构成平行对比",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "Claude",
+      "target": "DeepSeek v4.1 flash",
+      "relation_type": "compares_to",
+      "label": "文中对比两者定位：Claude满足金字塔顶端极少数需求，DeepSeek v4.1 flash满足绝大部分快好省需求",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "拼多多",
+      "target": "梁圣",
+      "relation_type": "compares_to",
+      "label": "文中明确表述“梁圣像拼多多做空阿里一样做空Anthropic”，将梁圣的行为模式与拼多多进行类比",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "拼多多",
+      "target": "阿里巴巴",
+      "relation_type": "competes_with",
+      "label": "文中提及“拼多多做空阿里”，反映了两者在商业历史上的竞争/对立关系作为背景喻体",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "梁圣",
+      "target": "Anthropic",
+      "relation_type": "criticizes",
+      "label": "文章标题及正文核心观点均为梁圣看空/做空Anthropic，批评其估值泡沫和不可持续性",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Anthropic",
+      "target": "Claude",
+      "relation_type": "develops",
+      "label": "文中多次提及Claude是Anthropic的产品，如“API调用Claude”、“Anthropic的收入增长”",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "DeepSeek",
+      "target": "DeepSeek v4.1 flash",
+      "relation_type": "develops",
+      "label": "DeepSeek v4.1 flash是DeepSeek公司的模型产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "Dario Amodei",
+      "target": "Anthropic",
+      "relation_type": "founder_of",
+      "label": "文中提到“Dario办的天主教会”，暗示Dario是Anthropic的掌舵人/创始人",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "Anthropic",
+      "target": "英伟达",
+      "relation_type": "partners_with",
+      "label": "文中提到“美国大公司、模型厂和英伟达之间早已铁索连舟，循环合同、循环贷款”，暗示深度绑定与合作",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "Dax",
+      "target": "DeepSeek v4.1 flash",
+      "relation_type": "works_on",
+      "label": "Dax对DeepSeek v4.1 flash进行了实测和数据分析，虽非开发者但在该语境下对其有深度工作/研究关系；或更准确理解为针对该产品的测试行为。鉴于works_on定义为人→产品参与开发，此处若严格遵循定义可能不适用，但考虑到他是通过OpenCode实测该产品，体现了紧密的技术关联。注：根据Prompt约束'如果人参与某产品团队工作应提取works_...",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "low"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 14,
+    "relationship_count": 12,
+    "pruned_entities": [],
+    "provider": "dashscope"
+  }
+}

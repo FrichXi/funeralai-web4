@@ -1,0 +1,98 @@
+{
+  "node": {
+    "id": "h20",
+    "name": "H20",
+    "type": "product",
+    "description": "英伟达新款对华特供芯片，2025年4月起需申请许可证",
+    "mention_count": 2,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "GPU",
+      "合规芯片"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 3,
+    "composite_weight": 0.0237
+  },
+  "links": [
+    {
+      "source": "h20",
+      "target": "h800",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "H20是H800之后更新的合规芯片，性能进一步降低",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "H20是H800之后更新的合规芯片，性能进一步降低",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "h800",
+      "target": "h20",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "H20是H800之后更新的合规芯片，性能进一步降低",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "英伟达",
+      "target": "h20",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "英伟达新款对华合规芯片",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "英伟达新款对华合规芯片",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

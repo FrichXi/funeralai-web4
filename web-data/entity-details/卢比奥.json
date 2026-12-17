@@ -1,0 +1,87 @@
+{
+  "node": {
+    "id": "卢比奥",
+    "name": "卢比奥",
+    "type": "person",
+    "description": "美国政客/国务卿，文中被指推动针对黄仁勋的调查和芯片禁运",
+    "mention_count": 6,
+    "article_count": 1,
+    "aliases": [
+      "Marco Rubio"
+    ],
+    "tags": [
+      "政治斗争",
+      "芯片禁运"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "172",
+        "title": "黄仁勋做空美国AI",
+        "date": "2026-11-15",
+        "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "permalink": "/articles/172",
+        "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "mention_count": 6
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.026
+  },
+  "links": [
+    {
+      "source": "david-sacks",
+      "target": "卢比奥",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "David Sacks批评卢比奥拿媒体当枪使且毫无担当",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "David Sacks批评卢比奥拿媒体当枪使且毫无担当",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "卢比奥",
+      "target": "黄仁勋",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "卢比奥主持起草警告备忘录，推动针对黄仁勋的调查和政治打击",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "卢比奥主持起草警告备忘录，推动针对黄仁勋的调查和政治打击",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

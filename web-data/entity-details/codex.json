@@ -4,8 +4,8 @@
     "name": "Codex",
     "type": "product",
     "description": "AI编程/代理工具，文中作为本地Agent的代表被Raft和Tutti集成或模拟",
-    "mention_count": 54,
-    "article_count": 22,
+    "mention_count": 60,
+    "article_count": 23,
     "aliases": [
       "Codex SDK",
       "codex",
@@ -20,6 +20,7 @@
       "Coding agent",
       "OpenAI工具",
       "代码助手",
+      "代码工具",
       "代码模型",
       "代码生成",
       "代码辅助",
@@ -30,9 +31,18 @@
       "校对",
       "编程Agent"
     ],
-    "references": 22,
-    "source_article_count": 22,
+    "references": 23,
+    "source_article_count": 23,
     "source_articles": [
+      {
+        "article_id": "174",
+        "title": "Personal Agent是我的赛博爹",
+        "date": "2026-11-19",
+        "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "permalink": "/articles/174",
+        "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "mention_count": 6
+      },
       {
         "article_id": "120",
         "title": "Raft说明AI应用不会亡！",
@@ -232,8 +242,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 39,
-    "composite_weight": 0.3854
+    "degree": 46,
+    "composite_weight": 0.3661
   },
   "links": [
     {
@@ -558,6 +568,84 @@
       ]
     },
     {
+      "source": "codex",
+      "target": "workbuddy",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Workbuddy与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "文中将Workbuddy与Codex并列，认为其占据电脑端具有先发优势",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "codex",
+      "target": "千问办公",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将千问办公与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "文中将千问办公与Codex并列，认为其占据电脑端具有先发优势",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "codex",
+      "target": "豆包工作",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将豆包工作与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "文中将豆包工作与Codex并列，认为其占据电脑端具有先发优势",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "creative-os",
       "target": "codex",
       "relation_type": "compares_to",
@@ -641,6 +729,45 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章提到TapNow声称自己是「AI创作界的Codex」，将自身产品能力与Codex进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "workbuddy",
+      "target": "codex",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Workbuddy与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "千问办公",
+      "target": "codex",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将千问办公与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "豆包工作",
+      "target": "codex",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将豆包工作与Codex并列，认为其占据电脑端具有先发优势",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -856,14 +983,25 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "Codex被指代为OpenAI的产品标杆",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "103"
+        "103",
+        "174"
       ],
       "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "OpenAI开发了代码工具Codex",
+          "weight": 1
+        },
         {
           "article_id": "103",
           "title": "Kimi看天讨饭吃",
@@ -950,6 +1088,32 @@
           "path": "articles/090_2026-05-12_葬爱咸鱼_Bloome重做元宝派.md",
           "date": "2026-05-12",
           "label": "Conductor可以方便地打开使用Codex",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "codex",
+      "target": "dots",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Codex集成了Dots的入口，允许Dots直接接管任务线",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "Codex集成了Dots的入口，允许Dots直接接管任务线",
           "weight": 1
         }
       ]
@@ -1115,7 +1279,7 @@
     {
       "source": "codex",
       "target": "qwen",
-      "score": 0.7783,
+      "score": 0.7722,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1128,11 +1292,26 @@
       "status": "suggested"
     },
     {
+      "source": "codex",
+      "target": "deepseek",
+      "score": 0.7397,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 5 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "088",
+        "103",
+        "105",
+        "109",
+        "136"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "anthropic",
       "target": "codex",
-      "score": 0.73,
+      "score": 0.7295,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 6 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "066",
         "103",
@@ -1145,7 +1324,7 @@
     {
       "source": "cherry-studio",
       "target": "codex",
-      "score": 0.7083,
+      "score": 0.7054,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1157,30 +1336,17 @@
       "status": "suggested"
     },
     {
-      "source": "bloome",
-      "target": "codex",
-      "score": 0.6129,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "089",
-        "090",
-        "120"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "codex",
-      "target": "deepseek",
-      "score": 0.6117,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
+      "target": "飞书",
+      "score": 0.661,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "088",
-        "103",
-        "105",
-        "109",
-        "136"
+        "090",
+        "102",
+        "120",
+        "124"
       ],
       "status": "suggested"
     }

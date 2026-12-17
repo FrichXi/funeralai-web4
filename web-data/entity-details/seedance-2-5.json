@@ -3,16 +3,21 @@
     "id": "seedance-2-5",
     "name": "Seedance 2.5",
     "type": "product",
-    "description": "字节跳动推出的视频生成模型，主打电影质感但复杂动作连贯性倒退",
-    "mention_count": 20,
-    "article_count": 2,
-    "aliases": [],
+    "description": "字节跳动旗下的视频生成模型，被文中作为画质和综合能力的标杆(SOTA)",
+    "mention_count": 46,
+    "article_count": 4,
+    "aliases": [
+      "SD 2.5"
+    ],
     "tags": [
+      "AI模型",
+      "SOTA",
+      "字节跳动",
       "视频模型",
       "视频生成"
     ],
-    "references": 2,
-    "source_article_count": 2,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
       {
         "article_id": "130",
@@ -24,6 +29,24 @@
         "mention_count": 18
       },
       {
+        "article_id": "179",
+        "title": "Sand ai进冕店",
+        "date": "2026-11-26",
+        "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "permalink": "/articles/179",
+        "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "mention_count": 17
+      },
+      {
+        "article_id": "186",
+        "title": "Happy和Wan活了一下",
+        "date": "2026-12-10",
+        "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "permalink": "/articles/186",
+        "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "mention_count": 9
+      },
+      {
         "article_id": "127",
         "title": "MiniMax用H3窃取大结果",
         "date": "2026-08-02",
@@ -33,8 +56,8 @@
         "mention_count": 2
       }
     ],
-    "degree": 7,
-    "composite_weight": 0.0859
+    "degree": 14,
+    "composite_weight": 0.1654
   },
   "links": [
     {
@@ -59,6 +82,58 @@
           "path": "articles/130_2026-08-07_葬爱咸鱼_致视频模型：群众不喜闻乐见，你算老几.md",
           "date": "2026-08-07",
           "label": "在人体接龙等创意场景中，Seedance 2.5的表现不如Grok Imagine 1.5",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "happywan",
+      "target": "seedance-2-5",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心论述：HappyWan在运镜和调度上优于Seedance 2.5，但在画质细节上略逊，且价格仅为后者1/3",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "186"
+      ],
+      "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "文章核心论述：HappyWan在运镜和调度上优于Seedance 2.5，但在画质细节上略逊，且价格仅为后者1/3",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "magi-2",
+      "target": "seedance-2-5",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心对比关系，从价格、画质、指令遵循等多维度进行评测对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "文章核心对比关系，从价格、画质、指令遵循等多维度进行评测对比",
           "weight": 1
         }
       ]
@@ -95,6 +170,32 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "在人体接龙等创意场景中，Seedance 2.5的表现不如Grok Imagine 1.5",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance-2-5",
+      "target": "happywan",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心论述：HappyWan在运镜和调度上优于Seedance 2.5，但在画质细节上略逊，且价格仅为后者1/3",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance-2-5",
+      "target": "magi-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心对比关系，从价格、画质、指令遵循等多维度进行评测对比",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -155,19 +256,95 @@
       "evidences": []
     },
     {
+      "source": "seedance-2-5",
+      "target": "wan系列",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Wan系列在Seedance 2.0/2.5发布后受到冲击",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "186"
+      ],
+      "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "文中提到Wan系列在Seedance 2.0/2.5发布后受到冲击",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "wan系列",
+      "target": "seedance-2-5",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Wan系列在Seedance 2.0/2.5发布后受到冲击",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "沐秋",
+      "target": "seedance-2-5",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "沐秋批评Seedance 2.5在长镜头生成时一直暂停并用遮罩欺骗用户",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "186"
+      ],
+      "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "沐秋批评Seedance 2.5在长镜头生成时一直暂停并用遮罩欺骗用户",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "字节跳动",
       "target": "seedance-2-5",
       "relation_type": "develops",
       "type": "develops",
       "label": "Seedance 2.5是字节跳动的视频模型",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "130"
+        "130",
+        "186"
       ],
       "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "字节跳动开发了Seedance 2.5模型",
+          "weight": 1
+        },
         {
           "article_id": "130",
           "title": "致视频模型：群众不喜闻乐见，你算老几",

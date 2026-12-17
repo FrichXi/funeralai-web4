@@ -4,13 +4,14 @@
     "name": "Claude",
     "type": "product",
     "description": "Anthropic 的模型系列，文中评测显示其信息量高于 GPT，且 Fable-5 版本隐喻率最高",
-    "mention_count": 239,
-    "article_count": 40,
+    "mention_count": 260,
+    "article_count": 46,
     "aliases": [
       "CC",
       "CC SDK",
       "Claude 3.5 Sonnet",
       "Claude Code",
+      "Claude Code Desktop",
       "Claude Fable-5",
       "Claude Opus 4.5",
       "Claude Opus 4.8",
@@ -31,6 +32,7 @@
       "AI Agent",
       "AI写作",
       "AI大模型",
+      "AI安全",
       "AI工具",
       "AI编程",
       "Agent",
@@ -46,6 +48,7 @@
       "云端AI",
       "云端Agent",
       "人味",
+      "代码工具",
       "代码生成",
       "代码质量",
       "写作能力",
@@ -59,6 +62,7 @@
       "本地环境",
       "本地环境AI",
       "标杆模型",
+      "测试环境",
       "独立开发者",
       "环境",
       "终端工具",
@@ -67,11 +71,12 @@
       "编程产品",
       "编程工具",
       "编程式写作",
+      "编程能力",
       "通用引擎",
       "闭源模型"
     ],
-    "references": 40,
-    "source_article_count": 40,
+    "references": 46,
+    "source_article_count": 46,
     "source_articles": [
       {
         "article_id": "024",
@@ -171,6 +176,24 @@
         "permalink": "/articles/030",
         "markdown_link": "articles/030_2025-10-20_葬爱咸鱼_Agent OS的本地入口.md",
         "mention_count": 9
+      },
+      {
+        "article_id": "174",
+        "title": "Personal Agent是我的赛博爹",
+        "date": "2026-11-19",
+        "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "permalink": "/articles/174",
+        "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "mention_count": 7
+      },
+      {
+        "article_id": "166",
+        "title": "梁圣做空Anthropic",
+        "date": "2026-11-06",
+        "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "permalink": "/articles/166",
+        "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "mention_count": 7
       },
       {
         "article_id": "060",
@@ -317,6 +340,33 @@
         "mention_count": 3
       },
       {
+        "article_id": "180",
+        "title": "Anthropic做烂AI行业",
+        "date": "2026-11-27",
+        "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "permalink": "/articles/180",
+        "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "176",
+        "title": "Agent大评测指南",
+        "date": "2026-11-23",
+        "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "permalink": "/articles/176",
+        "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "172",
+        "title": "黄仁勋做空美国AI",
+        "date": "2026-11-15",
+        "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "permalink": "/articles/172",
+        "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "154",
         "title": "个人主义才能救AI",
         "date": "2026-09-27",
@@ -351,6 +401,15 @@
         "permalink": "/articles/100",
         "markdown_link": "articles/100_2026-06-07_沐秋_网吧黑客松里有真黑客.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "169",
+        "title": "本本分分LongCat",
+        "date": "2026-11-11",
+        "path": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+        "permalink": "/articles/169",
+        "markdown_link": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+        "mention_count": 1
       },
       {
         "article_id": "145",
@@ -434,8 +493,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 87,
-    "composite_weight": 0.8648
+    "degree": 97,
+    "composite_weight": 0.8196
   },
   "links": [
     {
@@ -621,6 +680,58 @@
           "path": "articles/142_2026-09-01_葬爱咸鱼_大模型拿大结果指南.md",
           "date": "2026-09-01",
           "label": "在复杂DMA场景及物理流体能力等方面进行对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "claude",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中对比两者定位：Claude满足金字塔顶端极少数需求，DeepSeek v4.1 flash满足绝大部分快好省需求",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文中对比两者定位：Claude满足金字塔顶端极少数需求，DeepSeek v4.1 flash满足绝大部分快好省需求",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "claude",
+      "target": "duet",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中指出Duet太像Claude Code Desktop，且两者尚未打通",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "文中指出Duet太像Claude Code Desktop，且两者尚未打通",
           "weight": 1
         }
       ]
@@ -884,6 +995,32 @@
           "path": "articles/066_2026-02-24_葬爱咸鱼_AI编程创造世界.md",
           "date": "2026-02-24",
           "label": "Kimi code与Claude code被作为编程Agent进行比较，体验略逊",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "claude",
+      "target": "longcat",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到LongCat总对标一年前的Claude模型",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "文中提到LongCat总对标一年前的Claude模型",
           "weight": 1
         }
       ]
@@ -1186,6 +1323,32 @@
       "evidences": []
     },
     {
+      "source": "deepseek-v4-1-flash",
+      "target": "claude",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中对比两者定位：Claude满足金字塔顶端极少数需求，DeepSeek v4.1 flash满足绝大部分快好省需求",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "duet",
+      "target": "claude",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中指出Duet太像Claude Code Desktop，且两者尚未打通",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "gemini",
       "target": "claude",
       "relation_type": "compares_to",
@@ -1282,6 +1445,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "Kimi code与Claude code被作为编程Agent进行比较，体验略逊",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "longcat",
+      "target": "claude",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到LongCat总对标一年前的Claude模型",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -1524,6 +1700,32 @@
           "path": "articles/027_2025-10-09_葬爱咸鱼_AI写作指南3.0编程式写作.md",
           "date": "2025-10-09",
           "label": "同为可用于写作和编程的Agent工具",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "claude",
+      "target": "deepseek",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "DeepSeek以低推理成本打破了Claude等闭源模型的垄断地位",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "DeepSeek以低推理成本打破了Claude等闭源模型的垄断地位",
           "weight": 1
         }
       ]
@@ -1783,6 +1985,19 @@
       "evidences": []
     },
     {
+      "source": "deepseek",
+      "target": "claude",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "DeepSeek以低推理成本打破了Claude等闭源模型的垄断地位",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "gemini",
       "target": "claude",
       "relation_type": "competes_with",
@@ -1892,10 +2107,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "Anthropic是Claude Code的服务提供商与开发方",
-      "weight": 12,
+      "weight": 16,
       "strength": 4,
-      "effective_weight": 48,
-      "article_count": 9,
+      "effective_weight": 68,
+      "article_count": 13,
       "evidence_articles": [
         "024",
         "031",
@@ -1905,7 +2120,11 @@
         "070",
         "103",
         "105",
-        "109"
+        "109",
+        "166",
+        "174",
+        "176",
+        "180"
       ],
       "evidences": [
         {
@@ -1937,6 +2156,46 @@
           "date": "2025-09-22",
           "label": "Anthropic是Claude Code的服务提供商与开发方",
           "weight": 2
+        },
+        {
+          "article_id": "180",
+          "title": "Anthropic做烂AI行业",
+          "permalink": "/articles/180",
+          "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "date": "2026-11-27",
+          "label": "Anthropic开发了Claude模型",
+          "weight": 1
+        },
+        {
+          "article_id": "176",
+          "title": "Agent大评测指南",
+          "permalink": "/articles/176",
+          "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "date": "2026-11-23",
+          "label": "Claude是Anthropic开发的模型产品",
+          "weight": 1
+        },
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "Anthropic开发了代码工具Claude Code",
+          "weight": 1
+        },
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文中多次提及Claude是Anthropic的产品，如“API调用Claude”、“Anthropic的收入增长”",
+          "weight": 1
         },
         {
           "article_id": "105",
@@ -2265,6 +2524,32 @@
     },
     {
       "source": "claude",
+      "target": "ego-lite",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Ego Lite作为Agent调用工具，隐含与大模型（如Claude）的集成关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "180"
+      ],
+      "evidences": [
+        {
+          "article_id": "180",
+          "title": "Anthropic做烂AI行业",
+          "permalink": "/articles/180",
+          "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "date": "2026-11-27",
+          "label": "Ego Lite作为Agent调用工具，隐含与大模型（如Claude）的集成关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "claude",
       "target": "flova",
       "relation_type": "integrates_with",
       "type": "integrates_with",
@@ -2411,6 +2696,32 @@
           "path": "articles/024_2025-09-22_葬爱咸鱼_像编程一样写作.md",
           "date": "2025-09-22",
           "label": "作者将Claude Code的后端模型切换为Kimi，组合使用以自动拆解和执行写作任务",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "claude",
+      "target": "longcat-2-5",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "本次对LongCat-2.5的详细实测是基于Claude code作为Harness进行的",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "169"
+      ],
+      "evidences": [
+        {
+          "article_id": "169",
+          "title": "本本分分LongCat",
+          "permalink": "/articles/169",
+          "markdown_link": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "path": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "date": "2026-11-11",
+          "label": "本次对LongCat-2.5的详细实测是基于Claude code作为Harness进行的",
           "weight": 1
         }
       ]
@@ -2665,7 +2976,7 @@
     {
       "source": "claude",
       "target": "智谱ai",
-      "score": 0.8904,
+      "score": 0.8817,
       "suggested_relation_type": "related",
       "reason": "共同出现于 10 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
@@ -2680,7 +2991,7 @@
     {
       "source": "claude",
       "target": "飞书",
-      "score": 0.7855,
+      "score": 0.7869,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
@@ -2694,10 +3005,25 @@
     },
     {
       "source": "claude",
+      "target": "opencode",
+      "score": 0.7771,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "076",
+        "099",
+        "103",
+        "105",
+        "166"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "claude",
       "target": "阿里巴巴",
-      "score": 0.7515,
+      "score": 0.7492,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 6 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "049",
         "071",
@@ -2710,7 +3036,7 @@
     {
       "source": "claude",
       "target": "字节跳动",
-      "score": 0.7133,
+      "score": 0.7085,
       "suggested_relation_type": "related",
       "reason": "共同出现于 9 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2719,20 +3045,6 @@
         "052",
         "070",
         "088"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "claude",
-      "target": "opencode",
-      "score": 0.7062,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 4 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "076",
-        "099",
-        "103",
-        "105"
       ],
       "status": "suggested"
     }

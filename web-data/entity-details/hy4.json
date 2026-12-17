@@ -1,0 +1,107 @@
+{
+  "node": {
+    "id": "hy4",
+    "name": "Hy4",
+    "type": "company",
+    "description": "由姚顺雨带领的团队/公司，在3D游戏领域紧随Kimi之后",
+    "mention_count": 7,
+    "article_count": 2,
+    "aliases": [],
+    "tags": [
+      "AI应用",
+      "国产大模型"
+    ],
+    "references": 2,
+    "source_article_count": 2,
+    "source_articles": [
+      {
+        "article_id": "178",
+        "title": "东半球首个 Personal Agent 大评测",
+        "date": "2026-11-25",
+        "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "permalink": "/articles/178",
+        "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "mention_count": 6
+      },
+      {
+        "article_id": "171",
+        "title": "Kimi开启模型大外包时代",
+        "date": "2026-11-13",
+        "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "permalink": "/articles/171",
+        "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 3,
+    "composite_weight": 0.0381
+  },
+  "links": [
+    {
+      "source": "hy4",
+      "target": "kimi",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Hy4被描述为紧随Kimi之后在3D游戏运动方面跟风",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "Hy4被描述为紧随Kimi之后在3D游戏运动方面跟风",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "kimi",
+      "target": "hy4",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Hy4被描述为紧随Kimi之后在3D游戏运动方面跟风",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "姚顺雨",
+      "target": "hy4",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "文中明确提到'姚顺雨带领的Hy4'",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "文中明确提到'姚顺雨带领的Hy4'",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

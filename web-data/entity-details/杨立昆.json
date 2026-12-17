@@ -3,9 +3,9 @@
     "id": "杨立昆",
     "name": "杨立昆",
     "type": "person",
-    "description": "AI领域知名学者，文中提及作为硅谷懂行老登代表",
-    "mention_count": 3,
-    "article_count": 3,
+    "description": "Meta首席AI科学家，文中引用其批评Dario篡夺AI安全定义权",
+    "mention_count": 4,
+    "article_count": 4,
     "aliases": [
       "Yann LeCun"
     ],
@@ -13,11 +13,21 @@
       "AI学者",
       "世界模型",
       "学术圈",
-      "学者"
+      "学者",
+      "开源"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
+      {
+        "article_id": "180",
+        "title": "Anthropic做烂AI行业",
+        "date": "2026-11-27",
+        "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "permalink": "/articles/180",
+        "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "mention_count": 1
+      },
       {
         "article_id": "152",
         "title": "世界模型是上不了桌的另开一桌",
@@ -46,8 +56,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 4,
-    "composite_weight": 0.0397
+    "degree": 5,
+    "composite_weight": 0.0442
   },
   "links": [
     {
@@ -127,6 +137,32 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "杨立昆",
+      "target": "dario-amodei",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "杨立昆批评Dario篡夺AI安全的定义权",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "180"
+      ],
+      "evidences": [
+        {
+          "article_id": "180",
+          "title": "Anthropic做烂AI行业",
+          "permalink": "/articles/180",
+          "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "date": "2026-11-27",
+          "label": "杨立昆批评Dario篡夺AI安全的定义权",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": []

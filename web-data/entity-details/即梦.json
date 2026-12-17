@@ -4,8 +4,8 @@
     "name": "即梦",
     "type": "product",
     "description": "字节旗下的AI创作应用，内置了AI形象定制和视频合拍功能。",
-    "mention_count": 43,
-    "article_count": 12,
+    "mention_count": 104,
+    "article_count": 16,
     "aliases": [
       "Jimeng"
     ],
@@ -16,6 +16,7 @@
       "AI应用",
       "AI视频",
       "C端产品",
+      "Seedance 2.5",
       "图片生成",
       "字节系",
       "字节跳动",
@@ -25,9 +26,27 @@
       "视频生成",
       "音色模拟"
     ],
-    "references": 12,
-    "source_article_count": 12,
+    "references": 16,
+    "source_article_count": 16,
     "source_articles": [
+      {
+        "article_id": "170",
+        "title": "谁是中国最便宜的视频Agent",
+        "date": "2026-11-12",
+        "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "permalink": "/articles/170",
+        "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "mention_count": 32
+      },
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 24
+      },
       {
         "article_id": "095",
         "title": "4K的可灵没能复兴残酷底层物语",
@@ -72,6 +91,24 @@
         "permalink": "/articles/119",
         "markdown_link": "articles/119_2026-07-14_沐秋_视频Agent进入大致敬时代.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 3
+      },
+      {
+        "article_id": "186",
+        "title": "Happy和Wan活了一下",
+        "date": "2026-12-10",
+        "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "permalink": "/articles/186",
+        "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "mention_count": 2
       },
       {
         "article_id": "012",
@@ -137,10 +174,47 @@
         "mention_count": 1
       }
     ],
-    "degree": 21,
-    "composite_weight": 0.2181
+    "degree": 25,
+    "composite_weight": 0.3198
   },
   "links": [
+    {
+      "source": "libtv",
+      "target": "即梦",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心内容是对比两者的套餐价格和积分消耗算法",
+      "weight": 2,
+      "strength": 2,
+      "effective_weight": 6,
+      "article_count": 2,
+      "evidence_articles": [
+        "170",
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "文章核心论述LibTV打碎了张楠的AI抖音梦，两者在定位和策略上被深度对比",
+          "weight": 1
+        },
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "文章核心内容是对比两者的套餐价格和积分消耗算法",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "pixverse",
       "target": "即梦",
@@ -192,6 +266,19 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "即梦",
+      "target": "libtv",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心内容是对比两者的套餐价格和积分消耗算法",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
     },
     {
       "source": "即梦",
@@ -264,16 +351,49 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中对比两者接入Seedance模型的速度与价格，存在直接业务竞争",
-      "weight": 3,
+      "weight": 6,
       "strength": 3,
-      "effective_weight": 12,
-      "article_count": 3,
+      "effective_weight": 24,
+      "article_count": 6,
       "evidence_articles": [
         "119",
         "151",
-        "165"
+        "165",
+        "168",
+        "170",
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "LibTV与即梦在双十一期间进行激烈的价格战，争夺用户",
+          "weight": 1
+        },
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "两者在视频Agent领域进行激烈的价格战，争夺最低价",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "LibTV把即梦从上到下都干得十分难受",
+          "weight": 1
+        },
         {
           "article_id": "165",
           "title": "偷LibTV算力被判三年",
@@ -463,24 +583,83 @@
       ]
     },
     {
+      "source": "陈冕",
+      "target": "即梦",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "陈冕通过定价策略和舆论（自来水）针对即梦进行价格压制",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "170"
+      ],
+      "evidences": [
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "陈冕通过定价策略和舆论（自来水）针对即梦进行价格压制",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "字节跳动",
       "target": "即梦",
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发并运营了即梦应用。",
-      "weight": 6,
+      "weight": 9,
       "strength": 4,
-      "effective_weight": 30,
-      "article_count": 6,
+      "effective_weight": 45,
+      "article_count": 9,
       "evidence_articles": [
         "062",
         "078",
         "088",
         "104",
         "119",
-        "132"
+        "132",
+        "168",
+        "181",
+        "186"
       ],
       "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "字节跳动开发了即梦AI创作平台",
+          "weight": 1
+        },
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "即梦是字节跳动旗下的AI视频产品",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "字节跳动开发即梦AI工具",
+          "weight": 1
+        },
         {
           "article_id": "132",
           "title": "Seedance 2.5自绝于网民",
@@ -575,16 +754,27 @@
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "即梦应用底层接入了Seedance模型来提供视频和图片复刻能力。",
-      "weight": 3,
+      "weight": 4,
       "strength": 2,
-      "effective_weight": 9,
-      "article_count": 3,
+      "effective_weight": 12,
+      "article_count": 4,
       "evidence_articles": [
         "062",
         "063",
-        "132"
+        "132",
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "即梦使用Seedance模型，且曾有模型独占期",
+          "weight": 1
+        },
         {
           "article_id": "132",
           "title": "Seedance 2.5自绝于网民",
@@ -649,14 +839,25 @@
       "relation_type": "works_on",
       "type": "works_on",
       "label": "张楠在即梦平台中频繁进行合拍功能的打样和测试。",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "062"
+        "062",
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "张楠是即梦代言人及核心负责人",
+          "weight": 1
+        },
         {
           "article_id": "062",
           "title": "Seedance 2.0让字节元神启动",
@@ -665,6 +866,32 @@
           "path": "articles/062_2026-02-10_骡子马_Seedance 2.0让字节元神启动.md",
           "date": "2026-02-10",
           "label": "张楠在即梦平台中频繁进行合拍功能的打样和测试。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "曾妍",
+      "target": "即梦",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "曾妍接管即梦的模型技术",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "曾妍接管即梦的模型技术",
           "weight": 1
         }
       ]
@@ -700,9 +927,9 @@
     {
       "source": "剪映",
       "target": "即梦",
-      "score": 0.6895,
+      "score": 0.781,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "063",
         "078",
@@ -714,10 +941,40 @@
     },
     {
       "source": "即梦",
-      "target": "小云雀",
-      "score": 0.6206,
+      "target": "抖音",
+      "score": 0.7124,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "062",
+        "063",
+        "088",
+        "151",
+        "181"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "oiioii",
+      "target": "即梦",
+      "score": 0.6394,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "062",
+        "078",
+        "119",
+        "165",
+        "170"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "即梦",
+      "target": "小云雀",
+      "score": 0.6169,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "063",
@@ -728,37 +985,9 @@
       "status": "suggested"
     },
     {
-      "source": "oiioii",
-      "target": "即梦",
-      "score": 0.5699,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "062",
-        "078",
-        "119",
-        "165"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "即梦",
-      "target": "抖音",
-      "score": 0.5506,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "062",
-        "063",
-        "088",
-        "151"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "sora",
       "target": "即梦",
-      "score": 0.5306,
+      "score": 0.5301,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

@@ -155,7 +155,7 @@
       }
     ],
     "degree": 30,
-    "composite_weight": 0.2396
+    "composite_weight": 0.2019
   },
   "links": [
     {
@@ -805,9 +805,9 @@
     {
       "source": "deepseek",
       "target": "gemini",
-      "score": 0.5258,
+      "score": 0.5724,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 6 个邻居",
+      "reason": "共同出现于 2 篇文章；共享 6 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "004",
         "110"
@@ -817,37 +817,11 @@
     {
       "source": "gemini",
       "target": "glm",
-      "score": 0.4727,
+      "score": 0.4642,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 1 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "110"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "cursor",
-      "target": "gemini",
-      "score": 0.4165,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "004",
-        "021"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "gemini",
-      "target": "字节跳动",
-      "score": 0.4121,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
-      "evidence_article_ids": [
-        "065",
-        "094",
-        "110",
-        "111"
       ],
       "status": "suggested"
     }

@@ -4,8 +4,8 @@
     "name": "Manus",
     "type": "product",
     "description": "AI Agent产品，主张less structure more intelligence，对Lovart有启发作用",
-    "mention_count": 142,
-    "article_count": 31,
+    "mention_count": 145,
+    "article_count": 33,
     "aliases": [
       "Manus (产品)",
       "Manus Agents",
@@ -38,13 +38,15 @@
       "竞品/对标",
       "类龙虾产品",
       "纯炒作",
+      "行业对标",
+      "评测",
       "通用Agent",
       "通用智能体",
       "邮件交互",
       "高营收"
     ],
-    "references": 31,
-    "source_article_count": 31,
+    "references": 33,
+    "source_article_count": 33,
     "source_articles": [
       {
         "article_id": "016",
@@ -191,6 +193,15 @@
         "mention_count": 3
       },
       {
+        "article_id": "176",
+        "title": "Agent大评测指南",
+        "date": "2026-11-23",
+        "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "permalink": "/articles/176",
+        "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "076",
         "title": "葬CLI如闪电般上线",
         "date": "2026-03-26",
@@ -252,6 +263,15 @@
         "permalink": "/articles/022",
         "markdown_link": "articles/022_2025-09-15_葬爱咸鱼_GenSpark重做百度.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "177",
+        "title": "AI应用后训练纯幽默",
+        "date": "2026-11-24",
+        "path": "articles/177_2026-11-24_沐秋_AI应用后训练纯幽默.md",
+        "permalink": "/articles/177",
+        "markdown_link": "articles/177_2026-11-24_沐秋_AI应用后训练纯幽默.md",
+        "mention_count": 1
       },
       {
         "article_id": "106",
@@ -326,8 +346,8 @@
         "mention_count": 6
       }
     ],
-    "degree": 65,
-    "composite_weight": 0.5889
+    "degree": 71,
+    "composite_weight": 0.5308
   },
   "links": [
     {
@@ -872,6 +892,32 @@
     },
     {
       "source": "manus",
+      "target": "peak",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中以Manus为例，指出搞Agent需要像Peak这样懂模型和产品的人",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "176"
+      ],
+      "evidences": [
+        {
+          "article_id": "176",
+          "title": "Agent大评测指南",
+          "permalink": "/articles/176",
+          "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "date": "2026-11-23",
+          "label": "文中以Manus为例，指出搞Agent需要像Peak这样懂模型和产品的人",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "manus",
       "target": "roles",
       "relation_type": "compares_to",
       "type": "compares_to",
@@ -918,6 +964,58 @@
           "path": "articles/155_2026-10-07_葬爱咸鱼_Personal agent把用户当傻子.md",
           "date": "2026-10-07",
           "label": "文中对比Manus和Today AI等Personal agent的场景覆盖能力",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "manus",
+      "target": "小泽",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将部分模型公司的现状与Manus进行对比，暗示其价值跌落或处境相似",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "177"
+      ],
+      "evidences": [
+        {
+          "article_id": "177",
+          "title": "AI应用后训练纯幽默",
+          "permalink": "/articles/177",
+          "markdown_link": "articles/177_2026-11-24_沐秋_AI应用后训练纯幽默.md",
+          "path": "articles/177_2026-11-24_沐秋_AI应用后训练纯幽默.md",
+          "date": "2026-11-24",
+          "label": "文章将部分模型公司的现状与Manus进行对比，暗示其价值跌落或处境相似",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "manus",
+      "target": "小红",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中以Manus为例，指出搞公司需要像小红这样的战略家",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "176"
+      ],
+      "evidences": [
+        {
+          "article_id": "176",
+          "title": "Agent大评测指南",
+          "permalink": "/articles/176",
+          "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "date": "2026-11-23",
+          "label": "文中以Manus为例，指出搞公司需要像小红这样的战略家",
           "weight": 1
         }
       ]
@@ -1025,6 +1123,19 @@
       "evidences": []
     },
     {
+      "source": "peak",
+      "target": "manus",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中以Manus为例，指出搞Agent需要像Peak这样懂模型和产品的人",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "roles",
       "target": "manus",
       "relation_type": "compares_to",
@@ -1043,6 +1154,32 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文中对比Manus和Today AI等Personal agent的场景覆盖能力",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "小泽",
+      "target": "manus",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将部分模型公司的现状与Manus进行对比，暗示其价值跌落或处境相似",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "小红",
+      "target": "manus",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中以Manus为例，指出搞公司需要像小红这样的战略家",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -1716,7 +1853,7 @@
     {
       "source": "manus",
       "target": "字节跳动",
-      "score": 0.8133,
+      "score": 0.8142,
       "suggested_relation_type": "related",
       "reason": "共同出现于 10 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
@@ -1731,7 +1868,7 @@
     {
       "source": "manus",
       "target": "豆包",
-      "score": 0.7299,
+      "score": 0.7261,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
@@ -1745,7 +1882,7 @@
     {
       "source": "cursor",
       "target": "manus",
-      "score": 0.6577,
+      "score": 0.6584,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -1760,7 +1897,7 @@
     {
       "source": "manus",
       "target": "qwen",
-      "score": 0.6427,
+      "score": 0.6398,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 6 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -1774,15 +1911,16 @@
     },
     {
       "source": "manus",
-      "target": "夸克",
-      "score": 0.6397,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "target": "百度",
+      "score": 0.6173,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
-        "018",
+        "017",
         "022",
-        "039",
-        "040"
+        "055",
+        "059",
+        "144"
       ],
       "status": "suggested"
     }

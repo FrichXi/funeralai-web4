@@ -1,0 +1,74 @@
+{
+  "node": {
+    "id": "kling-4-0",
+    "name": "Kling 4.0",
+    "type": "product",
+    "description": "快手旗下的视频生成模型，在动作控制上较好但存在多人融合问题",
+    "mention_count": 11,
+    "article_count": 1,
+    "aliases": [
+      "可灵 4.0"
+    ],
+    "tags": [
+      "快手",
+      "视频生成"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "179",
+        "title": "Sand ai进冕店",
+        "date": "2026-11-26",
+        "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "permalink": "/articles/179",
+        "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "mention_count": 11
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0366
+  },
+  "links": [
+    {
+      "source": "kling-4-0",
+      "target": "magi-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将两者在动作控制、短剧生成等方面进行详细对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "文章将两者在动作控制、短剧生成等方面进行详细对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "magi-2",
+      "target": "kling-4-0",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将两者在动作控制、短剧生成等方面进行详细对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

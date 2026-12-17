@@ -1,0 +1,142 @@
+{
+  "article": {
+    "id": "188",
+    "title": "一切Bench都该被Bench",
+    "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+    "date": "2026-12-14",
+    "author": "沐秋",
+    "content_hash": "ac588ba7ac6ec16f66c8a3a31a38d8636fe15ee91952c54149f84cd86d7aed4a"
+  },
+  "entities": [
+    {
+      "id": "artificial-analysis",
+      "name": "Artificial Analysis",
+      "type": "company",
+      "description": "发布AI模型评测榜单的机构，被文中批评为存在题目缺陷和数据倒卖问题",
+      "mention_count": 8,
+      "aliases": [
+        "AA",
+        "AA Index"
+      ],
+      "tags": [
+        "Benchmark榜单",
+        "评测机构"
+      ]
+    },
+    {
+      "id": "benchmarks-last-exam",
+      "name": "Benchmarks' Last Exam",
+      "type": "product",
+      "description": "由James发起的独立Benchmark审计项目，专门审查其他Benchmark题目的合理性",
+      "mention_count": 6,
+      "aliases": [
+        "BLE",
+        "Bench的Bench"
+      ],
+      "tags": [
+        "Benchmark审计",
+        "Independent Benchmark audit"
+      ]
+    },
+    {
+      "id": "terminal-bench-4-0",
+      "name": "Terminal-Bench 4.0",
+      "type": "product",
+      "description": "被BLE项目审查出存在严重参考答案错误和评分逻辑缺陷的Benchmark数据集",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "Benchmark",
+        "缺陷案例"
+      ]
+    },
+    {
+      "id": "james",
+      "name": "James",
+      "type": "person",
+      "description": "Benchmarks' Last Exam项目发起人，前模型公司实习生，致力于Benchmark审计",
+      "mention_count": 3,
+      "aliases": [],
+      "tags": [
+        "Benchmark审计",
+        "BLE创始人"
+      ]
+    },
+    {
+      "id": "automationbench",
+      "name": "AutomationBench",
+      "type": "product",
+      "description": "被BLE项目审查发现缺陷率超40%的Benchmark数据集",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "Benchmark",
+        "高缺陷率"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Benchmarks' Last Exam",
+      "target": "Artificial Analysis",
+      "relation_type": "criticizes",
+      "label": "BLE项目专门针对AA Index等榜单进行审计，指出其部分Benchmark缺陷率极高",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Benchmarks' Last Exam",
+      "target": "AutomationBench",
+      "relation_type": "criticizes",
+      "label": "BLE审查发现AutomationBench的缺陷率超过40%",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Benchmarks' Last Exam",
+      "target": "Terminal-Bench 4.0",
+      "relation_type": "criticizes",
+      "label": "BLE审查发现Terminal-Bench 4.0存在参考答案自相矛盾、版本错配及时间轴硬截断等严重缺陷",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "James",
+      "target": "Artificial Analysis",
+      "relation_type": "criticizes",
+      "label": "James撰文及在项目中批评AA榜单被hack、题目不合理且存在数据倒卖现象",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Artificial Analysis",
+      "target": "Terminal-Bench 4.0",
+      "relation_type": "related",
+      "label": "Terminal-Bench 4.0是Artificial Analysis (AA Index) 榜单中收录并被重点审查的Benchmark之一",
+      "weight": 1,
+      "strength": 1,
+      "confidence": "medium"
+    },
+    {
+      "source": "James",
+      "target": "Benchmarks' Last Exam",
+      "relation_type": "works_on",
+      "label": "James发起并主导了Benchmarks' Last Exam项目的开发与审计工作",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 5,
+    "relationship_count": 6,
+    "pruned_entities": [],
+    "provider": "dashscope"
+  }
+}

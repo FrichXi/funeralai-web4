@@ -4,8 +4,8 @@
     "name": "刘宇",
     "type": "person",
     "description": "拥有高估值多模态AI项目的行业人物，被预判将成Agnes蹭热度目标",
-    "mention_count": 15,
-    "article_count": 7,
+    "mention_count": 20,
+    "article_count": 8,
     "aliases": [
       "宇哥"
     ],
@@ -14,10 +14,11 @@
       "多模态AI",
       "大厂高P",
       "实时生成",
+      "算法专家",
       "行业人物"
     ],
-    "references": 7,
-    "source_article_count": 7,
+    "references": 8,
+    "source_article_count": 8,
     "source_articles": [
       {
         "article_id": "085",
@@ -27,6 +28,15 @@
         "permalink": "/articles/085",
         "markdown_link": "articles/085_2026-04-27_沐秋_谁是宇宙第一FA.md",
         "mention_count": 6
+      },
+      {
+        "article_id": "186",
+        "title": "Happy和Wan活了一下",
+        "date": "2026-12-10",
+        "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "permalink": "/articles/186",
+        "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "mention_count": 5
       },
       {
         "article_id": "152",
@@ -83,8 +93,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 13,
-    "composite_weight": 0.1134
+    "degree": 14,
+    "composite_weight": 0.1146
   },
   "links": [
     {
@@ -415,6 +425,32 @@
           "path": "articles/087_2026-05-06_骡子马_Vivix用13亿美金估值复活科比.md",
           "date": "2026-05-06",
           "label": "刘宇作为Vivix核心人物参与主导7verse的开发与迭代",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "刘宇",
+      "target": "wan系列",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "刘宇是阿里Wan系列视频模型的主导者之一",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "186"
+      ],
+      "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "刘宇是阿里Wan系列视频模型的主导者之一",
           "weight": 1
         }
       ]

@@ -4,8 +4,8 @@
     "name": "火山引擎",
     "type": "company",
     "description": "字节跳动旗下的云服务平台，接管了扣子团队并开源了Coze Studio。",
-    "mention_count": 20,
-    "article_count": 8,
+    "mention_count": 24,
+    "article_count": 9,
     "aliases": [
       "火山"
     ],
@@ -18,8 +18,8 @@
       "算力平台",
       "算力提供商"
     ],
-    "references": 8,
-    "source_article_count": 8,
+    "references": 9,
+    "source_article_count": 9,
     "source_articles": [
       {
         "article_id": "065",
@@ -29,6 +29,15 @@
         "permalink": "/articles/065",
         "markdown_link": "articles/065_2026-02-14_沐秋_豆包有Seed，火山有种.md",
         "mention_count": 10
+      },
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 4
       },
       {
         "article_id": "106",
@@ -94,8 +103,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 15,
-    "composite_weight": 0.1327
+    "degree": 16,
+    "composite_weight": 0.1278
   },
   "links": [
     {
@@ -318,6 +327,32 @@
       ]
     },
     {
+      "source": "火山引擎",
+      "target": "seedance",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "火山引擎负责Seedance模型的销售与结算",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "火山引擎负责Seedance模型的销售与结算",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "libtv",
       "target": "火山引擎",
       "relation_type": "integrates_with",
@@ -427,14 +462,25 @@
       "relation_type": "works_at",
       "type": "works_at",
       "label": "谭待是火山引擎的老板/负责人",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "165"
+        "165",
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "谭待是火山引擎相关负责人",
+          "weight": 1
+        },
         {
           "article_id": "165",
           "title": "偷LibTV算力被判三年",
@@ -452,7 +498,7 @@
     {
       "source": "火山引擎",
       "target": "豆包",
-      "score": 0.5909,
+      "score": 0.5835,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -465,9 +511,22 @@
       "status": "suggested"
     },
     {
+      "source": "火山引擎",
+      "target": "腾讯",
+      "score": 0.4756,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "071",
+        "106",
+        "181"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "lovart",
       "target": "火山引擎",
-      "score": 0.4594,
+      "score": 0.4598,
       "suggested_relation_type": "related",
       "reason": "共同出现于 3 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -480,38 +539,12 @@
     {
       "source": "扣子",
       "target": "火山引擎",
-      "score": 0.4365,
+      "score": 0.4364,
       "suggested_relation_type": "related",
       "reason": "共同出现于 2 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "017",
         "071"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "kimi",
-      "target": "火山引擎",
-      "score": 0.4121,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
-      "evidence_article_ids": [
-        "040",
-        "057",
-        "065",
-        "110"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "火山引擎",
-      "target": "腾讯",
-      "score": 0.407,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "071",
-        "106"
       ],
       "status": "suggested"
     }

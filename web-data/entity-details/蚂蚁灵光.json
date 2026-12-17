@@ -3,16 +3,36 @@
     "id": "蚂蚁灵光",
     "name": "蚂蚁灵光",
     "type": "product",
-    "description": "蚂蚁集团推出的产品，与马卡龙思路一致",
-    "mention_count": 1,
-    "article_count": 1,
+    "description": "蚂蚁集团推出的AI产品，被文章批评买广告吹嘘自己是中国版Muse",
+    "mention_count": 3,
+    "article_count": 3,
     "aliases": [],
     "tags": [
+      "AI应用",
+      "Personal Agent",
       "模仿产品"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
+      {
+        "article_id": "178",
+        "title": "东半球首个 Personal Agent 大评测",
+        "date": "2026-11-25",
+        "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "permalink": "/articles/178",
+        "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "mention_count": 1
+      },
+      {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 1
+      },
       {
         "article_id": "099",
         "title": "马卡龙开创AI短剧Neo Lab",
@@ -23,10 +43,49 @@
         "mention_count": 1
       }
     ],
-    "degree": 3,
-    "composite_weight": 0.022
+    "degree": 7,
+    "composite_weight": 0.0524
   },
   "links": [
+    {
+      "source": "muse",
+      "target": "蚂蚁灵光",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章提到蚂蚁灵光买广告吹自己是'中国版Muse'",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章提到蚂蚁灵光买广告吹自己是'中国版Muse'",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "蚂蚁灵光",
+      "target": "muse",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章提到蚂蚁灵光买广告吹自己是'中国版Muse'",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "蚂蚁灵光",
       "target": "马卡龙",
@@ -67,19 +126,69 @@
       "evidences": []
     },
     {
+      "source": "小豆",
+      "target": "蚂蚁灵光",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为国内Personal Agent赛道的竞品，处于百家齐鸣状态",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "同为国内Personal Agent赛道的竞品，处于百家齐鸣状态",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "蚂蚁灵光",
+      "target": "小豆",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为国内Personal Agent赛道的竞品，处于百家齐鸣状态",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "蚂蚁集团",
       "target": "蚂蚁灵光",
       "relation_type": "develops",
       "type": "develops",
       "label": "蚂蚁集团开发了蚂蚁灵光产品",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "099"
+        "099",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "蚂蚁灵光是蚂蚁集团推出的AI产品",
+          "weight": 1
+        },
         {
           "article_id": "099",
           "title": "马卡龙开创AI短剧Neo Lab",

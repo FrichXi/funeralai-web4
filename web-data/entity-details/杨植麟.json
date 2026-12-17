@@ -4,10 +4,13 @@
     "name": "杨植麟",
     "type": "person",
     "description": "文中提及的行业人物，与唐圣共同验证了模型公司的2B路径",
-    "mention_count": 36,
-    "article_count": 11,
+    "mention_count": 48,
+    "article_count": 12,
     "aliases": [
       "Kimi",
+      "予彤",
+      "冕小子",
+      "冕神",
       "杨圣"
     ],
     "tags": [
@@ -21,8 +24,8 @@
       "神级创始人",
       "行业人物"
     ],
-    "references": 11,
-    "source_article_count": 11,
+    "references": 12,
+    "source_article_count": 12,
     "source_articles": [
       {
         "article_id": "122",
@@ -32,6 +35,15 @@
         "permalink": "/articles/122",
         "markdown_link": "articles/122_2026-07-22_葬爱咸鱼_Kimi K3打响前端闪电战.md",
         "mention_count": 16
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 12
       },
       {
         "article_id": "005",
@@ -124,8 +136,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 21,
-    "composite_weight": 0.2013
+    "degree": 22,
+    "composite_weight": 0.1962
   },
   "links": [
     {
@@ -375,6 +387,32 @@
     },
     {
       "source": "杨植麟",
+      "target": "阿里巴巴",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "文中暗示予彤打阿里P8，宣发吊打Qwen",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "168"
+      ],
+      "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "文中暗示予彤打阿里P8，宣发吊打Qwen",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "杨植麟",
       "target": "kimi",
       "relation_type": "develops",
       "type": "develops",
@@ -457,14 +495,25 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "杨圣让月之暗面再次伟大，指代其创始人身份",
-      "weight": 1,
+      "weight": 2,
       "strength": 5,
-      "effective_weight": 6,
-      "article_count": 1,
+      "effective_weight": 12,
+      "article_count": 2,
       "evidence_articles": [
-        "103"
+        "103",
+        "168"
       ],
       "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "杨植麟（予彤）是月之暗面的创始人",
+          "weight": 1
+        },
         {
           "article_id": "103",
           "title": "Kimi看天讨饭吃",
@@ -660,7 +709,7 @@
     {
       "source": "智谱ai",
       "target": "杨植麟",
-      "score": 0.7071,
+      "score": 0.705,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -675,7 +724,7 @@
     {
       "source": "minimax",
       "target": "杨植麟",
-      "score": 0.5925,
+      "score": 0.5896,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -690,9 +739,9 @@
     {
       "source": "deepseek",
       "target": "杨植麟",
-      "score": 0.5296,
+      "score": 0.4783,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 7 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
         "004",
         "049",
@@ -703,9 +752,24 @@
       "status": "suggested"
     },
     {
+      "source": "qwen",
+      "target": "杨植麟",
+      "score": 0.4717,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "049",
+        "103",
+        "134",
+        "156",
+        "168"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "杨植麟",
       "target": "阶跃星辰",
-      "score": 0.4606,
+      "score": 0.4604,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 1 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -714,18 +778,6 @@
         "109",
         "123",
         "134"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "李开复",
-      "target": "杨植麟",
-      "score": 0.4168,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 2 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "004",
-        "049"
       ],
       "status": "suggested"
     }

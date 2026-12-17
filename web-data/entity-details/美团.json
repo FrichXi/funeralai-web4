@@ -3,12 +3,13 @@
     "id": "美团",
     "name": "美团",
     "type": "company",
-    "description": "拥有美团小美产品的公司，被评价为拥有真实的Personal agent场景",
-    "mention_count": 48,
-    "article_count": 9,
+    "description": "LongCat模型的所属公司，被评价为拥有国内充足资源但模型实力与资源不匹配",
+    "mention_count": 67,
+    "article_count": 11,
     "aliases": [
       "Meituan",
-      "团子"
+      "团子",
+      "龙猫"
     ],
     "tags": [
       "AI Agent",
@@ -20,15 +21,17 @@
       "匿名打榜",
       "团购",
       "国产大模型",
+      "国产算力",
       "外卖",
       "大模型",
+      "大模型厂商",
       "本地生活",
       "物理AI",
       "生活方式Agent",
       "算力国产化"
     ],
-    "references": 9,
-    "source_article_count": 9,
+    "references": 11,
+    "source_article_count": 11,
     "source_articles": [
       {
         "article_id": "128",
@@ -38,6 +41,15 @@
         "permalink": "/articles/128",
         "markdown_link": "articles/128_2026-08-04_葬爱咸鱼_美团大模型跟外卖一样纯出来送.md",
         "mention_count": 23
+      },
+      {
+        "article_id": "169",
+        "title": "本本分分LongCat",
+        "date": "2026-11-11",
+        "path": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+        "permalink": "/articles/169",
+        "markdown_link": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+        "mention_count": 17
       },
       {
         "article_id": "159",
@@ -56,6 +68,15 @@
         "permalink": "/articles/140",
         "markdown_link": "articles/140_2026-08-27_沐秋_一场黑客松斩杀了整个网吧.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 2
       },
       {
         "article_id": "155",
@@ -112,10 +133,36 @@
         "mention_count": 1
       }
     ],
-    "degree": 15,
-    "composite_weight": 0.2167
+    "degree": 18,
+    "composite_weight": 0.2276
   },
   "links": [
+    {
+      "source": "anthropic",
+      "target": "美团",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将美团与Anthropic进行对比，暗示若有同等数据算力应训出SOTA模型",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "169"
+      ],
+      "evidences": [
+        {
+          "article_id": "169",
+          "title": "本本分分LongCat",
+          "permalink": "/articles/169",
+          "markdown_link": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "path": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "date": "2026-11-11",
+          "label": "文章将美团与Anthropic进行对比，暗示若有同等数据算力应训出SOTA模型",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "minimax",
       "target": "美团",
@@ -167,6 +214,19 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "美团",
+      "target": "anthropic",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将美团与Anthropic进行对比，暗示若有同等数据算力应训出SOTA模型",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
     },
     {
       "source": "美团",
@@ -307,6 +367,32 @@
           "path": "articles/128_2026-08-04_葬爱咸鱼_美团大模型跟外卖一样纯出来送.md",
           "date": "2026-08-04",
           "label": "美团开发并发布LongCat 2.0大模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "美团",
+      "target": "longcat-2-5",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "美团开发了LongCat-2.5模型，并针对国产算力进行了优化",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "169"
+      ],
+      "evidences": [
+        {
+          "article_id": "169",
+          "title": "本本分分LongCat",
+          "permalink": "/articles/169",
+          "markdown_link": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "path": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "date": "2026-11-11",
+          "label": "美团开发了LongCat-2.5模型，并针对国产算力进行了优化",
           "weight": 1
         }
       ]
@@ -505,9 +591,9 @@
     {
       "source": "kimi",
       "target": "美团",
-      "score": 0.6731,
+      "score": 0.7161,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "040",
         "116",
@@ -520,23 +606,39 @@
     {
       "source": "美团",
       "target": "阶跃星辰",
-      "score": 0.5196,
+      "score": 0.5895,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "116",
         "137",
         "155",
-        "159"
+        "159",
+        "175"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "字节跳动",
+      "target": "美团",
+      "score": 0.5649,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "018",
+        "040",
+        "155",
+        "159",
+        "175"
       ],
       "status": "suggested"
     },
     {
       "source": "deepseek",
       "target": "美团",
-      "score": 0.4819,
+      "score": 0.5485,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "137",
         "140"
@@ -546,27 +648,14 @@
     {
       "source": "美团",
       "target": "豆包",
-      "score": 0.4486,
+      "score": 0.5202,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 3 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
         "040",
         "128",
-        "155"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "字节跳动",
-      "target": "美团",
-      "score": 0.4343,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
-      "evidence_article_ids": [
-        "018",
-        "040",
         "155",
-        "159"
+        "175"
       ],
       "status": "suggested"
     }

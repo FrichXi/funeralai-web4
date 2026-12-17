@@ -4,9 +4,11 @@
     "name": "剪映",
     "type": "product",
     "description": "一款视频编辑软件，提供价格低廉的AI文字成片和非线性编辑功能，文章标题建议Medeo改名为该产品的删减版。",
-    "mention_count": 65,
-    "article_count": 9,
-    "aliases": [],
+    "mention_count": 73,
+    "article_count": 12,
+    "aliases": [
+      "CapCut"
+    ],
     "tags": [
       "AI工作流",
       "AI文字成片",
@@ -18,8 +20,8 @@
       "视频编辑",
       "非线性编辑"
     ],
-    "references": 9,
-    "source_article_count": 9,
+    "references": 12,
+    "source_article_count": 12,
     "source_articles": [
       {
         "article_id": "063",
@@ -49,6 +51,15 @@
         "mention_count": 9
       },
       {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 4
+      },
+      {
         "article_id": "132",
         "title": "Seedance 2.5自绝于网民",
         "date": "2026-08-12",
@@ -56,6 +67,24 @@
         "permalink": "/articles/132",
         "markdown_link": "articles/132_2026-08-12_骡子马_Seedance 2.5自绝于网民.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "185",
+        "title": "字节无神论",
+        "date": "2026-12-09",
+        "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "permalink": "/articles/185",
+        "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "170",
+        "title": "谁是中国最便宜的视频Agent",
+        "date": "2026-11-12",
+        "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "permalink": "/articles/170",
+        "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "mention_count": 2
       },
       {
         "article_id": "150",
@@ -103,8 +132,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 16,
-    "composite_weight": 0.1766
+    "degree": 19,
+    "composite_weight": 0.1867
   },
   "links": [
     {
@@ -280,18 +309,40 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "文中通过提及带着产品去找'字节老板们'并直接对标剪映，间接反映了字节跳动对剪映的开发和拥有关系。",
-      "weight": 5,
+      "weight": 7,
       "strength": 4,
-      "effective_weight": 25,
-      "article_count": 5,
+      "effective_weight": 35,
+      "article_count": 7,
       "evidence_articles": [
         "046",
         "063",
         "078",
         "088",
-        "132"
+        "132",
+        "181",
+        "185"
       ],
       "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "剪映是字节跳动的视频编辑产品",
+          "weight": 1
+        },
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "剪映是字节跳动旗下工具",
+          "weight": 1
+        },
         {
           "article_id": "132",
           "title": "Seedance 2.5自绝于网民",
@@ -449,6 +500,58 @@
       ]
     },
     {
+      "source": "陈冕",
+      "target": "剪映",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "文中提到陈冕是剪映商业化出身",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "170"
+      ],
+      "evidences": [
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "文中提到陈冕是剪映商业化出身",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "张楠",
+      "target": "剪映",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "张楠主导推出剪映等工具",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "张楠主导推出剪映等工具",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "张逍然",
       "target": "剪映",
       "relation_type": "works_on",
@@ -470,6 +573,32 @@
           "path": "articles/078_2026-04-07_骡子马_Flova和TapNow背对背拥抱.md",
           "date": "2026-04-07",
           "label": "曾担任剪映产品负责人",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "支颖",
+      "target": "剪映",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "支颖兼管剪映CapCut团队",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "支颖兼管剪映CapCut团队",
           "weight": 1
         }
       ]
@@ -531,9 +660,9 @@
     {
       "source": "剪映",
       "target": "即梦",
-      "score": 0.6895,
+      "score": 0.781,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "063",
         "078",
@@ -546,33 +675,35 @@
     {
       "source": "oiioii",
       "target": "剪映",
-      "score": 0.5767,
+      "score": 0.6466,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "046",
         "052",
-        "078"
+        "078",
+        "170"
       ],
       "status": "suggested"
     },
     {
       "source": "剪映",
       "target": "小云雀",
-      "score": 0.4806,
+      "score": 0.5469,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "063",
         "132",
-        "151"
+        "151",
+        "181"
       ],
       "status": "suggested"
     },
     {
       "source": "剪映",
       "target": "郭列",
-      "score": 0.4772,
+      "score": 0.4765,
       "suggested_relation_type": "related",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

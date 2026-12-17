@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "小泽",
+    "name": "小泽",
+    "type": "person",
+    "description": "前大厂产品经理，AI应用后训练领域的实践者与批评者",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "Agent",
+      "后训练"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "177",
+        "title": "AI应用后训练纯幽默",
+        "date": "2026-11-24",
+        "path": "articles/177_2026-11-24_沐秋_AI应用后训练纯幽默.md",
+        "permalink": "/articles/177",
+        "markdown_link": "articles/177_2026-11-24_沐秋_AI应用后训练纯幽默.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0168
+  },
+  "links": [
+    {
+      "source": "manus",
+      "target": "小泽",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将部分模型公司的现状与Manus进行对比，暗示其价值跌落或处境相似",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "177"
+      ],
+      "evidences": [
+        {
+          "article_id": "177",
+          "title": "AI应用后训练纯幽默",
+          "permalink": "/articles/177",
+          "markdown_link": "articles/177_2026-11-24_沐秋_AI应用后训练纯幽默.md",
+          "path": "articles/177_2026-11-24_沐秋_AI应用后训练纯幽默.md",
+          "date": "2026-11-24",
+          "label": "文章将部分模型公司的现状与Manus进行对比，暗示其价值跌落或处境相似",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "小泽",
+      "target": "manus",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将部分模型公司的现状与Manus进行对比，暗示其价值跌落或处境相似",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

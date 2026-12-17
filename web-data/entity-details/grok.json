@@ -60,7 +60,7 @@
       }
     ],
     "degree": 12,
-    "composite_weight": 0.0938
+    "composite_weight": 0.0794
   },
   "links": [
     {
@@ -312,24 +312,24 @@
   "suggested_edges": [
     {
       "source": "grok",
-      "target": "qwen",
-      "score": 0.4837,
+      "target": "kimi",
+      "score": 0.4339,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 1 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
-        "110",
-        "155"
+        "110"
       ],
       "status": "suggested"
     },
     {
       "source": "grok",
-      "target": "seed",
-      "score": 0.4137,
+      "target": "qwen",
+      "score": 0.4307,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 1 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
-        "110"
+        "110",
+        "155"
       ],
       "status": "suggested"
     }

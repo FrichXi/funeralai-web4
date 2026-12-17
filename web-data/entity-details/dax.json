@@ -1,0 +1,84 @@
+{
+  "node": {
+    "id": "dax",
+    "name": "Dax",
+    "type": "person",
+    "description": "OpenCode联合创始人，实测了GB300机柜处理DeepSeek token的能力",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "联合创始人"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "166",
+        "title": "梁圣做空Anthropic",
+        "date": "2026-11-06",
+        "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "permalink": "/articles/166",
+        "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0164
+  },
+  "links": [
+    {
+      "source": "dax",
+      "target": "opencode",
+      "relation_type": "co_founded",
+      "type": "co_founded",
+      "label": "文中明确陈述“它的联合创始人Dax”",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文中明确陈述“它的联合创始人Dax”",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "dax",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "Dax对DeepSeek v4.1 flash进行了实测和数据分析，虽非开发者但在该语境下对其有深度工作/研究关系；或更准确理解为针对该产品的测试行为。鉴于works_on定义为人→产品参与开发，此处若严格遵循定义可能不适用，但考虑到他是通过OpenCode实测该产品，体现了紧密的技术关联。注：根据Prompt约束'如果人参与某产品团队工作应提取works_...",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "Dax对DeepSeek v4.1 flash进行了实测和数据分析，虽非开发者但在该语境下对其有深度工作/研究关系；或更准确理解为针对该产品的测试行为。鉴于works_on定义为人→产品参与开发，此处若严格遵循定义可能不适用，但考虑到他是通过OpenCode实测该产品，体现了紧密的技术关联。注：根据Prompt约束'如果人参与某产品团队工作应提取works_...",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

@@ -4,15 +4,17 @@
     "name": "OPPO",
     "type": "company",
     "description": "安卓手机厂商，文中提及搭载Manus及被建议由Manus收购",
-    "mention_count": 6,
-    "article_count": 3,
+    "mention_count": 9,
+    "article_count": 4,
     "aliases": [],
     "tags": [
+      "AI手机",
+      "传统厂商",
       "手机",
       "手机厂商"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
       {
         "article_id": "160",
@@ -22,6 +24,15 @@
         "permalink": "/articles/160",
         "markdown_link": "articles/160_2026-10-22_葬爱咸鱼_豆包手机纯属豆姐痛机.md",
         "mention_count": 4
+      },
+      {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 3
       },
       {
         "article_id": "057",
@@ -42,10 +53,114 @@
         "mention_count": 1
       }
     ],
-    "degree": 3,
-    "composite_weight": 0.0378
+    "degree": 9,
+    "composite_weight": 0.071
   },
   "links": [
+    {
+      "source": "oppo",
+      "target": "vivo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者同为面临广告模式困境的传统AI手机厂商",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "两者同为面临广告模式困境的传统AI手机厂商",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "oppo",
+      "target": "小米",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者同为面临广告模式困境的传统AI手机厂商",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "两者同为面临广告模式困境的传统AI手机厂商",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "vivo",
+      "target": "oppo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者同为面临广告模式困境的传统AI手机厂商",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "小米",
+      "target": "oppo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者同为面临广告模式困境的传统AI手机厂商",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "oppo",
+      "target": "百度",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "在AI手机赛道上，百度被视为OPPO等传统厂商的潜在破局竞争者",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "在AI手机赛道上，百度被视为OPPO等传统厂商的潜在破局竞争者",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "oppo",
       "target": "豆包手机",
@@ -71,6 +186,19 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "百度",
+      "target": "oppo",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "在AI手机赛道上，百度被视为OPPO等传统厂商的潜在破局竞争者",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
     },
     {
       "source": "豆包手机",

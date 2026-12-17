@@ -1,0 +1,71 @@
+{
+  "node": {
+    "id": "小红",
+    "name": "小红",
+    "type": "person",
+    "description": "文中提到的负责搞公司战略的战略家",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "战略家"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "176",
+        "title": "Agent大评测指南",
+        "date": "2026-11-23",
+        "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "permalink": "/articles/176",
+        "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0168
+  },
+  "links": [
+    {
+      "source": "manus",
+      "target": "小红",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中以Manus为例，指出搞公司需要像小红这样的战略家",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "176"
+      ],
+      "evidences": [
+        {
+          "article_id": "176",
+          "title": "Agent大评测指南",
+          "permalink": "/articles/176",
+          "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "date": "2026-11-23",
+          "label": "文中以Manus为例，指出搞公司需要像小红这样的战略家",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "小红",
+      "target": "manus",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中以Manus为例，指出搞公司需要像小红这样的战略家",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

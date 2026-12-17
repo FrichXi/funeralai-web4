@@ -1,0 +1,74 @@
+{
+  "node": {
+    "id": "豆包app",
+    "name": "豆包App",
+    "type": "product",
+    "description": "字节跳动旗下AI应用，文中举例说明其满足了普通人的日常AGI需求",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [
+      "豆包"
+    ],
+    "tags": [
+      "AI应用",
+      "C端产品"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "166",
+        "title": "梁圣做空Anthropic",
+        "date": "2026-11-06",
+        "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "permalink": "/articles/166",
+        "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0164
+  },
+  "links": [
+    {
+      "source": "chatgpt",
+      "target": "豆包app",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中分别以豆包App和ChatGPT为例，说明国内外普通人AGI需求已被满足的现状，构成平行对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文中分别以豆包App和ChatGPT为例，说明国内外普通人AGI需求已被满足的现状，构成平行对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "豆包app",
+      "target": "chatgpt",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中分别以豆包App和ChatGPT为例，说明国内外普通人AGI需求已被满足的现状，构成平行对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

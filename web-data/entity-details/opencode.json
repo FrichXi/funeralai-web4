@@ -1,23 +1,26 @@
 {
   "node": {
     "id": "opencode",
-    "name": "Opencode",
+    "name": "OpenCode",
     "type": "product",
     "description": "被作者用来接入Deepseek和Qwen执行日常任务的工具",
-    "mention_count": 9,
-    "article_count": 5,
-    "aliases": [],
+    "mention_count": 10,
+    "article_count": 6,
+    "aliases": [
+      "Opencode"
+    ],
     "tags": [
       "AI工具",
       "AI编程",
       "代理",
       "多轮交互",
       "独立会话",
+      "编程Agent",
       "编程CLI",
       "自动化"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 6,
+    "source_article_count": 6,
     "source_articles": [
       {
         "article_id": "103",
@@ -47,6 +50,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "166",
+        "title": "梁圣做空Anthropic",
+        "date": "2026-11-06",
+        "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "permalink": "/articles/166",
+        "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "099",
         "title": "马卡龙开创AI短剧Neo Lab",
         "date": "2026-06-04",
@@ -65,10 +77,36 @@
         "mention_count": 1
       }
     ],
-    "degree": 6,
-    "composite_weight": 0.0628
+    "degree": 7,
+    "composite_weight": 0.0621
   },
   "links": [
+    {
+      "source": "dax",
+      "target": "opencode",
+      "relation_type": "co_founded",
+      "type": "co_founded",
+      "label": "文中明确陈述“它的联合创始人Dax”",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文中明确陈述“它的联合创始人Dax”",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "opencode",
       "target": "葬cli",
@@ -226,14 +264,15 @@
     {
       "source": "claude",
       "target": "opencode",
-      "score": 0.7062,
+      "score": 0.7771,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "076",
         "099",
         "103",
-        "105"
+        "105",
+        "166"
       ],
       "status": "suggested"
     }

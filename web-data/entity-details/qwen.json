@@ -4,8 +4,8 @@
     "name": "Qwen",
     "type": "product",
     "description": "通义千问大模型系列，文中提及Qwen3.8-Max等版本，在嵌入式驱动、物理模拟及无人机飞控等Bench中表现突出",
-    "mention_count": 223,
-    "article_count": 27,
+    "mention_count": 239,
+    "article_count": 29,
     "aliases": [
       "Qwen 3",
       "Qwen 3.7",
@@ -34,6 +34,7 @@
       "ChatBot",
       "Chatbot",
       "Flash",
+      "LLM",
       "任务助手",
       "免费AI",
       "原生应用",
@@ -42,6 +43,7 @@
       "图像模型",
       "图像识别",
       "基座模型",
+      "多模态",
       "大模型",
       "大模型API",
       "大模型OS",
@@ -59,8 +61,8 @@
       "长程任务",
       "黑客松主办方"
     ],
-    "references": 27,
-    "source_article_count": 27,
+    "references": 29,
+    "source_article_count": 29,
     "source_articles": [
       {
         "article_id": "112",
@@ -124,6 +126,24 @@
         "permalink": "/articles/091",
         "markdown_link": "articles/091_2026-05-14_沐秋_中亚世界没有豆包信仰.md",
         "mention_count": 9
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 8
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 8
       },
       {
         "article_id": "103",
@@ -306,8 +326,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 61,
-    "composite_weight": 0.6666
+    "degree": 63,
+    "composite_weight": 0.5851
   },
   "links": [
     {
@@ -650,14 +670,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文中认为Qwen显著领先字节的Seed模型",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "112"
+        "112",
+        "190"
       ],
       "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "对比阿里Qwen与字节Seed的发展现状与困境",
+          "weight": 1
+        },
         {
           "article_id": "112",
           "title": "老天保佑Qwen救救阿里巴巴",
@@ -1007,6 +1038,32 @@
       ]
     },
     {
+      "source": "happywan",
+      "target": "qwen",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "阿里内部争夺AI大一统主导权",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "阿里内部争夺AI大一统主导权",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "kimi",
       "target": "qwen",
       "relation_type": "competes_with",
@@ -1125,6 +1182,19 @@
     },
     {
       "source": "qwen",
+      "target": "happywan",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "阿里内部争夺AI大一统主导权",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "qwen",
       "target": "kimi",
       "relation_type": "competes_with",
       "type": "competes_with",
@@ -1155,14 +1225,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为参加基准测试的竞品模型",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "110"
+        "110",
+        "168"
       ],
       "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "文中对比Qwen性能领先字节Seed",
+          "weight": 1
+        },
         {
           "article_id": "110",
           "title": "葬AI基准测试更新：Seed 2.1 Pro急需摆脱平庸的重力",
@@ -1324,17 +1405,39 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "阿里拥有通义硬件/软件品牌",
-      "weight": 4,
+      "weight": 6,
       "strength": 4,
-      "effective_weight": 20,
-      "article_count": 4,
+      "effective_weight": 30,
+      "article_count": 6,
       "evidence_articles": [
         "055",
         "103",
         "105",
-        "112"
+        "112",
+        "168",
+        "190"
       ],
       "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "阿里开发通义千问模型",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "阿里巴巴开发Qwen大模型",
+          "weight": 1
+        },
         {
           "article_id": "112",
           "title": "老天保佑Qwen救救阿里巴巴",
@@ -1653,7 +1756,7 @@
     {
       "source": "qwen",
       "target": "智谱ai",
-      "score": 0.7881,
+      "score": 0.7829,
       "suggested_relation_type": "related",
       "reason": "共同出现于 9 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -1668,7 +1771,7 @@
     {
       "source": "codex",
       "target": "qwen",
-      "score": 0.7783,
+      "score": 0.7722,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1683,7 +1786,7 @@
     {
       "source": "qwen",
       "target": "阶跃星辰",
-      "score": 0.6756,
+      "score": 0.6744,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -1696,32 +1799,32 @@
       "status": "suggested"
     },
     {
-      "source": "manus",
-      "target": "qwen",
-      "score": 0.6427,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 6 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "019",
-        "049",
-        "055",
-        "060",
-        "076"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "qwen",
       "target": "字节跳动",
-      "score": 0.6191,
+      "score": 0.6738,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 8 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "064",
         "103",
         "110",
         "112",
         "155"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "anthropic",
+      "target": "qwen",
+      "score": 0.647,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 6 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "060",
+        "066",
+        "099",
+        "103",
+        "105"
       ],
       "status": "suggested"
     }

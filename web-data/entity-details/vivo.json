@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "vivo",
+    "name": "vivo",
+    "type": "company",
+    "description": "传统手机厂商，与OPPO、小米面临类似的AI手机商业化困境",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "AI手机",
+      "传统厂商"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0167
+  },
+  "links": [
+    {
+      "source": "oppo",
+      "target": "vivo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者同为面临广告模式困境的传统AI手机厂商",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "两者同为面临广告模式困境的传统AI手机厂商",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "vivo",
+      "target": "oppo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者同为面临广告模式困境的传统AI手机厂商",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

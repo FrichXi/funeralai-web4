@@ -1,0 +1,71 @@
+{
+  "node": {
+    "id": "龙哥",
+    "name": "龙哥",
+    "type": "person",
+    "description": "腾讯高管（通常指张小龙），文中作为生态位对比对象",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "微信"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.017
+  },
+  "links": [
+    {
+      "source": "张楠",
+      "target": "龙哥",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到张楠在字节的生态位相当于腾讯龙哥的生态位",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "文中提到张楠在字节的生态位相当于腾讯龙哥的生态位",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "龙哥",
+      "target": "张楠",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到张楠在字节的生态位相当于腾讯龙哥的生态位",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

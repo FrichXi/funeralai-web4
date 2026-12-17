@@ -4,16 +4,18 @@
     "name": "快手",
     "type": "company",
     "description": "国内短视频平台，为可灵模型提供站内视频训练资源及场景生态。",
-    "mention_count": 11,
-    "article_count": 4,
+    "mention_count": 12,
+    "article_count": 5,
     "aliases": [],
     "tags": [
       "大厂",
       "数字人",
-      "短视频平台"
+      "短视频",
+      "短视频平台",
+      "竞品"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
       {
         "article_id": "095",
@@ -23,6 +25,15 @@
         "permalink": "/articles/095",
         "markdown_link": "articles/095_2026-05-24_骡子马_4K的可灵没能复兴残酷底层物语.md",
         "mention_count": 8
+      },
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 1
       },
       {
         "article_id": "113",
@@ -52,8 +63,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 4,
-    "composite_weight": 0.0506
+    "degree": 6,
+    "composite_weight": 0.057
   },
   "links": [
     {
@@ -88,6 +99,45 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "如果字节的内容生态因AI变得廉价而崩溃，作为竞争对手的快手将会受益。",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "快手",
+      "target": "抖音",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "抖音两年时间超过了快手",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "抖音两年时间超过了快手",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "抖音",
+      "target": "快手",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "抖音两年时间超过了快手",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -159,5 +209,33 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "seedance",
+      "target": "快手",
+      "score": 0.4733,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "062",
+        "113",
+        "181"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "即梦",
+      "target": "快手",
+      "score": 0.4673,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "062",
+        "095",
+        "104",
+        "181"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

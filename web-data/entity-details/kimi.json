@@ -4,8 +4,8 @@
     "name": "Kimi",
     "type": "product",
     "description": "具有长上下文能力的大语言模型，文中被用作Claude Code的后端调用模型",
-    "mention_count": 235,
-    "article_count": 41,
+    "mention_count": 312,
+    "article_count": 44,
     "aliases": [
       "K2",
       "K2.7 Code",
@@ -13,7 +13,9 @@
       "K3",
       "K3.1 Pro",
       "Kimi 2.7 code",
+      "Kimi 3.1 Pro",
       "Kimi Code",
+      "Kimi Flash",
       "Kimi K2",
       "Kimi K2.7-code",
       "Kimi K3",
@@ -24,6 +26,7 @@
     ],
     "tags": [
       "2T参数",
+      "3D生成",
       "3D集成",
       "AI产品",
       "AI助手",
@@ -35,6 +38,7 @@
       "Agent",
       "Coding",
       "C端",
+      "C端产品",
       "K2 Thinking",
       "Long Context",
       "ToC",
@@ -64,6 +68,7 @@
       "新赛季开创者",
       "最会做产品",
       "本地Agent",
+      "模型外包",
       "社区",
       "竞品",
       "缓存命中成本高",
@@ -72,9 +77,27 @@
       "长文本处理",
       "高估值"
     ],
-    "references": 41,
-    "source_article_count": 41,
+    "references": 44,
+    "source_article_count": 44,
     "source_articles": [
+      {
+        "article_id": "171",
+        "title": "Kimi开启模型大外包时代",
+        "date": "2026-11-13",
+        "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "permalink": "/articles/171",
+        "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "mention_count": 49
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 25
+      },
       {
         "article_id": "134",
         "title": "Kimi熹妃回宫",
@@ -182,6 +205,15 @@
         "permalink": "/articles/116",
         "markdown_link": "articles/116_2026-07-09_沐秋_民办大模型MiniMax努力专升本.md",
         "mention_count": 4
+      },
+      {
+        "article_id": "180",
+        "title": "Anthropic做烂AI行业",
+        "date": "2026-11-27",
+        "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "permalink": "/articles/180",
+        "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "mention_count": 3
       },
       {
         "article_id": "141",
@@ -445,8 +477,8 @@
         "mention_count": 2
       }
     ],
-    "degree": 80,
-    "composite_weight": 0.9189
+    "degree": 88,
+    "composite_weight": 0.8848
   },
   "links": [
     {
@@ -455,14 +487,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "访谈中将Kimi与Anthropic就伟大量化指标及产品影响力进行对比讨论",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "040"
+        "040",
+        "180"
       ],
       "evidences": [
+        {
+          "article_id": "180",
+          "title": "Anthropic做烂AI行业",
+          "permalink": "/articles/180",
+          "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "date": "2026-11-27",
+          "label": "文中提到国产模型（如Kimi）号称是Anthropic平替，像素级模仿",
+          "weight": 1
+        },
         {
           "article_id": "040",
           "title": "出走字节狂投AI锦秋基金为什么不叫「杨洁跳动」AI死机",
@@ -471,6 +514,43 @@
           "path": "articles/040_2025-12-12_沐秋_出走字节狂投AI锦秋基金为什么不叫「杨洁跳动」AI死机.md",
           "date": "2025-12-12",
           "label": "访谈中将Kimi与Anthropic就伟大量化指标及产品影响力进行对比讨论",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "chatgpt",
+      "target": "kimi",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到Kimi平替Claude/GPT，宣传片蒸馏自Claude",
+      "weight": 2,
+      "strength": 2,
+      "effective_weight": 6,
+      "article_count": 2,
+      "evidence_articles": [
+        "168",
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "文章通过多个案例详细对比了Kimi与ChatGPT在3D游戏生成方面的效果差异",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "文中提到Kimi平替Claude/GPT，宣传片蒸馏自Claude",
           "weight": 1
         }
       ]
@@ -643,11 +723,50 @@
       ]
     },
     {
+      "source": "hy4",
+      "target": "kimi",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Hy4被描述为紧随Kimi之后在3D游戏运动方面跟风",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "Hy4被描述为紧随Kimi之后在3D游戏运动方面跟风",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "kimi",
       "target": "anthropic",
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "访谈中将Kimi与Anthropic就伟大量化指标及产品影响力进行对比讨论",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "kimi",
+      "target": "chatgpt",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到Kimi平替Claude/GPT，宣传片蒸馏自Claude",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -726,6 +845,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "Grok 4.6性能和K3一个水平，速度更快价格更便宜",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "kimi",
+      "target": "hy4",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Hy4被描述为紧随Kimi之后在3D游戏运动方面跟风",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -961,6 +1093,32 @@
     },
     {
       "source": "kimi",
+      "target": "混元",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章标题及正文指出混元是理想中的Kimi Flash，且Hy4平替Kimi",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "168"
+      ],
+      "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "文章标题及正文指出混元是理想中的Kimi Flash，且Hy4平替Kimi",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "kimi",
       "target": "田柯宇",
       "relation_type": "compares_to",
       "type": "compares_to",
@@ -1155,6 +1313,19 @@
       "evidences": []
     },
     {
+      "source": "混元",
+      "target": "kimi",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章标题及正文指出混元是理想中的Kimi Flash，且Hy4平替Kimi",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "田柯宇",
       "target": "kimi",
       "relation_type": "compares_to",
@@ -1205,6 +1376,32 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "chatgpt",
+      "target": "kimi",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者在3D生成和游戏制作领域存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "两者在3D生成和游戏制作领域存在直接竞争关系",
+          "weight": 1
+        }
+      ]
     },
     {
       "source": "claude",
@@ -1361,6 +1558,19 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "kimi",
+      "target": "chatgpt",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者在3D生成和游戏制作领域存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
     },
     {
       "source": "kimi",
@@ -1775,23 +1985,23 @@
       "target": "kimi",
       "relation_type": "criticizes",
       "type": "criticizes",
-      "label": "沐秋批评K3宣传片软蒸馏Fable 5",
+      "label": "沐秋认为Kimi调用Tripo生成3D壳子没有实际用处，只是hack心智的工具",
       "weight": 1,
       "strength": 3,
       "effective_weight": 4,
       "article_count": 1,
       "evidence_articles": [
-        "122"
+        "171"
       ],
       "evidences": [
         {
-          "article_id": "122",
-          "title": "Kimi K3打响前端闪电战",
-          "permalink": "/articles/122",
-          "markdown_link": "articles/122_2026-07-22_葬爱咸鱼_Kimi K3打响前端闪电战.md",
-          "path": "articles/122_2026-07-22_葬爱咸鱼_Kimi K3打响前端闪电战.md",
-          "date": "2026-07-22",
-          "label": "沐秋批评K3宣传片软蒸馏Fable 5",
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "沐秋认为Kimi调用Tripo生成3D壳子没有实际用处，只是hack心智的工具",
           "weight": 1
         }
       ]
@@ -1802,15 +2012,37 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "月之暗面是Kimi的开发公司",
-      "weight": 2,
+      "weight": 4,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 20,
+      "article_count": 4,
       "evidence_articles": [
         "010",
-        "036"
+        "036",
+        "168",
+        "171"
       ],
       "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "月之暗面是Kimi的开发公司",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "月之暗面开发Kimi大模型",
+          "weight": 1
+        },
         {
           "article_id": "036",
           "title": "灵感式写作",
@@ -1965,14 +2197,25 @@
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "Kimi work调用了Tripo的3D生成能力",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "163"
+        "163",
+        "171"
       ],
       "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "Kimi在生成人物/动物3D模型时调用Tripo服务",
+          "weight": 1
+        },
         {
           "article_id": "163",
           "title": "AI 3D公司纯在底层互害",
@@ -2259,26 +2502,11 @@
   ],
   "suggested_edges": [
     {
-      "source": "chatgpt",
-      "target": "kimi",
-      "score": 0.8282,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 8 个邻居",
-      "evidence_article_ids": [
-        "030",
-        "040",
-        "048",
-        "105",
-        "142"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "kimi",
       "target": "字节跳动",
-      "score": 0.804,
+      "score": 0.7974,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 10 篇文章；共享 6 个邻居",
+      "reason": "共同出现于 11 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
         "040",
         "065",
@@ -2290,24 +2518,25 @@
     },
     {
       "source": "kimi",
-      "target": "蚂蚁集团",
-      "score": 0.709,
+      "target": "openai",
+      "score": 0.7218,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 9 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "055",
+        "005",
+        "048",
         "099",
         "109",
-        "162"
+        "138"
       ],
       "status": "suggested"
     },
     {
       "source": "kimi",
       "target": "美团",
-      "score": 0.6731,
+      "score": 0.7161,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "040",
         "116",
@@ -2319,15 +2548,27 @@
     },
     {
       "source": "kimi",
-      "target": "openai",
-      "score": 0.6162,
+      "target": "蚂蚁集团",
+      "score": 0.7097,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
-        "005",
-        "048",
+        "055",
         "099",
         "109",
+        "162"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "cursor",
+      "target": "kimi",
+      "score": 0.6216,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "004",
+        "030",
         "138"
       ],
       "status": "suggested"

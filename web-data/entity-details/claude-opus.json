@@ -1,0 +1,75 @@
+{
+  "node": {
+    "id": "claude-opus",
+    "name": "Claude Opus",
+    "type": "product",
+    "description": "Anthropic旗下模型，被指破折号使用远多于人类",
+    "mention_count": 3,
+    "article_count": 1,
+    "aliases": [
+      "Opus",
+      "Opus 4.6"
+    ],
+    "tags": [
+      "Anthropic",
+      "大模型"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "184",
+        "title": "我发起了一场大模型文风整顿运动",
+        "date": "2026-12-08",
+        "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "permalink": "/articles/184",
+        "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "mention_count": 3
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0213
+  },
+  "links": [
+    {
+      "source": "claude-opus",
+      "target": "fable-5-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Fable 5.2明显改进了Opus 4.6的长定语、欧化句式等问题",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "184"
+      ],
+      "evidences": [
+        {
+          "article_id": "184",
+          "title": "我发起了一场大模型文风整顿运动",
+          "permalink": "/articles/184",
+          "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "date": "2026-12-08",
+          "label": "Fable 5.2明显改进了Opus 4.6的长定语、欧化句式等问题",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "fable-5-2",
+      "target": "claude-opus",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Fable 5.2明显改进了Opus 4.6的长定语、欧化句式等问题",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

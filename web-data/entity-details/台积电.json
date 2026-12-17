@@ -1,0 +1,61 @@
+{
+  "node": {
+    "id": "台积电",
+    "name": "台积电",
+    "type": "company",
+    "description": "晶圆代工厂，受美国长臂管辖限制向中国大陆供货",
+    "mention_count": 2,
+    "article_count": 1,
+    "aliases": [
+      "TSMC"
+    ],
+    "tags": [
+      "实体清单",
+      "晶圆代工"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0134
+  },
+  "links": [
+    {
+      "source": "bis",
+      "target": "台积电",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BIS要求台积电遵守Final product rule，限制向大陆客户供货",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "BIS要求台积电遵守Final product rule，限制向大陆客户供货",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

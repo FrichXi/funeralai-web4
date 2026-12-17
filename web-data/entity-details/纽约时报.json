@@ -1,0 +1,61 @@
+{
+  "node": {
+    "id": "纽约时报",
+    "name": "纽约时报",
+    "type": "company",
+    "description": "美国主流媒体，文中被指责通过匿名信源制造针对黄仁勋的负面叙事",
+    "mention_count": 11,
+    "article_count": 1,
+    "aliases": [
+      "NYT"
+    ],
+    "tags": [
+      "政治工具",
+      "舆论攻击"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "172",
+        "title": "黄仁勋做空美国AI",
+        "date": "2026-11-15",
+        "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "permalink": "/articles/172",
+        "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "mention_count": 11
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0303
+  },
+  "links": [
+    {
+      "source": "纽约时报",
+      "target": "黄仁勋",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "纽约时报通过多篇匿名信源报道对黄仁勋进行人身羞辱和间谍嫌疑指控",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "纽约时报通过多篇匿名信源报道对黄仁勋进行人身羞辱和间谍嫌疑指控",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

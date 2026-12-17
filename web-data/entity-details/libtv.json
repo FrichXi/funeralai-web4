@@ -4,8 +4,8 @@
     "name": "LibTV",
     "type": "product",
     "description": "AI短剧/视频平台，是Seedance的大客户，也是MiniMax复刻的对象",
-    "mention_count": 105,
-    "article_count": 17,
+    "mention_count": 164,
+    "article_count": 24,
     "aliases": [
       "Liblib",
       "Libtv",
@@ -15,12 +15,17 @@
     "tags": [
       "AI应用",
       "AI短剧",
+      "AI绘图",
       "AI视频",
       "AI视频平台",
       "Agentic Generation",
+      "Benchmark",
+      "C端应用",
       "KA客户",
+      "Seedance 2.5",
       "TV形态",
       "中转站",
+      "分发渠道",
       "开源",
       "短剧",
       "致敬",
@@ -30,11 +35,21 @@
       "视频平台",
       "视频模型",
       "视频生成",
+      "角色生成",
       "超长视频"
     ],
-    "references": 17,
-    "source_article_count": 17,
+    "references": 24,
+    "source_article_count": 24,
     "source_articles": [
+      {
+        "article_id": "170",
+        "title": "谁是中国最便宜的视频Agent",
+        "date": "2026-11-12",
+        "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "permalink": "/articles/170",
+        "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "mention_count": 29
+      },
       {
         "article_id": "106",
         "title": "我来给LibTV道喜了",
@@ -43,6 +58,15 @@
         "permalink": "/articles/106",
         "markdown_link": "articles/106_2026-06-18_沐秋_我来给LibTV道喜了.md",
         "mention_count": 27
+      },
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 21
       },
       {
         "article_id": "073",
@@ -126,6 +150,42 @@
         "mention_count": 3
       },
       {
+        "article_id": "189",
+        "title": "视频模型的终结与最后的人",
+        "date": "2026-12-15",
+        "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "permalink": "/articles/189",
+        "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "186",
+        "title": "Happy和Wan活了一下",
+        "date": "2026-12-10",
+        "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "permalink": "/articles/186",
+        "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "182",
+        "title": "AI陪伴产品集体重开",
+        "date": "2026-12-04",
+        "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "permalink": "/articles/182",
+        "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "179",
+        "title": "Sand ai进冕店",
+        "date": "2026-11-26",
+        "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "permalink": "/articles/179",
+        "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "151",
         "title": "冕神信仰公开课来了",
         "date": "2026-09-17",
@@ -142,6 +202,15 @@
         "permalink": "/articles/132",
         "markdown_link": "articles/132_2026-08-12_骡子马_Seedance 2.5自绝于网民.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 1
       },
       {
         "article_id": "141",
@@ -189,8 +258,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 55,
-    "composite_weight": 0.5607
+    "degree": 62,
+    "composite_weight": 0.6292
   },
   "links": [
     {
@@ -303,14 +372,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "OiiOii升级到2.0后朝着TV形态看齐，致敬LibTV",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "119"
+        "119",
+        "170"
       ],
       "evidences": [
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "文中将OiiOii的一波流降价与LibTV的持续降价进行对比",
+          "weight": 1
+        },
         {
           "article_id": "119",
           "title": "视频Agent进入大致敬时代",
@@ -351,20 +431,57 @@
     },
     {
       "source": "libtv",
+      "target": "seedance",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中用'Seedance跟LibTV说'的拟人化表述暗示两者在视频模型赛道上的生态位相似或继承关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "189"
+      ],
+      "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "文中用'Seedance跟LibTV说'的拟人化表述暗示两者在视频模型赛道上的生态位相似或继承关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "libtv",
       "target": "tapnow",
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章核心论点，指出LibTV在UI设计、交互、分镜解析等大量功能上像素级模仿（抄袭/致敬）TapNow。",
-      "weight": 3,
+      "weight": 4,
       "strength": 2,
-      "effective_weight": 9,
-      "article_count": 3,
+      "effective_weight": 12,
+      "article_count": 4,
       "evidence_articles": [
         "073",
         "119",
-        "151"
+        "151",
+        "186"
       ],
       "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "文中指出LibTV偶尔抄袭TapNow的产品功能",
+          "weight": 1
+        },
         {
           "article_id": "151",
           "title": "冕神信仰公开课来了",
@@ -393,6 +510,43 @@
           "path": "articles/073_2026-03-19_沐秋_Lovart狂做TapNow.md",
           "date": "2026-03-19",
           "label": "文章核心论点，指出LibTV在UI设计、交互、分镜解析等大量功能上像素级模仿（抄袭/致敬）TapNow。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "libtv",
+      "target": "即梦",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心内容是对比两者的套餐价格和积分消耗算法",
+      "weight": 2,
+      "strength": 2,
+      "effective_weight": 6,
+      "article_count": 2,
+      "evidence_articles": [
+        "170",
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "文章核心论述LibTV打碎了张楠的AI抖音梦，两者在定位和策略上被深度对比",
+          "weight": 1
+        },
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "文章核心内容是对比两者的套餐价格和积分消耗算法",
           "weight": 1
         }
       ]
@@ -489,11 +643,37 @@
       "evidences": []
     },
     {
+      "source": "seedance",
+      "target": "libtv",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中用'Seedance跟LibTV说'的拟人化表述暗示两者在视频模型赛道上的生态位相似或继承关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "tapnow",
       "target": "libtv",
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章核心论点，指出LibTV在UI设计、交互、分镜解析等大量功能上像素级模仿（抄袭/致敬）TapNow。",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "即梦",
+      "target": "libtv",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心内容是对比两者的套餐价格和积分消耗算法",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -598,15 +778,26 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为竞争首批接入底层模型的视频agent赛道产品",
-      "weight": 2,
+      "weight": 3,
       "strength": 3,
-      "effective_weight": 8,
-      "article_count": 2,
+      "effective_weight": 12,
+      "article_count": 3,
       "evidence_articles": [
         "078",
-        "165"
+        "165",
+        "189"
       ],
       "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "两家公司都在近期推出了模型竞技场功能，处于同一竞争生态位",
+          "weight": 1
+        },
         {
           "article_id": "165",
           "title": "偷LibTV算力被判三年",
@@ -713,16 +904,49 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中对比两者接入Seedance模型的速度与价格，存在直接业务竞争",
-      "weight": 3,
+      "weight": 6,
       "strength": 3,
-      "effective_weight": 12,
-      "article_count": 3,
+      "effective_weight": 24,
+      "article_count": 6,
       "evidence_articles": [
         "119",
         "151",
-        "165"
+        "165",
+        "168",
+        "170",
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "LibTV与即梦在双十一期间进行激烈的价格战，争夺用户",
+          "weight": 1
+        },
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "两者在视频Agent领域进行激烈的价格战，争夺最低价",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "LibTV把即梦从上到下都干得十分难受",
+          "weight": 1
+        },
         {
           "article_id": "165",
           "title": "偷LibTV算力被判三年",
@@ -1121,16 +1345,38 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "陈冕创办了LibTV",
-      "weight": 3,
+      "weight": 5,
       "strength": 5,
-      "effective_weight": 18,
-      "article_count": 3,
+      "effective_weight": 30,
+      "article_count": 5,
       "evidence_articles": [
         "106",
         "126",
-        "151"
+        "151",
+        "170",
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "陈冕创立了LibTV（从Liblib到Lovart再到LibTV）",
+          "weight": 1
+        },
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "陈冕是LibTV的创始人，主导其定价策略",
+          "weight": 1
+        },
         {
           "article_id": "151",
           "title": "冕神信仰公开课来了",
@@ -1211,6 +1457,58 @@
           "path": "articles/109_2026-06-23_沐秋_智谱与Anthropic是母凭子贵.md",
           "date": "2026-06-23",
           "label": "文末评价利用GLM结合LibTV这种Agent应用有极强的生产力",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "libtv",
+      "target": "magi-2",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "MAGI-2目前仅在LibTV上提供C端服务，存在依赖关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "MAGI-2目前仅在LibTV上提供C端服务，存在依赖关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "libtv",
+      "target": "ooc",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "用户使用LibTV生成角色图后导入OOC使用",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "用户使用LibTV生成角色图后导入OOC使用",
           "weight": 1
         }
       ]
@@ -1520,6 +1818,32 @@
       ]
     },
     {
+      "source": "冕神",
+      "target": "libtv",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "冕神与LibTV工具强关联，被用户称赞",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "冕神与LibTV工具强关联，被用户称赞",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "陈冕",
       "target": "libtv",
       "relation_type": "works_on",
@@ -1549,23 +1873,10 @@
   "suggested_edges": [
     {
       "source": "libtv",
-      "target": "manus",
-      "score": 0.5758,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 5 个邻居",
-      "evidence_article_ids": [
-        "073",
-        "106",
-        "126"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "libtv",
       "target": "minimax",
-      "score": 0.5655,
+      "score": 0.6241,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 11 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "099",
         "109",
@@ -1578,9 +1889,9 @@
     {
       "source": "kimi",
       "target": "libtv",
-      "score": 0.541,
+      "score": 0.6032,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 6 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "099",
         "109",
@@ -1593,9 +1904,9 @@
     {
       "source": "deepseek",
       "target": "libtv",
-      "score": 0.4971,
+      "score": 0.5771,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "099",
         "109",
@@ -1607,16 +1918,28 @@
     },
     {
       "source": "libtv",
-      "target": "智谱ai",
-      "score": 0.4942,
+      "target": "manus",
+      "score": 0.5725,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 5 个邻居",
+      "evidence_article_ids": [
+        "073",
+        "106",
+        "126"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "libtv",
+      "target": "百度",
+      "score": 0.5366,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "099",
-        "109",
-        "116",
-        "117",
-        "141"
+        "125",
+        "136",
+        "168"
       ],
       "status": "suggested"
     }

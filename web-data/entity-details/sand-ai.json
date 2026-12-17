@@ -3,16 +3,38 @@
     "id": "sand-ai",
     "name": "Sand.ai",
     "type": "company",
-    "description": "其视频生成模型被提及作为灵波Video 1.0的竞品",
-    "mention_count": 1,
-    "article_count": 1,
-    "aliases": [],
+    "description": "AI视频模型公司，由曹越创立，开发了Magi系列和Gaga-1模型",
+    "mention_count": 13,
+    "article_count": 3,
+    "aliases": [
+      "Sand ai"
+    ],
     "tags": [
+      "推理能力",
+      "自回归",
       "视频生成"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
+      {
+        "article_id": "179",
+        "title": "Sand ai进冕店",
+        "date": "2026-11-26",
+        "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "permalink": "/articles/179",
+        "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "mention_count": 9
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 3
+      },
       {
         "article_id": "121",
         "title": "蚂蚁把世界模型作为一场儿戏",
@@ -23,10 +45,49 @@
         "mention_count": 1
       }
     ],
-    "degree": 2,
-    "composite_weight": 0.0171
+    "degree": 6,
+    "composite_weight": 0.0686
   },
   "links": [
+    {
+      "source": "minimax",
+      "target": "sand-ai",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两家公司均为AI视频生成领域的竞争者，且均提及开源计划",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "两家公司均为AI视频生成领域的竞争者，且均提及开源计划",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "sand-ai",
+      "target": "minimax",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两家公司均为AI视频生成领域的竞争者，且均提及开源计划",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "sand-ai",
       "target": "灵波科技",
@@ -65,6 +126,69 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "sand-ai",
+      "target": "magi-2",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "Sand.ai开发并发布了MAGI-2模型",
+      "weight": 2,
+      "strength": 4,
+      "effective_weight": 10,
+      "article_count": 2,
+      "evidence_articles": [
+        "179",
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "Sand.ai发布MAGI-2视频模型",
+          "weight": 1
+        },
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "Sand.ai开发并发布了MAGI-2模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "曹越",
+      "target": "sand-ai",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "文中明确提到“曹越的Sand.ai”，确认创始关系",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "文中明确提到“曹越的Sand.ai”，确认创始关系",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": []

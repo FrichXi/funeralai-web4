@@ -1,0 +1,461 @@
+{
+  "article": {
+    "id": "173",
+    "title": "我宣布美国芯片法案是一张废纸",
+    "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+    "date": "2026-11-18",
+    "author": "葬爱咸鱼",
+    "content_hash": "b638a2c845b9f95c916cd37b9f1ae7ada73cd1ef2e43cc30e9f689d8f17b1a24"
+  },
+  "entities": [
+    {
+      "id": "bis",
+      "name": "BIS",
+      "type": "company",
+      "description": "美国商务部工业与安全局，执行对华芯片出口管制的核心机构",
+      "mention_count": 13,
+      "aliases": [
+        "Export administration",
+        "美国商务部工业与安全局"
+      ],
+      "tags": [
+        "出口管制",
+        "监管机构"
+      ]
+    },
+    {
+      "id": "黄仁勋",
+      "name": "黄仁勋",
+      "type": "person",
+      "description": "英伟达创始人兼CEO，文中被称为'皮衣哥'、'老黄'",
+      "mention_count": 3,
+      "aliases": [
+        "皮衣哥",
+        "老黄"
+      ],
+      "tags": [
+        "芯片",
+        "AI制裁"
+      ]
+    },
+    {
+      "id": "h100",
+      "name": "H100",
+      "type": "product",
+      "description": "英伟达高性能AI芯片，被纳入出口管制且作为算力衡量基准",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "GPU",
+        "禁售"
+      ]
+    },
+    {
+      "id": "h20",
+      "name": "H20",
+      "type": "product",
+      "description": "英伟达新款对华特供芯片，2025年4月起需申请许可证",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "GPU",
+        "合规芯片"
+      ]
+    },
+    {
+      "id": "h200",
+      "name": "H200",
+      "type": "product",
+      "description": "英伟达更先进芯片，改为逐案审批但几乎无交付",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "GPU",
+        "高端芯片"
+      ]
+    },
+    {
+      "id": "台积电",
+      "name": "台积电",
+      "type": "company",
+      "description": "晶圆代工厂，受美国长臂管辖限制向中国大陆供货",
+      "mention_count": 2,
+      "aliases": [
+        "TSMC"
+      ],
+      "tags": [
+        "晶圆代工",
+        "实体清单"
+      ]
+    },
+    {
+      "id": "英伟达",
+      "name": "英伟达",
+      "type": "company",
+      "description": "全球领先的AI芯片设计公司，受美国出口管制影响的核心企业",
+      "mention_count": 2,
+      "aliases": [
+        "NVIDIA"
+      ],
+      "tags": [
+        "GPU",
+        "AI芯片"
+      ]
+    },
+    {
+      "id": "a100",
+      "name": "A100",
+      "type": "product",
+      "description": "英伟达AI芯片，2022年10月起被限制对华销售",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "GPU",
+        "禁售"
+      ]
+    },
+    {
+      "id": "a800",
+      "name": "A800",
+      "type": "product",
+      "description": "英伟达专为中国市场设计的降规芯片，后被纳入管控",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "GPU",
+        "特供版"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "company",
+      "description": "美国AI公司，文中作为对比对象，指中国企业不应将算力租给此类竞争对手",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "竞品"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "type": "company",
+      "description": "国内大模型公司，文中称其总融资额可能超过200亿美元，资金最充裕",
+      "mention_count": 1,
+      "aliases": [
+        "深度求索"
+      ],
+      "tags": [
+        "大模型",
+        "算力采购"
+      ]
+    },
+    {
+      "id": "h800",
+      "name": "H800",
+      "type": "product",
+      "description": "英伟达专为中国市场设计的降规芯片，后被纳入管控",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "GPU",
+        "特供版"
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "type": "company",
+      "description": "国内大模型公司，文中提及账面现金充裕，具备海外扫货能力",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "算力采购"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "company",
+      "description": "美国AI公司，文中作为对比对象，指中国企业不应将算力租给此类竞争对手",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "竞品"
+      ]
+    },
+    {
+      "id": "中芯国际",
+      "name": "中芯国际",
+      "type": "company",
+      "description": "中国大陆芯片制造企业，被提及产线满载仍无法满足需求",
+      "mention_count": 1,
+      "aliases": [
+        "SMIC"
+      ],
+      "tags": [
+        "国产芯片",
+        "制造"
+      ]
+    },
+    {
+      "id": "华为",
+      "name": "华为",
+      "type": "company",
+      "description": "国产芯片供应商，旗下昇腾系列芯片被提及产量有限",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "昇腾",
+        "国产算力"
+      ]
+    },
+    {
+      "id": "平头哥",
+      "name": "平头哥",
+      "type": "company",
+      "description": "阿里巴巴旗下芯片公司，被提及无法完全填补市场需求缺口",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "国产芯片",
+        "RISC-V"
+      ]
+    },
+    {
+      "id": "昇腾950",
+      "name": "昇腾950",
+      "type": "product",
+      "description": "华为国产AI芯片，文中指出其产量有限无法满足训练需求",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "国产芯片",
+        "供应瓶颈"
+      ]
+    },
+    {
+      "id": "智谱ai",
+      "name": "智谱AI",
+      "type": "company",
+      "description": "国内头部大模型公司，文中提及资金储备充足",
+      "mention_count": 1,
+      "aliases": [
+        "智谱"
+      ],
+      "tags": [
+        "大模型",
+        "算力采购"
+      ]
+    },
+    {
+      "id": "月之暗面",
+      "name": "月之暗面",
+      "type": "company",
+      "description": "Kimi智能助手开发公司，文中提及账面现金在33亿-100亿美元之间",
+      "mention_count": 1,
+      "aliases": [
+        "Kimi",
+        "Moonshot AI"
+      ],
+      "tags": [
+        "大模型",
+        "算力采购"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "A100",
+      "target": "A800",
+      "relation_type": "compares_to",
+      "label": "A800是A100的降规替代版本，专为规避早期管制设计",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "DeepSeek",
+      "target": "MiniMax",
+      "relation_type": "compares_to",
+      "label": "文中对比融资规模，DeepSeek被认为是最富有的国内模型厂商",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "H100",
+      "target": "H800",
+      "relation_type": "compares_to",
+      "label": "H800是H100的降规替代版本，后被纳入管制",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "H100",
+      "target": "昇腾950",
+      "relation_type": "compares_to",
+      "label": "文中隐含对比，指出昇腾950产量远不及H100等进口芯片的供应规模",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "H20",
+      "target": "H800",
+      "relation_type": "compares_to",
+      "label": "H20是H800之后更新的合规芯片，性能进一步降低",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "MiniMax",
+      "target": "智谱AI",
+      "relation_type": "compares_to",
+      "label": "文中将两者并列为拥有充裕现金、具备海外扫货能力的头部大模型厂商",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "MiniMax",
+      "target": "月之暗面",
+      "relation_type": "compares_to",
+      "label": "文中将两者并列为账面现金在33亿-100亿美元之间的国内模型厂商",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "华为",
+      "target": "平头哥",
+      "relation_type": "compares_to",
+      "label": "文中将两者并列为无法完全满足市场需求的国产芯片供应商",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Anthropic",
+      "target": "OpenAI",
+      "relation_type": "competes_with",
+      "label": "文中将两者并列为中国企业不应出租算力的美国竞争对手",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "BIS",
+      "target": "台积电",
+      "relation_type": "criticizes",
+      "label": "BIS要求台积电遵守Final product rule，限制向大陆客户供货",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "BIS",
+      "target": "英伟达",
+      "relation_type": "criticizes",
+      "label": "BIS通过出口管制政策限制英伟达对华销售，导致其计提损失",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "华为",
+      "target": "昇腾950",
+      "relation_type": "develops",
+      "label": "华为开发的国产AI训练芯片",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "英伟达",
+      "target": "A100",
+      "relation_type": "develops",
+      "label": "英伟达开发的AI芯片产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "英伟达",
+      "target": "A800",
+      "relation_type": "develops",
+      "label": "英伟达为中国市场推出的降规芯片",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "英伟达",
+      "target": "H100",
+      "relation_type": "develops",
+      "label": "英伟达开发的高性能AI芯片产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "英伟达",
+      "target": "H20",
+      "relation_type": "develops",
+      "label": "英伟达新款对华合规芯片",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "英伟达",
+      "target": "H200",
+      "relation_type": "develops",
+      "label": "英伟达更先进的AI芯片产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "英伟达",
+      "target": "H800",
+      "relation_type": "develops",
+      "label": "英伟达为中国市场推出的降规芯片",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "黄仁勋",
+      "target": "英伟达",
+      "relation_type": "founder_of",
+      "label": "黄仁勋是英伟达的创始人兼CEO，文中以'皮衣哥'、'老黄'代指",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "中芯国际",
+      "target": "华为",
+      "relation_type": "partners_with",
+      "label": "中芯国际为华为等国产芯片厂商提供代工服务，文中暗示产线拉满配合生产",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 20,
+    "relationship_count": 20,
+    "pruned_entities": [],
+    "provider": "dashscope"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "node": {
+    "id": "中芯国际",
+    "name": "中芯国际",
+    "type": "company",
+    "description": "中国大陆芯片制造企业，被提及产线满载仍无法满足需求",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [
+      "SMIC"
+    ],
+    "tags": [
+      "制造",
+      "国产芯片"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0115
+  },
+  "links": [
+    {
+      "source": "中芯国际",
+      "target": "华为",
+      "relation_type": "partners_with",
+      "type": "partners_with",
+      "label": "中芯国际为华为等国产芯片厂商提供代工服务，文中暗示产线拉满配合生产",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "中芯国际为华为等国产芯片厂商提供代工服务，文中暗示产线拉满配合生产",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

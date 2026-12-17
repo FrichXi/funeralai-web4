@@ -4,8 +4,8 @@
     "name": "MiniMax H3",
     "type": "product",
     "description": "MiniMax推出的视频生成模型，在meme bench中排名第一，指令遵循能力强",
-    "mention_count": 62,
-    "article_count": 5,
+    "mention_count": 68,
+    "article_count": 6,
     "aliases": [
       "H3",
       "胖猫"
@@ -14,14 +14,24 @@
       "后期软件",
       "基座",
       "开源",
+      "开源计划",
       "文生视频",
       "视频模型",
       "视频生成",
       "高性价比"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 6,
+    "source_article_count": 6,
     "source_articles": [
+      {
+        "article_id": "179",
+        "title": "Sand ai进冕店",
+        "date": "2026-11-26",
+        "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "permalink": "/articles/179",
+        "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "mention_count": 6
+      },
       {
         "article_id": "152",
         "title": "世界模型是上不了桌的另开一桌",
@@ -68,8 +78,8 @@
         "mention_count": 6
       }
     ],
-    "degree": 21,
-    "composite_weight": 0.2294
+    "degree": 23,
+    "composite_weight": 0.2102
   },
   "links": [
     {
@@ -125,6 +135,32 @@
       ]
     },
     {
+      "source": "magi-2",
+      "target": "minimax-h3",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章对比了两者在花字特效、情绪控制及视频时长方面的表现",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "文章对比了两者在花字特效、情绪控制及视频时长方面的表现",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "minimax-h3",
       "target": "happy-horse-1-1",
       "relation_type": "compares_to",
@@ -143,6 +179,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章将MiniMax H3的产品化策略（多做一步）与Kimi K3进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "minimax-h3",
+      "target": "magi-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章对比了两者在花字特效、情绪控制及视频时长方面的表现",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -390,16 +439,27 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "MiniMax H3是MiniMax公司的视频模型",
-      "weight": 3,
+      "weight": 4,
       "strength": 4,
-      "effective_weight": 15,
-      "article_count": 3,
+      "effective_weight": 20,
+      "article_count": 4,
       "evidence_articles": [
         "130",
         "132",
-        "152"
+        "152",
+        "179"
       ],
       "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "MiniMax H3是MiniMax公司的产品",
+          "weight": 1
+        },
         {
           "article_id": "152",
           "title": "世界模型是上不了桌的另开一桌",
@@ -541,12 +601,26 @@
     {
       "source": "minimax-h3",
       "target": "字节跳动",
-      "score": 0.5615,
+      "score": 0.5947,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 2 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "130",
         "132"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "libtv",
+      "target": "minimax-h3",
+      "score": 0.4667,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "127",
+        "132",
+        "141",
+        "179"
       ],
       "status": "suggested"
     }

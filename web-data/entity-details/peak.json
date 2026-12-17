@@ -3,14 +3,26 @@
     "id": "peak",
     "name": "Peak",
     "type": "person",
-    "description": "Manus团队核心人员",
-    "mention_count": 1,
-    "article_count": 1,
+    "description": "被描述为了解模型、落地及产品，适合负责Agent项目的关键人物",
+    "mention_count": 2,
+    "article_count": 2,
     "aliases": [],
-    "tags": [],
-    "references": 1,
-    "source_article_count": 1,
+    "tags": [
+      "Agent负责人",
+      "产品专家"
+    ],
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "176",
+        "title": "Agent大评测指南",
+        "date": "2026-11-23",
+        "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "permalink": "/articles/176",
+        "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "mention_count": 1
+      },
       {
         "article_id": "048",
         "title": "第一届Manus杯新加坡概念作文大赛",
@@ -21,8 +33,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 3,
-    "composite_weight": 0.0198
+    "degree": 5,
+    "composite_weight": 0.0341
   },
   "links": [
     {
@@ -50,6 +62,45 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "manus",
+      "target": "peak",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中以Manus为例，指出搞Agent需要像Peak这样懂模型和产品的人",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "176"
+      ],
+      "evidences": [
+        {
+          "article_id": "176",
+          "title": "Agent大评测指南",
+          "permalink": "/articles/176",
+          "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "date": "2026-11-23",
+          "label": "文中以Manus为例，指出搞Agent需要像Peak这样懂模型和产品的人",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "peak",
+      "target": "manus",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中以Manus为例，指出搞Agent需要像Peak这样懂模型和产品的人",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
     },
     {
       "source": "peak",

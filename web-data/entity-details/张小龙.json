@@ -3,16 +3,28 @@
     "id": "张小龙",
     "name": "张小龙",
     "type": "person",
-    "description": "微信创始人",
-    "mention_count": 1,
-    "article_count": 1,
+    "description": "微信负责人，文中以'龙哥'指代，被作者认为思维老登",
+    "mention_count": 2,
+    "article_count": 2,
     "aliases": [
+      "Allen Zhang",
       "龙哥"
     ],
-    "tags": [],
-    "references": 1,
-    "source_article_count": 1,
+    "tags": [
+      "微信负责人"
+    ],
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 1
+      },
       {
         "article_id": "064",
         "title": "Elys应该做成AI内涵段子",
@@ -24,7 +36,7 @@
       }
     ],
     "degree": 1,
-    "composite_weight": 0.0088
+    "composite_weight": 0.0138
   },
   "links": [
     {
@@ -33,14 +45,25 @@
       "relation_type": "works_on",
       "type": "works_on",
       "label": "张小龙与微信高度绑定",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "064"
+        "064",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "张小龙（龙哥）是微信的核心负责人",
+          "weight": 1
+        },
         {
           "article_id": "064",
           "title": "Elys应该做成AI内涵段子",

@@ -1,0 +1,88 @@
+{
+  "node": {
+    "id": "bis",
+    "name": "BIS",
+    "type": "company",
+    "description": "美国商务部工业与安全局，执行对华芯片出口管制的核心机构",
+    "mention_count": 13,
+    "article_count": 1,
+    "aliases": [
+      "Export administration",
+      "美国商务部工业与安全局"
+    ],
+    "tags": [
+      "出口管制",
+      "监管机构"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 13
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0396
+  },
+  "links": [
+    {
+      "source": "bis",
+      "target": "台积电",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BIS要求台积电遵守Final product rule，限制向大陆客户供货",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "BIS要求台积电遵守Final product rule，限制向大陆客户供货",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "bis",
+      "target": "英伟达",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BIS通过出口管制政策限制英伟达对华销售，导致其计提损失",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "BIS通过出口管制政策限制英伟达对华销售，导致其计提损失",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

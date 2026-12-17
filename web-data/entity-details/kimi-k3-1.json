@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "kimi-k3-1",
+    "name": "Kimi K3.1",
+    "type": "product",
+    "description": "月之暗面旗下模型，文中用于对比在英伟达GB300上的推理吞吐",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "国产模型",
+      "竞品"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0171
+  },
+  "links": [
+    {
+      "source": "kimi-k3-1",
+      "target": "minimax-m4",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中引用SemiAnalysis数据，对比M4在华为950DT上的吞吐与Kimi K3.1在GB300上的表现",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "文中引用SemiAnalysis数据，对比M4在华为950DT上的吞吐与Kimi K3.1在GB300上的表现",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "minimax-m4",
+      "target": "kimi-k3-1",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中引用SemiAnalysis数据，对比M4在华为950DT上的吞吐与Kimi K3.1在GB300上的表现",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

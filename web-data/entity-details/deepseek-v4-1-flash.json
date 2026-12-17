@@ -1,0 +1,275 @@
+{
+  "node": {
+    "id": "deepseek-v4-1-flash",
+    "name": "DeepSeek v4.1 flash",
+    "type": "product",
+    "description": "DeepSeek推出的模型版本，文中认为其卡住了快好省的生态位",
+    "mention_count": 11,
+    "article_count": 3,
+    "aliases": [
+      "DeepSeek Flash",
+      "DeepSeek V4.1 Flash",
+      "DeepSeek-V4-Flash-Base"
+    ],
+    "tags": [
+      "Flash模型",
+      "国产大模型",
+      "大模型",
+      "推理模型",
+      "高性价比"
+    ],
+    "references": 3,
+    "source_article_count": 3,
+    "source_articles": [
+      {
+        "article_id": "166",
+        "title": "梁圣做空Anthropic",
+        "date": "2026-11-06",
+        "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "permalink": "/articles/166",
+        "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "mention_count": 5
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 4
+      },
+      {
+        "article_id": "178",
+        "title": "东半球首个 Personal Agent 大评测",
+        "date": "2026-11-25",
+        "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "permalink": "/articles/178",
+        "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 9,
+    "composite_weight": 0.08
+  },
+  "links": [
+    {
+      "source": "claude",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中对比两者定位：Claude满足金字塔顶端极少数需求，DeepSeek v4.1 flash满足绝大部分快好省需求",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文中对比两者定位：Claude满足金字塔顶端极少数需求，DeepSeek v4.1 flash满足绝大部分快好省需求",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "deepseek-v4-1-flash",
+      "target": "claude",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中对比两者定位：Claude满足金字塔顶端极少数需求，DeepSeek v4.1 flash满足绝大部分快好省需求",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "deepseek-v4-1-flash",
+      "target": "hy4-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者均被视为最有希望的国模，在能力和成本维度被并列讨论",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "两者均被视为最有希望的国模，在能力和成本维度被并列讨论",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "deepseek-v4-1-flash",
+      "target": "文心一言",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "孙天祥发布新模型直接与DeepSeek-V4-Flash-Base对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "168"
+      ],
+      "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "孙天祥发布新模型直接与DeepSeek-V4-Flash-Base对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "hy4-flash",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者均被视为最有希望的国模，在能力和成本维度被并列讨论",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "文心一言",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "孙天祥发布新模型直接与DeepSeek-V4-Flash-Base对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "deepseek",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "DeepSeek v4.1 flash是DeepSeek公司的模型产品",
+      "weight": 3,
+      "strength": 4,
+      "effective_weight": 15,
+      "article_count": 3,
+      "evidence_articles": [
+        "166",
+        "168",
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "DeepSeek V4.1 Flash是DeepSeek的模型",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "DeepSeek开发V4.1 Flash模型",
+          "weight": 1
+        },
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "DeepSeek v4.1 flash是DeepSeek公司的模型产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "尚晋",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "尚晋称赞其为超级卷王，唯一跨越阶级的模型",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "尚晋称赞其为超级卷王，唯一跨越阶级的模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "dax",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "Dax对DeepSeek v4.1 flash进行了实测和数据分析，虽非开发者但在该语境下对其有深度工作/研究关系；或更准确理解为针对该产品的测试行为。鉴于works_on定义为人→产品参与开发，此处若严格遵循定义可能不适用，但考虑到他是通过OpenCode实测该产品，体现了紧密的技术关联。注：根据Prompt约束'如果人参与某产品团队工作应提取works_...",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "Dax对DeepSeek v4.1 flash进行了实测和数据分析，虽非开发者但在该语境下对其有深度工作/研究关系；或更准确理解为针对该产品的测试行为。鉴于works_on定义为人→产品参与开发，此处若严格遵循定义可能不适用，但考虑到他是通过OpenCode实测该产品，体现了紧密的技术关联。注：根据Prompt约束'如果人参与某产品团队工作应提取works_...",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

@@ -4,21 +4,22 @@
     "name": "骡子马",
     "type": "person",
     "description": "被用作比喻对象的AI行业人物，MuleRun（骡子）名称的调侃来源",
-    "mention_count": 12,
-    "article_count": 6,
+    "mention_count": 13,
+    "article_count": 7,
     "aliases": [],
     "tags": [
       "GDC炒作",
       "KOL",
       "博主",
+      "开发者",
       "核心用户",
       "活动组织者",
       "行业评论",
       "评测",
       "评测人"
     ],
-    "references": 6,
-    "source_article_count": 6,
+    "references": 7,
+    "source_article_count": 7,
     "source_articles": [
       {
         "article_id": "043",
@@ -37,6 +38,15 @@
         "permalink": "/articles/071",
         "markdown_link": "articles/071_2026-03-16_葬爱咸鱼_Mulerun借假修真Agent市场明牌竞争.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 1
       },
       {
         "article_id": "132",
@@ -75,8 +85,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 16,
-    "composite_weight": 0.1253
+    "degree": 17,
+    "composite_weight": 0.1182
   },
   "links": [
     {
@@ -192,6 +202,32 @@
           "path": "articles/124_2026-07-26_骡子马_TapNow想把你困在系统里.md",
           "date": "2026-07-26",
           "label": "骡子马批评Creative OS的上下文压缩机制及插件功能设计",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "骡子马",
+      "target": "dario-amodei",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "批评Dario邪恶堪比新纳粹",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "批评Dario邪恶堪比新纳粹",
           "weight": 1
         }
       ]

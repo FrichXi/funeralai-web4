@@ -1,0 +1,71 @@
+{
+  "node": {
+    "id": "hy4-flash",
+    "name": "Hy4 Flash",
+    "type": "product",
+    "description": "Hy4的小参数版本，上限高但稳定性差",
+    "mention_count": 5,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "国产大模型"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "178",
+        "title": "东半球首个 Personal Agent 大评测",
+        "date": "2026-11-25",
+        "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "permalink": "/articles/178",
+        "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "mention_count": 5
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0247
+  },
+  "links": [
+    {
+      "source": "deepseek-v4-1-flash",
+      "target": "hy4-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者均被视为最有希望的国模，在能力和成本维度被并列讨论",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "两者均被视为最有希望的国模，在能力和成本维度被并列讨论",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "hy4-flash",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者均被视为最有希望的国模，在能力和成本维度被并列讨论",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

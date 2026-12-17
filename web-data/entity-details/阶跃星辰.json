@@ -4,9 +4,10 @@
     "name": "阶跃星辰",
     "type": "company",
     "description": "AI四小虎之一，近期B+轮融资超50亿元，走软硬件一体闭环路线的大模型公司",
-    "mention_count": 116,
-    "article_count": 19,
+    "mention_count": 117,
+    "article_count": 20,
     "aliases": [
+      "StepFun",
       "阶跃"
     ],
     "tags": [
@@ -26,8 +27,8 @@
       "智能体",
       "软硬件一体"
     ],
-    "references": 19,
-    "source_article_count": 19,
+    "references": 20,
+    "source_article_count": 20,
     "source_articles": [
       {
         "article_id": "159",
@@ -109,6 +110,15 @@
         "permalink": "/articles/109",
         "markdown_link": "articles/109_2026-06-23_沐秋_智谱与Anthropic是母凭子贵.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 1
       },
       {
         "article_id": "162",
@@ -202,7 +212,7 @@
       }
     ],
     "degree": 62,
-    "composite_weight": 0.6003
+    "composite_weight": 0.4951
   },
   "links": [
     {
@@ -393,14 +403,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "作者要求阶跃手机的功能至少应满足用户对豆包提出的要求",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "123"
+        "123",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章开头将阶跃手机和豆包手机并列讨论作为AI手机的问题案例",
+          "weight": 1
+        },
         {
           "article_id": "123",
           "title": "阶跃软的不行来硬的",
@@ -1661,9 +1682,9 @@
     {
       "source": "anthropic",
       "target": "阶跃星辰",
-      "score": 0.6773,
+      "score": 0.7399,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
         "109",
         "123",
@@ -1675,7 +1696,7 @@
     {
       "source": "qwen",
       "target": "阶跃星辰",
-      "score": 0.6756,
+      "score": 0.6744,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -1690,7 +1711,7 @@
     {
       "source": "claude",
       "target": "阶跃星辰",
-      "score": 0.6127,
+      "score": 0.6125,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -1705,7 +1726,7 @@
     {
       "source": "阶跃星辰",
       "target": "马斯克",
-      "score": 0.6091,
+      "score": 0.6112,
       "suggested_relation_type": "related",
       "reason": "共同出现于 3 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -1716,15 +1737,17 @@
       "status": "suggested"
     },
     {
-      "source": "葬爱咸鱼",
+      "source": "美团",
       "target": "阶跃星辰",
-      "score": 0.5288,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
+      "score": 0.5895,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
-        "053",
         "116",
-        "153"
+        "137",
+        "155",
+        "159",
+        "175"
       ],
       "status": "suggested"
     }

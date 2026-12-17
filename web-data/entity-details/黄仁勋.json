@@ -3,20 +3,61 @@
     "id": "黄仁勋",
     "name": "黄仁勋",
     "type": "person",
-    "description": "英伟达CEO，被指在炒作AI工程师的Token消耗量。",
-    "mention_count": 6,
-    "article_count": 2,
+    "description": "英伟达创始人，文中被描述为因政治压力辞职的AI行业关键人物",
+    "mention_count": 76,
+    "article_count": 8,
     "aliases": [
-      "台湾老登"
+      "Jensen Huang",
+      "台湾老登",
+      "皮衣哥",
+      "老黄",
+      "黄哥"
     ],
     "tags": [
+      "AI制裁",
       "AI大佬",
       "AI炒作",
-      "Token消耗焦虑"
+      "AI芯片",
+      "CEO",
+      "Token消耗焦虑",
+      "开源AI",
+      "政治迫害",
+      "测试对象",
+      "算力",
+      "芯片",
+      "行业大佬",
+      "行业领袖"
     ],
-    "references": 2,
-    "source_article_count": 2,
+    "references": 8,
+    "source_article_count": 8,
     "source_articles": [
+      {
+        "article_id": "172",
+        "title": "黄仁勋做空美国AI",
+        "date": "2026-11-15",
+        "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "permalink": "/articles/172",
+        "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "mention_count": 38
+      },
+      {
+        "article_id": "180",
+        "title": "Anthropic做烂AI行业",
+        "date": "2026-11-27",
+        "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "permalink": "/articles/180",
+        "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "mention_count": 16
+      },
+      {
+        "article_id": "179",
+        "title": "Sand ai进冕店",
+        "date": "2026-11-26",
+        "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "permalink": "/articles/179",
+        "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "mention_count": 10
+      },
       {
         "article_id": "074",
         "title": "做个人吧，别做AI",
@@ -25,6 +66,33 @@
         "permalink": "/articles/074",
         "markdown_link": "articles/074_2026-03-22_葬爱咸鱼_做个人吧，别做AI.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 3
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 1
       },
       {
         "article_id": "086",
@@ -36,8 +104,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 3,
-    "composite_weight": 0.0294
+    "degree": 10,
+    "composite_weight": 0.1985
   },
   "links": [
     {
@@ -80,19 +148,158 @@
       "evidences": []
     },
     {
+      "source": "anthropic",
+      "target": "黄仁勋",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Anthropic坚持闭源路线，与黄仁勋支持的开源AI路线存在直接理念和利益冲突",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "Anthropic坚持闭源路线，与黄仁勋支持的开源AI路线存在直接理念和利益冲突",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "黄仁勋",
+      "target": "anthropic",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Anthropic坚持闭源路线，与黄仁勋支持的开源AI路线存在直接理念和利益冲突",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "stephen-witt",
+      "target": "黄仁勋",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "Stephen Witt撰写文章论证黄仁勋的傲慢导致其垮台",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "Stephen Witt撰写文章论证黄仁勋的傲慢导致其垮台",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "卢比奥",
+      "target": "黄仁勋",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "卢比奥主持起草警告备忘录，推动针对黄仁勋的调查和政治打击",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "卢比奥主持起草警告备忘录，推动针对黄仁勋的调查和政治打击",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "纽约时报",
+      "target": "黄仁勋",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "纽约时报通过多篇匿名信源报道对黄仁勋进行人身羞辱和间谍嫌疑指控",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "纽约时报通过多篇匿名信源报道对黄仁勋进行人身羞辱和间谍嫌疑指控",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "黄仁勋",
       "target": "英伟达",
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "黄仁勋是英伟达的老板。",
-      "weight": 1,
+      "weight": 3,
       "strength": 5,
-      "effective_weight": 6,
-      "article_count": 1,
+      "effective_weight": 18,
+      "article_count": 3,
       "evidence_articles": [
-        "074"
+        "074",
+        "172",
+        "173"
       ],
       "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "黄仁勋是英伟达的创始人兼CEO，文中以'皮衣哥'、'老黄'代指",
+          "weight": 1
+        },
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "黄仁勋是英伟达的创始人",
+          "weight": 1
+        },
         {
           "article_id": "074",
           "title": "做个人吧，别做AI",
@@ -101,6 +308,80 @@
           "path": "articles/074_2026-03-22_葬爱咸鱼_做个人吧，别做AI.md",
           "date": "2026-03-22",
           "label": "黄仁勋是英伟达的老板。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "david-sacks",
+      "target": "黄仁勋",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "David Sacks质疑间谍叙事崩塌，担忧黄仁勋倒台后无人捍卫开源",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "David Sacks质疑间谍叙事崩塌，担忧黄仁勋倒台后无人捍卫开源",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "黄仁勋",
+      "target": "英伟达",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "黄仁勋是英伟达CEO",
+      "weight": 3,
+      "strength": 4,
+      "effective_weight": 15,
+      "article_count": 3,
+      "evidence_articles": [
+        "180",
+        "183",
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "英伟达CEO",
+          "weight": 1
+        },
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "黄仁勋是英伟达的代表人物（CEO），文中将其与英伟达基建绑定提及",
+          "weight": 1
+        },
+        {
+          "article_id": "180",
+          "title": "Anthropic做烂AI行业",
+          "permalink": "/articles/180",
+          "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "date": "2026-11-27",
+          "label": "黄仁勋是英伟达CEO",
           "weight": 1
         }
       ]

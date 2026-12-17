@@ -1,0 +1,59 @@
+{
+  "node": {
+    "id": "stephen-witt",
+    "name": "Stephen Witt",
+    "type": "person",
+    "description": "美国记者、黄仁勋传记作者，撰文批评黄仁勋的傲慢",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "媒体人",
+      "批评者"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "172",
+        "title": "黄仁勋做空美国AI",
+        "date": "2026-11-15",
+        "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "permalink": "/articles/172",
+        "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0115
+  },
+  "links": [
+    {
+      "source": "stephen-witt",
+      "target": "黄仁勋",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "Stephen Witt撰写文章论证黄仁勋的傲慢导致其垮台",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "Stephen Witt撰写文章论证黄仁勋的傲慢导致其垮台",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

@@ -3,26 +3,50 @@
     "id": "英伟达",
     "name": "英伟达",
     "type": "company",
-    "description": "GPU芯片厂商，文中提及支持开源模型及算力限制问题",
-    "mention_count": 9,
-    "article_count": 5,
+    "description": "全球领先的AI芯片设计公司，受美国出口管制影响的核心企业",
+    "mention_count": 32,
+    "article_count": 11,
     "aliases": [
       "NVIDIA",
       "Nvidia"
     ],
     "tags": [
+      "AI基建",
+      "AI芯片",
+      "GPU",
       "世界模型",
       "信仰股",
+      "开源支持",
       "物理AI",
       "算力",
+      "算力基建",
       "脑机接口比喻",
       "自动驾驶",
       "芯片",
+      "芯片厂商",
       "高市值"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 11,
+    "source_article_count": 11,
     "source_articles": [
+      {
+        "article_id": "172",
+        "title": "黄仁勋做空美国AI",
+        "date": "2026-11-15",
+        "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "permalink": "/articles/172",
+        "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "mention_count": 11
+      },
+      {
+        "article_id": "180",
+        "title": "Anthropic做烂AI行业",
+        "date": "2026-11-27",
+        "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "permalink": "/articles/180",
+        "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "mention_count": 5
+      },
       {
         "article_id": "138",
         "title": "开源模型就是统一战线",
@@ -31,6 +55,33 @@
         "permalink": "/articles/138",
         "markdown_link": "articles/138_2026-08-26_葬爱咸鱼_开源模型就是统一战线.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 2
       },
       {
         "article_id": "074",
@@ -51,6 +102,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "166",
+        "title": "梁圣做空Anthropic",
+        "date": "2026-11-06",
+        "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "permalink": "/articles/166",
+        "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "121",
         "title": "蚂蚁把世界模型作为一场儿戏",
         "date": "2026-07-16",
@@ -69,8 +129,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 5,
-    "composite_weight": 0.0559
+    "degree": 15,
+    "composite_weight": 0.1685
   },
   "links": [
     {
@@ -113,6 +173,188 @@
       "evidences": []
     },
     {
+      "source": "bis",
+      "target": "英伟达",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BIS通过出口管制政策限制英伟达对华销售，导致其计提损失",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "BIS通过出口管制政策限制英伟达对华销售，导致其计提损失",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "英伟达",
+      "target": "a100",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "英伟达开发的AI芯片产品",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "英伟达开发的AI芯片产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "英伟达",
+      "target": "a800",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "英伟达为中国市场推出的降规芯片",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "英伟达为中国市场推出的降规芯片",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "英伟达",
+      "target": "h100",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "英伟达开发的高性能AI芯片产品",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "英伟达开发的高性能AI芯片产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "英伟达",
+      "target": "h20",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "英伟达新款对华合规芯片",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "英伟达新款对华合规芯片",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "英伟达",
+      "target": "h200",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "英伟达更先进的AI芯片产品",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "英伟达更先进的AI芯片产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "英伟达",
+      "target": "h800",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "英伟达为中国市场推出的降规芯片",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "英伟达为中国市场推出的降规芯片",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "英伟达",
       "target": "tosi",
       "relation_type": "develops",
@@ -144,14 +386,36 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "黄仁勋是英伟达的老板。",
-      "weight": 1,
+      "weight": 3,
       "strength": 5,
-      "effective_weight": 6,
-      "article_count": 1,
+      "effective_weight": 18,
+      "article_count": 3,
       "evidence_articles": [
-        "074"
+        "074",
+        "172",
+        "173"
       ],
       "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "黄仁勋是英伟达的创始人兼CEO，文中以'皮衣哥'、'老黄'代指",
+          "weight": 1
+        },
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "黄仁勋是英伟达的创始人",
+          "weight": 1
+        },
         {
           "article_id": "074",
           "title": "做个人吧，别做AI",
@@ -160,6 +424,32 @@
           "path": "articles/074_2026-03-22_葬爱咸鱼_做个人吧，别做AI.md",
           "date": "2026-03-22",
           "label": "黄仁勋是英伟达的老板。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "英伟达",
+      "relation_type": "partners_with",
+      "type": "partners_with",
+      "label": "文中提到“美国大公司、模型厂和英伟达之间早已铁索连舟，循环合同、循环贷款”，暗示深度绑定与合作",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文中提到“美国大公司、模型厂和英伟达之间早已铁索连舟，循环合同、循环贷款”，暗示深度绑定与合作",
           "weight": 1
         }
       ]
@@ -189,7 +479,153 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "anthropic",
+      "target": "英伟达",
+      "relation_type": "related",
+      "type": "related",
+      "label": "英伟达支持开源生态与Anthropic的闭源垄断模式存在结构性矛盾",
+      "weight": 2,
+      "strength": 1,
+      "effective_weight": 4,
+      "article_count": 2,
+      "evidence_articles": [
+        "172",
+        "180"
+      ],
+      "evidences": [
+        {
+          "article_id": "180",
+          "title": "Anthropic做烂AI行业",
+          "permalink": "/articles/180",
+          "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "date": "2026-11-27",
+          "label": "英伟达暂停向东南亚发运芯片间接利好掌握现金储备的Anthropic",
+          "weight": 1
+        },
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "英伟达支持开源生态与Anthropic的闭源垄断模式存在结构性矛盾",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "黄仁勋",
+      "target": "英伟达",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "黄仁勋是英伟达CEO",
+      "weight": 3,
+      "strength": 4,
+      "effective_weight": 15,
+      "article_count": 3,
+      "evidence_articles": [
+        "180",
+        "183",
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "英伟达CEO",
+          "weight": 1
+        },
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "黄仁勋是英伟达的代表人物（CEO），文中将其与英伟达基建绑定提及",
+          "weight": 1
+        },
+        {
+          "article_id": "180",
+          "title": "Anthropic做烂AI行业",
+          "permalink": "/articles/180",
+          "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "date": "2026-11-27",
+          "label": "黄仁勋是英伟达CEO",
+          "weight": 1
+        }
+      ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "deepseek",
+      "target": "英伟达",
+      "score": 0.5062,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "049",
+        "056",
+        "166",
+        "172",
+        "173"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "minimax",
+      "target": "英伟达",
+      "score": 0.5062,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "049",
+        "173",
+        "180",
+        "183",
+        "190"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "claude",
+      "target": "英伟达",
+      "score": 0.4762,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "049",
+        "074",
+        "166",
+        "172",
+        "180"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "openai",
+      "target": "英伟达",
+      "score": 0.4457,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 1 个邻居",
+      "evidence_article_ids": [
+        "138",
+        "166",
+        "173",
+        "180",
+        "190"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

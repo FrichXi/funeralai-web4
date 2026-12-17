@@ -1,0 +1,87 @@
+{
+  "node": {
+    "id": "chinese-writing-naturalness-benchmark",
+    "name": "Chinese Writing Naturalness Benchmark",
+    "type": "product",
+    "description": "用于评测模型写作自然度的基准工具，包含22个计分指标",
+    "mention_count": 2,
+    "article_count": 1,
+    "aliases": [
+      "中文写作自然度基准"
+    ],
+    "tags": [
+      "AI写作评测",
+      "Benchmark"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "184",
+        "title": "我发起了一场大模型文风整顿运动",
+        "date": "2026-12-08",
+        "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "permalink": "/articles/184",
+        "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0193
+  },
+  "links": [
+    {
+      "source": "chinese-writing-naturalness-benchmark",
+      "target": "jev",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "该基准使用Jev进行语义判断测评",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "184"
+      ],
+      "evidences": [
+        {
+          "article_id": "184",
+          "title": "我发起了一场大模型文风整顿运动",
+          "permalink": "/articles/184",
+          "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "date": "2026-12-08",
+          "label": "该基准使用Jev进行语义判断测评",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "躺在废墟里",
+      "target": "chinese-writing-naturalness-benchmark",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "躺在废墟里开发了中文写作自然度基准",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "184"
+      ],
+      "evidences": [
+        {
+          "article_id": "184",
+          "title": "我发起了一场大模型文风整顿运动",
+          "permalink": "/articles/184",
+          "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "date": "2026-12-08",
+          "label": "躺在废墟里开发了中文写作自然度基准",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

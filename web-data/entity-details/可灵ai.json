@@ -1,0 +1,74 @@
+{
+  "node": {
+    "id": "可灵ai",
+    "name": "可灵AI",
+    "type": "product",
+    "description": "快手旗下的视频生成模型，文中提及为Wan系列的同期竞品",
+    "mention_count": 2,
+    "article_count": 1,
+    "aliases": [
+      "可灵"
+    ],
+    "tags": [
+      "AI模型",
+      "视频生成"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "186",
+        "title": "Happy和Wan活了一下",
+        "date": "2026-12-10",
+        "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "permalink": "/articles/186",
+        "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0193
+  },
+  "links": [
+    {
+      "source": "wan系列",
+      "target": "可灵ai",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Wan系列表现显著不如同期的可灵AI",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "186"
+      ],
+      "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "文中提到Wan系列表现显著不如同期的可灵AI",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "可灵ai",
+      "target": "wan系列",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Wan系列表现显著不如同期的可灵AI",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

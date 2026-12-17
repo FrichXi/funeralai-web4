@@ -1,0 +1,71 @@
+{
+  "node": {
+    "id": "tibo",
+    "name": "Tibo",
+    "type": "person",
+    "description": "被提及作为对比对象的人物，拥有“降价键”梗",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "行业人物"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "170",
+        "title": "谁是中国最便宜的视频Agent",
+        "date": "2026-11-12",
+        "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "permalink": "/articles/170",
+        "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0165
+  },
+  "links": [
+    {
+      "source": "tibo",
+      "target": "陈冕",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "作者建议陈冕cos Tibo，按降价键来应对竞争",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "170"
+      ],
+      "evidences": [
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "作者建议陈冕cos Tibo，按降价键来应对竞争",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "陈冕",
+      "target": "tibo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "作者建议陈冕cos Tibo，按降价键来应对竞争",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

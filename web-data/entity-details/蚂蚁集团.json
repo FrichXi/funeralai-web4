@@ -3,10 +3,11 @@
     "id": "蚂蚁集团",
     "name": "蚂蚁集团",
     "type": "company",
-    "description": "灵波科技和灵光的母公司，被批评将世界模型作为儿戏",
-    "mention_count": 44,
-    "article_count": 10,
+    "description": "支付宝母公司，文章指出其支付部门不会开放给外部Agent调用",
+    "mention_count": 48,
+    "article_count": 11,
     "aliases": [
+      "Ant Group",
       "支付宝",
       "蚂蚁",
       "蚂蚁战投",
@@ -24,13 +25,15 @@
       "大模型厂商",
       "战略投资",
       "支付",
+      "支付宝",
       "支付工具",
       "科技公司",
       "资方",
-      "金融"
+      "金融",
+      "金融服务"
     ],
-    "references": 10,
-    "source_article_count": 10,
+    "references": 11,
+    "source_article_count": 11,
     "source_articles": [
       {
         "article_id": "038",
@@ -49,6 +52,15 @@
         "permalink": "/articles/121",
         "markdown_link": "articles/121_2026-07-16_骡子马_蚂蚁把世界模型作为一场儿戏.md",
         "mention_count": 6
+      },
+      {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 4
       },
       {
         "article_id": "162",
@@ -124,7 +136,7 @@
       }
     ],
     "degree": 34,
-    "composite_weight": 0.2557
+    "composite_weight": 0.2297
   },
   "links": [
     {
@@ -430,14 +442,25 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "蚂蚁集团开发了蚂蚁灵光产品",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "099"
+        "099",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "蚂蚁灵光是蚂蚁集团推出的AI产品",
+          "weight": 1
+        },
         {
           "article_id": "099",
           "title": "马卡龙开创AI短剧Neo Lab",
@@ -962,7 +985,7 @@
     {
       "source": "kimi",
       "target": "蚂蚁集团",
-      "score": 0.709,
+      "score": 0.7097,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -976,33 +999,35 @@
     {
       "source": "腾讯",
       "target": "蚂蚁集团",
-      "score": 0.6056,
+      "score": 0.674,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "018",
         "055",
-        "106"
+        "106",
+        "175"
       ],
       "status": "suggested"
     },
     {
       "source": "百度",
       "target": "蚂蚁集团",
-      "score": 0.5421,
+      "score": 0.6111,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "055",
         "099",
-        "162"
+        "162",
+        "175"
       ],
       "status": "suggested"
     },
     {
       "source": "minimax",
       "target": "蚂蚁集团",
-      "score": 0.4367,
+      "score": 0.4351,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -1010,6 +1035,19 @@
         "099",
         "109",
         "162"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "字节跳动",
+      "target": "蚂蚁集团",
+      "score": 0.4328,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "018",
+        "106",
+        "175"
       ],
       "status": "suggested"
     }

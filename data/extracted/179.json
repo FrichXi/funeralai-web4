@@ -1,0 +1,247 @@
+{
+  "article": {
+    "id": "179",
+    "title": "Sand ai进冕店",
+    "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+    "date": "2026-11-26",
+    "author": "未署名",
+    "content_hash": "b8dc8828cbc50686f88d7ff95453e96b6345554e2503979e0662398a0bd7fb63"
+  },
+  "entities": [
+    {
+      "id": "magi-2",
+      "name": "MAGI-2",
+      "type": "product",
+      "description": "Sand.ai发布的视频生成模型，主打低价和高性价比，支持音画同出",
+      "mention_count": 24,
+      "aliases": [
+        "Magi-2"
+      ],
+      "tags": [
+        "视频生成",
+        "高性价比",
+        "自回归"
+      ]
+    },
+    {
+      "id": "seedance-2-5",
+      "name": "Seedance 2.5",
+      "type": "product",
+      "description": "字节跳动旗下的视频生成模型，被文中作为画质和综合能力的标杆(SOTA)",
+      "mention_count": 17,
+      "aliases": [
+        "SD 2.5"
+      ],
+      "tags": [
+        "视频生成",
+        "SOTA",
+        "字节跳动"
+      ]
+    },
+    {
+      "id": "kling-4-0",
+      "name": "Kling 4.0",
+      "type": "product",
+      "description": "快手旗下的视频生成模型，在动作控制上较好但存在多人融合问题",
+      "mention_count": 11,
+      "aliases": [
+        "可灵 4.0"
+      ],
+      "tags": [
+        "视频生成",
+        "快手"
+      ]
+    },
+    {
+      "id": "黄仁勋",
+      "name": "黄仁勋",
+      "type": "person",
+      "description": "英伟达CEO，在文中作为视频生成测试的核心角色对象",
+      "mention_count": 10,
+      "aliases": [
+        "老黄"
+      ],
+      "tags": [
+        "测试对象",
+        "行业大佬"
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "type": "company",
+      "description": "AI大模型公司，闫俊杰创立，开发了H3视频模型",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "视频生成"
+      ]
+    },
+    {
+      "id": "minimax-h3",
+      "name": "MiniMax H3",
+      "type": "product",
+      "description": "MiniMax推出的视频生成模型，在花字特效上表现尚可但时长受限",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "视频生成",
+        "开源计划"
+      ]
+    },
+    {
+      "id": "曹越",
+      "name": "曹越",
+      "type": "person",
+      "description": "Sand.ai创始人，被文章描述为理科班做题家风格",
+      "mention_count": 5,
+      "aliases": [
+        "曹哥"
+      ],
+      "tags": [
+        "技术派"
+      ]
+    },
+    {
+      "id": "sand-ai",
+      "name": "Sand.ai",
+      "type": "company",
+      "description": "AI视频模型公司，由曹越创立，开发了Magi系列和Gaga-1模型",
+      "mention_count": 4,
+      "aliases": [
+        "Sand ai"
+      ],
+      "tags": [
+        "自回归",
+        "视频生成"
+      ]
+    },
+    {
+      "id": "libtv",
+      "name": "LibTV",
+      "type": "product",
+      "description": "MAGI-2目前唯一的C端使用渠道，被作者认为是渠道方而非模型方",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "分发渠道",
+        "C端应用"
+      ]
+    },
+    {
+      "id": "闫俊杰",
+      "name": "闫俊杰",
+      "type": "person",
+      "description": "MiniMax创始人，文中被调侃拥有闲置算力卡",
+      "mention_count": 2,
+      "aliases": [
+        "俊杰",
+        "闫神"
+      ],
+      "tags": [
+        "算力"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Kling 4.0",
+      "target": "MAGI-2",
+      "relation_type": "compares_to",
+      "label": "文章将两者在动作控制、短剧生成等方面进行详细对比",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "MAGI-2",
+      "target": "MiniMax H3",
+      "relation_type": "compares_to",
+      "label": "文章对比了两者在花字特效、情绪控制及视频时长方面的表现",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "MAGI-2",
+      "target": "Seedance 2.5",
+      "relation_type": "compares_to",
+      "label": "文章核心对比关系，从价格、画质、指令遵循等多维度进行评测对比",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "MiniMax",
+      "target": "Sand.ai",
+      "relation_type": "competes_with",
+      "label": "两家公司均为AI视频生成领域的竞争者，且均提及开源计划",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "MiniMax",
+      "target": "MiniMax H3",
+      "relation_type": "develops",
+      "label": "MiniMax H3是MiniMax公司的产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "Sand.ai",
+      "target": "MAGI-2",
+      "relation_type": "develops",
+      "label": "Sand.ai开发并发布了MAGI-2模型",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "曹越",
+      "target": "Sand.ai",
+      "relation_type": "founder_of",
+      "label": "文中明确提到“曹越的Sand.ai”，确认创始关系",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "闫俊杰",
+      "target": "MiniMax",
+      "relation_type": "founder_of",
+      "label": "根据行业常识及文中“闫神”指代推断其为MiniMax负责人/创始人",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "LibTV",
+      "target": "MAGI-2",
+      "relation_type": "integrates_with",
+      "label": "MAGI-2目前仅在LibTV上提供C端服务，存在依赖关系",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "曹越",
+      "target": "闫俊杰",
+      "relation_type": "related",
+      "label": "文中以调侃口吻建立联系，暗示算力资源的潜在关联或同行互动",
+      "weight": 1,
+      "strength": 1,
+      "confidence": "medium"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 10,
+    "relationship_count": 10,
+    "pruned_entities": [],
+    "provider": "dashscope"
+  }
+}

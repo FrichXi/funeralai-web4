@@ -1,20 +1,24 @@
 {
   "node": {
     "id": "grok-bot",
-    "name": "Grok bot",
+    "name": "Grok Bot",
     "type": "product",
-    "description": "xAI推出的AI助手，支持多模态、云电脑及本地操作，风格开放",
-    "mention_count": 14,
-    "article_count": 1,
+    "description": "一款Personal Agent产品，被文中评价为适合程序员的赛博助理，但在律师场景下表现不佳",
+    "mention_count": 18,
+    "article_count": 2,
     "aliases": [
-      "Grok"
+      "Grok",
+      "Grok bot",
+      "Grokbot"
     ],
     "tags": [
+      "AI助理",
+      "Personal Agent",
       "Personal agent",
       "多模态"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
       {
         "article_id": "154",
@@ -24,10 +28,19 @@
         "permalink": "/articles/154",
         "markdown_link": "articles/154_2026-09-27_骡子马_个人主义才能救AI.md",
         "mention_count": 14
+      },
+      {
+        "article_id": "174",
+        "title": "Personal Agent是我的赛博爹",
+        "date": "2026-11-19",
+        "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "permalink": "/articles/174",
+        "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "mention_count": 4
       }
     ],
-    "degree": 9,
-    "composite_weight": 0.0888
+    "degree": 13,
+    "composite_weight": 0.1047
   },
   "links": [
     {
@@ -83,6 +96,58 @@
       ]
     },
     {
+      "source": "dots",
+      "target": "grok-bot",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Grok Bot与Dots进行对比，指出各自优缺点",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "文中将Grok Bot与Dots进行对比，指出各自优缺点",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "duet",
+      "target": "grok-bot",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Grok Bot与Duet进行对比，认为Duet更像样",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "文中将Grok Bot与Duet进行对比，认为Duet更像样",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "grok-bot",
       "target": "chatgpt",
       "relation_type": "compares_to",
@@ -101,6 +166,32 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "作者认为Grok bot等Personal agent是向下兼容的自由，而Claude等SOTA模型能力过剩",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "grok-bot",
+      "target": "dots",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Grok Bot与Dots进行对比，指出各自优缺点",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "grok-bot",
+      "target": "duet",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Grok Bot与Duet进行对比，认为Duet更像样",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,

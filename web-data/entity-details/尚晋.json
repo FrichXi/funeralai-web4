@@ -3,14 +3,37 @@
     "id": "尚晋",
     "name": "尚晋",
     "type": "person",
-    "description": "Readever创始人，AI投资人，对AI创投生态有尖锐观点",
-    "mention_count": 2,
-    "article_count": 1,
+    "description": "MiuLifeBench开发者，测试了MiniMax M4的Personal Agent能力",
+    "mention_count": 6,
+    "article_count": 3,
     "aliases": [],
-    "tags": [],
-    "references": 1,
-    "source_article_count": 1,
+    "tags": [
+      "Benchmark",
+      "Benchmark作者",
+      "Personal Agent",
+      "开发者"
+    ],
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "178",
+        "title": "东半球首个 Personal Agent 大评测",
+        "date": "2026-11-25",
+        "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "permalink": "/articles/178",
+        "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "mention_count": 2
+      },
       {
         "article_id": "053",
         "title": "第一届葬AI炒作大赛（北京线下活动）",
@@ -21,10 +44,62 @@
         "mention_count": 2
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0094
+    "degree": 6,
+    "composite_weight": 0.0508
   },
   "links": [
+    {
+      "source": "尚晋",
+      "target": "小豆",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "尚晋批评小豆直接拿微信跟太太聊天，且模型定制化未端出最好基模",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "尚晋批评小豆直接拿微信跟太太聊天，且模型定制化未端出最好基模",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "尚晋",
+      "target": "offloop",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "尚晋是Offloop的创始人兼CEO",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "尚晋是Offloop的创始人兼CEO",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "尚晋",
       "target": "readever",
@@ -47,6 +122,84 @@
           "path": "articles/053_2026-01-19_葬爱咸鱼_第一届葬AI炒作大赛（北京线下活动）.md",
           "date": "2026-01-19",
           "label": "尚晋是Readever的创始人",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "尚晋",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "尚晋称赞其为超级卷王，唯一跨越阶级的模型",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "尚晋称赞其为超级卷王，唯一跨越阶级的模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "尚晋",
+      "target": "minimax-m4",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "尚晋通过MiuLifeBench测试证明M4在Agent能力上显著领先，属于正面评价",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "尚晋通过MiuLifeBench测试证明M4在Agent能力上显著领先，属于正面评价",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "尚晋",
+      "target": "miulifebench",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "尚晋基于个人使用案例构建了MiuLifeBench",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "尚晋基于个人使用案例构建了MiuLifeBench",
           "weight": 1
         }
       ]

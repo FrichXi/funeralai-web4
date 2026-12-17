@@ -1,0 +1,314 @@
+{
+  "node": {
+    "id": "magi-2",
+    "name": "MAGI-2",
+    "type": "product",
+    "description": "Sand.ai发布的视频生成模型，主打低价和高性价比，支持音画同出",
+    "mention_count": 29,
+    "article_count": 3,
+    "aliases": [
+      "Magi-2"
+    ],
+    "tags": [
+      "AI模型",
+      "推理",
+      "自回归",
+      "视频生成",
+      "高性价比"
+    ],
+    "references": 3,
+    "source_article_count": 3,
+    "source_articles": [
+      {
+        "article_id": "179",
+        "title": "Sand ai进冕店",
+        "date": "2026-11-26",
+        "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "permalink": "/articles/179",
+        "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "mention_count": 24
+      },
+      {
+        "article_id": "186",
+        "title": "Happy和Wan活了一下",
+        "date": "2026-12-10",
+        "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "permalink": "/articles/186",
+        "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "mention_count": 4
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 12,
+    "composite_weight": 0.134
+  },
+  "links": [
+    {
+      "source": "happywan",
+      "target": "magi-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "对比测试显示HappyWan的语音融入度比MAGI-2更好",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "186"
+      ],
+      "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "对比测试显示HappyWan的语音融入度比MAGI-2更好",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "kling-4-0",
+      "target": "magi-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将两者在动作控制、短剧生成等方面进行详细对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "文章将两者在动作控制、短剧生成等方面进行详细对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "magi-2",
+      "target": "happywan",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "对比测试显示HappyWan的语音融入度比MAGI-2更好",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "magi-2",
+      "target": "kling-4-0",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将两者在动作控制、短剧生成等方面进行详细对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "magi-2",
+      "target": "minimax-h3",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章对比了两者在花字特效、情绪控制及视频时长方面的表现",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "文章对比了两者在花字特效、情绪控制及视频时长方面的表现",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "magi-2",
+      "target": "seedance",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "同为视频模型，MAGI-2展示了推理生成能力",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "同为视频模型，MAGI-2展示了推理生成能力",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "magi-2",
+      "target": "seedance-2-5",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心对比关系，从价格、画质、指令遵循等多维度进行评测对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "文章核心对比关系，从价格、画质、指令遵循等多维度进行评测对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "minimax-h3",
+      "target": "magi-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章对比了两者在花字特效、情绪控制及视频时长方面的表现",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "magi-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "同为视频模型，MAGI-2展示了推理生成能力",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance-2-5",
+      "target": "magi-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章核心对比关系，从价格、画质、指令遵循等多维度进行评测对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "sand-ai",
+      "target": "magi-2",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "Sand.ai开发并发布了MAGI-2模型",
+      "weight": 2,
+      "strength": 4,
+      "effective_weight": 10,
+      "article_count": 2,
+      "evidence_articles": [
+        "179",
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "Sand.ai发布MAGI-2视频模型",
+          "weight": 1
+        },
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "Sand.ai开发并发布了MAGI-2模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "libtv",
+      "target": "magi-2",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "MAGI-2目前仅在LibTV上提供C端服务，存在依赖关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "179"
+      ],
+      "evidences": [
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "MAGI-2目前仅在LibTV上提供C端服务，存在依赖关系",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

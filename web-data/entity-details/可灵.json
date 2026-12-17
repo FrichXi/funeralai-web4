@@ -4,21 +4,22 @@
     "name": "可灵",
     "type": "product",
     "description": "快手旗下视频生成模型，文中提到其半年未更新版本被H3超越",
-    "mention_count": 39,
-    "article_count": 7,
+    "mention_count": 41,
+    "article_count": 8,
     "aliases": [
       "Kling"
     ],
     "tags": [
       "AI视频",
       "原生4K",
+      "快手",
       "物理模拟",
       "视频大模型",
       "视频模型",
       "视频生成"
     ],
-    "references": 7,
-    "source_article_count": 7,
+    "references": 8,
+    "source_article_count": 8,
     "source_articles": [
       {
         "article_id": "095",
@@ -46,6 +47,15 @@
         "permalink": "/articles/012",
         "markdown_link": "articles/012_2025-07-25_葬爱咸鱼_CrePal成为首个胖猫视频Agent.md",
         "mention_count": 4
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 2
       },
       {
         "article_id": "117",
@@ -85,7 +95,7 @@
       }
     ],
     "degree": 21,
-    "composite_weight": 0.1923
+    "composite_weight": 0.1673
   },
   "links": [
     {
@@ -275,13 +285,26 @@
       "target": "可灵",
       "relation_type": "competes_with",
       "type": "competes_with",
-      "label": "Seedance和可灵都是AI视频生成产品",
+      "label": "同为视频模型赛道竞争者",
       "weight": 1,
       "strength": 3,
-      "effective_weight": 3,
-      "article_count": 0,
-      "evidence_articles": [],
-      "evidences": []
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "同为视频模型赛道竞争者",
+          "weight": 1
+        }
+      ]
     },
     {
       "source": "vidu",
@@ -353,7 +376,7 @@
       "target": "seedance",
       "relation_type": "competes_with",
       "type": "competes_with",
-      "label": "Seedance和可灵都是AI视频生成产品",
+      "label": "同为视频模型赛道竞争者",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -531,9 +554,9 @@
     {
       "source": "minimax",
       "target": "可灵",
-      "score": 0.5128,
+      "score": 0.5119,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 6 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
         "004",
         "012",
@@ -544,9 +567,21 @@
       "status": "suggested"
     },
     {
+      "source": "可灵",
+      "target": "字节跳动",
+      "score": 0.4482,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "104",
+        "190"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "libtv",
       "target": "可灵",
-      "score": 0.4356,
+      "score": 0.4328,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

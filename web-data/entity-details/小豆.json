@@ -1,0 +1,125 @@
+{
+  "node": {
+    "id": "小豆",
+    "name": "小豆",
+    "type": "product",
+    "description": "字节跳动旗下的Personal Agent产品",
+    "mention_count": 5,
+    "article_count": 1,
+    "aliases": [
+      "豆包"
+    ],
+    "tags": [
+      "Personal Agent"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "178",
+        "title": "东半球首个 Personal Agent 大评测",
+        "date": "2026-11-25",
+        "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "permalink": "/articles/178",
+        "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "mention_count": 5
+      }
+    ],
+    "degree": 4,
+    "composite_weight": 0.035
+  },
+  "links": [
+    {
+      "source": "小豆",
+      "target": "蚂蚁灵光",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为国内Personal Agent赛道的竞品，处于百家齐鸣状态",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "同为国内Personal Agent赛道的竞品，处于百家齐鸣状态",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "蚂蚁灵光",
+      "target": "小豆",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为国内Personal Agent赛道的竞品，处于百家齐鸣状态",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "尚晋",
+      "target": "小豆",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "尚晋批评小豆直接拿微信跟太太聊天，且模型定制化未端出最好基模",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "尚晋批评小豆直接拿微信跟太太聊天，且模型定制化未端出最好基模",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "字节跳动",
+      "target": "小豆",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "小豆是字节跳动旗下的Personal Agent产品",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "小豆是字节跳动旗下的Personal Agent产品",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

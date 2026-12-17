@@ -3,22 +3,32 @@
     "id": "梁圣",
     "name": "梁圣",
     "type": "person",
-    "description": "指代DeepSeek创始人梁文锋，在文中被用作极致性价比的比喻标杆",
-    "mention_count": 9,
-    "article_count": 4,
+    "description": "文章标题及结尾提及的人物，被描述为做空Anthropic的复仇者赛道人物",
+    "mention_count": 15,
+    "article_count": 5,
     "aliases": [
       "梁文锋",
       "牢梁"
     ],
     "tags": [
+      "做空",
       "创始人/CEO",
       "行业人物",
       "行业标杆",
       "降本增效"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
+      {
+        "article_id": "166",
+        "title": "梁圣做空Anthropic",
+        "date": "2026-11-06",
+        "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "permalink": "/articles/166",
+        "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "mention_count": 6
+      },
       {
         "article_id": "162",
         "title": "开源模型亟需另开一桌",
@@ -56,8 +66,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 6,
-    "composite_weight": 0.07
+    "degree": 9,
+    "composite_weight": 0.0865
   },
   "links": [
     {
@@ -113,6 +123,32 @@
       ]
     },
     {
+      "source": "拼多多",
+      "target": "梁圣",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中明确表述“梁圣像拼多多做空阿里一样做空Anthropic”，将梁圣的行为模式与拼多多进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文中明确表述“梁圣像拼多多做空阿里一样做空Anthropic”，将梁圣的行为模式与拼多多进行类比",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "梁圣",
       "target": "kimi",
       "relation_type": "compares_to",
@@ -137,6 +173,45 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "梁圣",
+      "target": "拼多多",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中明确表述“梁圣像拼多多做空阿里一样做空Anthropic”，将梁圣的行为模式与拼多多进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "梁圣",
+      "target": "anthropic",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "文章标题及正文核心观点均为梁圣看空/做空Anthropic，批评其估值泡沫和不可持续性",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文章标题及正文核心观点均为梁圣看空/做空Anthropic，批评其估值泡沫和不可持续性",
+          "weight": 1
+        }
+      ]
     },
     {
       "source": "梁圣",
@@ -213,5 +288,45 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "claude",
+      "target": "梁圣",
+      "score": 0.5152,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "105",
+        "110",
+        "166"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "minimax",
+      "target": "梁圣",
+      "score": 0.4652,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
+      "evidence_article_ids": [
+        "105",
+        "110",
+        "162"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "qwen",
+      "target": "梁圣",
+      "score": 0.4494,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "105",
+        "110",
+        "133"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

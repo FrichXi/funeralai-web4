@@ -4,13 +4,14 @@
     "name": "DeepSeek",
     "type": "company",
     "description": "深度求索大模型，在简单任务表现良好但在复杂状态机闭环及德州扑克策略上存在短板",
-    "mention_count": 103,
-    "article_count": 28,
+    "mention_count": 124,
+    "article_count": 34,
     "aliases": [
       "DS",
       "DS V4 pro",
       "DeepSeek V4 Pro",
       "DeepSeek-V4",
+      "DeepSeek-V4.1-Flash",
       "Deepseek",
       "Deepseek V4",
       "深度求索"
@@ -20,8 +21,10 @@
       "AI写作",
       "价格战发起者",
       "只收电费",
+      "国产芯片适配",
       "大模型",
       "大模型公司",
+      "大模型创业公司",
       "大模型厂商",
       "安全可控",
       "开源",
@@ -30,6 +33,7 @@
       "插件兼容",
       "本分",
       "本地化部署",
+      "算力采购",
       "行业标杆",
       "被蹭热度",
       "量化",
@@ -37,8 +41,8 @@
       "降本增效",
       "高性价比"
     ],
-    "references": 28,
-    "source_article_count": 28,
+    "references": 34,
+    "source_article_count": 34,
     "source_articles": [
       {
         "article_id": "134",
@@ -57,6 +61,15 @@
         "permalink": "/articles/039",
         "markdown_link": "articles/039_2025-12-05_葬爱咸鱼_Agnes只会抄和炒的公司，把自己蹭成AI圈大冰.md",
         "mention_count": 11
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 7
       },
       {
         "article_id": "131",
@@ -95,6 +108,15 @@
         "mention_count": 7
       },
       {
+        "article_id": "166",
+        "title": "梁圣做空Anthropic",
+        "date": "2026-11-06",
+        "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "permalink": "/articles/166",
+        "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "mention_count": 6
+      },
+      {
         "article_id": "142",
         "title": "大模型拿大结果指南",
         "date": "2026-09-01",
@@ -129,6 +151,15 @@
         "permalink": "/articles/070",
         "markdown_link": "articles/070_2026-03-13_沐秋_一个山东套壳AI如何上桌对话Cherry Studio创始人.md",
         "mention_count": 4
+      },
+      {
+        "article_id": "178",
+        "title": "东半球首个 Personal Agent 大评测",
+        "date": "2026-11-25",
+        "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "permalink": "/articles/178",
+        "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "mention_count": 3
       },
       {
         "article_id": "162",
@@ -174,6 +205,24 @@
         "permalink": "/articles/103",
         "markdown_link": "articles/103_2026-06-10_葬爱咸鱼_Kimi看天讨饭吃.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "172",
+        "title": "黄仁勋做空美国AI",
+        "date": "2026-11-15",
+        "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "permalink": "/articles/172",
+        "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "167",
+        "title": "实践是检验AI的唯一标准",
+        "date": "2026-11-09",
+        "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "permalink": "/articles/167",
+        "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "mention_count": 2
       },
       {
         "article_id": "140",
@@ -248,6 +297,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "141",
         "title": "再爱MiniMax一次",
         "date": "2026-09-01",
@@ -293,8 +351,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 51,
-    "composite_weight": 0.5355
+    "degree": 56,
+    "composite_weight": 0.5233
   },
   "links": [
     {
@@ -427,18 +485,55 @@
     },
     {
       "source": "deepseek",
-      "target": "minimax",
+      "target": "glm",
       "relation_type": "compares_to",
       "type": "compares_to",
-      "label": "同属国内大模型竞赛阵营，在Flash模型和小参数模型赛道存在竞争关系",
+      "label": "作者在个人Benchmark中同时评测并批评了这两个模型的能力短板",
       "weight": 1,
       "strength": 2,
       "effective_weight": 3,
       "article_count": 1,
       "evidence_articles": [
-        "141"
+        "167"
       ],
       "evidences": [
+        {
+          "article_id": "167",
+          "title": "实践是检验AI的唯一标准",
+          "permalink": "/articles/167",
+          "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "date": "2026-11-09",
+          "label": "作者在个人Benchmark中同时评测并批评了这两个模型的能力短板",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "deepseek",
+      "target": "minimax",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "同属国内大模型竞赛阵营，在Flash模型和小参数模型赛道存在竞争关系",
+      "weight": 2,
+      "strength": 2,
+      "effective_weight": 6,
+      "article_count": 2,
+      "evidence_articles": [
+        "141",
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "文中对比融资规模，DeepSeek被认为是最富有的国内模型厂商",
+          "weight": 1
+        },
         {
           "article_id": "141",
           "title": "再爱MiniMax一次",
@@ -541,6 +636,19 @@
       ]
     },
     {
+      "source": "glm",
+      "target": "deepseek",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "作者在个人Benchmark中同时评测并批评了这两个模型的能力短板",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "minimax",
       "target": "deepseek",
       "relation_type": "compares_to",
@@ -619,11 +727,50 @@
       ]
     },
     {
+      "source": "claude",
+      "target": "deepseek",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "DeepSeek以低推理成本打破了Claude等闭源模型的垄断地位",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "172"
+      ],
+      "evidences": [
+        {
+          "article_id": "172",
+          "title": "黄仁勋做空美国AI",
+          "permalink": "/articles/172",
+          "markdown_link": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+          "date": "2026-11-15",
+          "label": "DeepSeek以低推理成本打破了Claude等闭源模型的垄断地位",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "deepseek",
       "target": "anthropic",
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "Deepseek作为开源模型厂与Anthropic竞争",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "deepseek",
+      "target": "claude",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "DeepSeek以低推理成本打破了Claude等闭源模型的垄断地位",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -1110,6 +1257,54 @@
     },
     {
       "source": "deepseek",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "DeepSeek v4.1 flash是DeepSeek公司的模型产品",
+      "weight": 3,
+      "strength": 4,
+      "effective_weight": 15,
+      "article_count": 3,
+      "evidence_articles": [
+        "166",
+        "168",
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "DeepSeek V4.1 Flash是DeepSeek的模型",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "DeepSeek开发V4.1 Flash模型",
+          "weight": 1
+        },
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "DeepSeek v4.1 flash是DeepSeek公司的模型产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "deepseek",
       "target": "deepseek-v4-pro",
       "relation_type": "develops",
       "type": "develops",
@@ -1415,26 +1610,11 @@
   ],
   "suggested_edges": [
     {
-      "source": "deepseek",
-      "target": "阿里巴巴",
-      "score": 0.7005,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 6 篇文章；共享 5 个邻居",
-      "evidence_article_ids": [
-        "049",
-        "103",
-        "105",
-        "122",
-        "125"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "codex",
       "target": "deepseek",
-      "score": 0.6117,
+      "score": 0.7397,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "088",
         "103",
@@ -1446,39 +1626,52 @@
     },
     {
       "source": "deepseek",
-      "target": "杨植麟",
-      "score": 0.5296,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "target": "阿里巴巴",
+      "score": 0.6999,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 9 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
-        "004",
         "049",
         "103",
-        "109",
-        "122"
+        "105",
+        "122",
+        "125"
       ],
       "status": "suggested"
     },
     {
       "source": "deepseek",
-      "target": "glm",
-      "score": 0.5265,
+      "target": "seed",
+      "score": 0.6149,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 2 篇文章；共享 8 个邻居",
       "evidence_article_ids": [
-        "049",
-        "105",
+        "110",
+        "168"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "deepseek",
+      "target": "libtv",
+      "score": 0.5771,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "099",
         "109",
-        "110"
+        "117",
+        "125",
+        "136"
       ],
       "status": "suggested"
     },
     {
       "source": "deepseek",
       "target": "gemini",
-      "score": 0.5258,
+      "score": 0.5724,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 6 个邻居",
+      "reason": "共同出现于 2 篇文章；共享 6 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "004",
         "110"

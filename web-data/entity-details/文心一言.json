@@ -4,8 +4,8 @@
     "name": "文心一言",
     "type": "product",
     "description": "百度的大模型产品，文中提及作为百度搭子的潜在底层模型及DAU参照物",
-    "mention_count": 26,
-    "article_count": 3,
+    "mention_count": 37,
+    "article_count": 5,
     "aliases": [
       "ERNIE Bot"
     ],
@@ -13,10 +13,11 @@
       "ChatBot",
       "Chatbot",
       "ToC",
-      "大模型"
+      "大模型",
+      "通人性评测"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
       {
         "article_id": "125",
@@ -28,6 +29,15 @@
         "mention_count": 20
       },
       {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 7
+      },
+      {
         "article_id": "146",
         "title": "我妈不让我和百度搭子玩",
         "date": "2026-09-09",
@@ -35,6 +45,15 @@
         "permalink": "/articles/146",
         "markdown_link": "articles/146_2026-09-09_沐秋_我妈不让我和百度搭子玩.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "187",
+        "title": "发一个模型通人性Benchmark",
+        "date": "2026-12-13",
+        "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+        "permalink": "/articles/187",
+        "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+        "mention_count": 4
       },
       {
         "article_id": "144",
@@ -46,8 +65,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 8,
-    "composite_weight": 0.1083
+    "degree": 14,
+    "composite_weight": 0.1459
   },
   "links": [
     {
@@ -72,6 +91,58 @@
           "path": "articles/125_2026-07-28_葬爱咸鱼_建议百度文心一言申请非遗.md",
           "date": "2026-07-28",
           "label": "文心一言因DeepSeek R1发布而被迫宣布免费，形成对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "deepseek-v4-1-flash",
+      "target": "文心一言",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "孙天祥发布新模型直接与DeepSeek-V4-Flash-Base对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "168"
+      ],
+      "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "孙天祥发布新模型直接与DeepSeek-V4-Flash-Base对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "seed-2-1-pro",
+      "target": "文心一言",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "在通人性Benchmark中文心一言表现优于Seed 2.1 Pro(豆包)",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "187"
+      ],
+      "evidences": [
+        {
+          "article_id": "187",
+          "title": "发一个模型通人性Benchmark",
+          "permalink": "/articles/187",
+          "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "date": "2026-12-13",
+          "label": "在通人性Benchmark中文心一言表现优于Seed 2.1 Pro(豆包)",
           "weight": 1
         }
       ]
@@ -108,6 +179,32 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文心一言因DeepSeek R1发布而被迫宣布免费，形成对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "文心一言",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "孙天祥发布新模型直接与DeepSeek-V4-Flash-Base对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "文心一言",
+      "target": "seed-2-1-pro",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "在通人性Benchmark中文心一言表现优于Seed 2.1 Pro(豆包)",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -194,21 +291,58 @@
       ]
     },
     {
+      "source": "baidu",
+      "target": "文心一言",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "百度开发文心一言模型",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "187"
+      ],
+      "evidences": [
+        {
+          "article_id": "187",
+          "title": "发一个模型通人性Benchmark",
+          "permalink": "/articles/187",
+          "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "date": "2026-12-13",
+          "label": "百度开发文心一言模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "百度",
       "target": "文心一言",
       "relation_type": "develops",
       "type": "develops",
-      "label": "百度开发了文心一言产品",
-      "weight": 3,
+      "label": "百度开发文心一言大模型",
+      "weight": 4,
       "strength": 4,
-      "effective_weight": 15,
-      "article_count": 3,
+      "effective_weight": 20,
+      "article_count": 4,
       "evidence_articles": [
         "125",
         "144",
-        "146"
+        "146",
+        "168"
       ],
       "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "百度开发文心一言大模型",
+          "weight": 1
+        },
         {
           "article_id": "146",
           "title": "我妈不让我和百度搭子玩",
@@ -240,7 +374,46 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "孙圣",
+      "target": "文心一言",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "孙圣独立做出了文心一言的高质量输出结果",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "187"
+      ],
+      "evidences": [
+        {
+          "article_id": "187",
+          "title": "发一个模型通人性Benchmark",
+          "permalink": "/articles/187",
+          "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "date": "2026-12-13",
+          "label": "孙圣独立做出了文心一言的高质量输出结果",
+          "weight": 1
+        }
+      ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "deepseek",
+      "target": "文心一言",
+      "score": 0.4862,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "125",
+        "168"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

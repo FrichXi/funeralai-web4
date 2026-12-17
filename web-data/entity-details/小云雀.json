@@ -4,16 +4,16 @@
     "name": "小云雀",
     "type": "product",
     "description": "字节旗下的AI工具，允许用户直接复制粘贴抖音爆款链接作为生成素材。",
-    "mention_count": 6,
-    "article_count": 5,
+    "mention_count": 7,
+    "article_count": 6,
     "aliases": [],
     "tags": [
       "AI应用",
       "AI音频/视频",
       "视频Agent"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 6,
+    "source_article_count": 6,
     "source_articles": [
       {
         "article_id": "132",
@@ -23,6 +23,15 @@
         "permalink": "/articles/132",
         "markdown_link": "articles/132_2026-08-12_骡子马_Seedance 2.5自绝于网民.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 1
       },
       {
         "article_id": "165",
@@ -61,10 +70,36 @@
         "mention_count": 1
       }
     ],
-    "degree": 4,
-    "composite_weight": 0.0528
+    "degree": 5,
+    "composite_weight": 0.0536
   },
   "links": [
+    {
+      "source": "字节跳动",
+      "target": "小云雀",
+      "relation_type": "acquires",
+      "type": "acquires",
+      "label": "即梦将小云雀合并，属于内部资源整合",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "即梦将小云雀合并，属于内部资源整合",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "libtv",
       "target": "小云雀",
@@ -183,9 +218,9 @@
     {
       "source": "即梦",
       "target": "小云雀",
-      "score": 0.6206,
+      "score": 0.6169,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "063",
@@ -198,26 +233,28 @@
     {
       "source": "剪映",
       "target": "小云雀",
-      "score": 0.4806,
+      "score": 0.5469,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "063",
         "132",
-        "151"
+        "151",
+        "181"
       ],
       "status": "suggested"
     },
     {
       "source": "小云雀",
       "target": "抖音",
-      "score": 0.4806,
+      "score": 0.5469,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "063",
-        "151"
+        "151",
+        "181"
       ],
       "status": "suggested"
     }

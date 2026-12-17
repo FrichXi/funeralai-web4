@@ -4,14 +4,15 @@
     "name": "沐秋",
     "type": "person",
     "description": "文章提及的行业观察者/同行者，提出美团小美和Coze是最早Personal agent的观点",
-    "mention_count": 40,
-    "article_count": 13,
+    "mention_count": 49,
+    "article_count": 16,
     "aliases": [],
     "tags": [
       "AI硬件",
       "AI评论",
       "KOL",
       "协作者",
+      "投资",
       "核心用户",
       "测评",
       "组织者",
@@ -20,8 +21,8 @@
       "评测人",
       "评论员"
     ],
-    "references": 13,
-    "source_article_count": 13,
+    "references": 16,
+    "source_article_count": 16,
     "source_articles": [
       {
         "article_id": "043",
@@ -31,6 +32,24 @@
         "permalink": "/articles/043",
         "markdown_link": "articles/043_2025-12-18_沐秋_Looki孙洋和葬AI线下真实后，他说大疆当年也遇到很多喷子.md",
         "mention_count": 17
+      },
+      {
+        "article_id": "182",
+        "title": "AI陪伴产品集体重开",
+        "date": "2026-12-04",
+        "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "permalink": "/articles/182",
+        "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "mention_count": 4
+      },
+      {
+        "article_id": "171",
+        "title": "Kimi开启模型大外包时代",
+        "date": "2026-11-13",
+        "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "permalink": "/articles/171",
+        "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "mention_count": 4
       },
       {
         "article_id": "162",
@@ -87,6 +106,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "186",
+        "title": "Happy和Wan活了一下",
+        "date": "2026-12-10",
+        "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "permalink": "/articles/186",
+        "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "137",
         "title": "匿名打榜的都是二流模型",
         "date": "2026-08-25",
@@ -141,8 +169,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 19,
-    "composite_weight": 0.22
+    "degree": 22,
+    "composite_weight": 0.2227
   },
   "links": [
     {
@@ -239,23 +267,23 @@
       "target": "kimi",
       "relation_type": "criticizes",
       "type": "criticizes",
-      "label": "沐秋批评K3宣传片软蒸馏Fable 5",
+      "label": "沐秋认为Kimi调用Tripo生成3D壳子没有实际用处，只是hack心智的工具",
       "weight": 1,
       "strength": 3,
       "effective_weight": 4,
       "article_count": 1,
       "evidence_articles": [
-        "122"
+        "171"
       ],
       "evidences": [
         {
-          "article_id": "122",
-          "title": "Kimi K3打响前端闪电战",
-          "permalink": "/articles/122",
-          "markdown_link": "articles/122_2026-07-22_葬爱咸鱼_Kimi K3打响前端闪电战.md",
-          "path": "articles/122_2026-07-22_葬爱咸鱼_Kimi K3打响前端闪电战.md",
-          "date": "2026-07-22",
-          "label": "沐秋批评K3宣传片软蒸馏Fable 5",
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "沐秋认为Kimi调用Tripo生成3D壳子没有实际用处，只是hack心智的工具",
           "weight": 1
         }
       ]
@@ -308,6 +336,32 @@
           "path": "articles/162_2026-10-30_葬爱咸鱼_开源模型亟需另开一桌.md",
           "date": "2026-10-30",
           "label": "沐秋质疑Mimo宣传图嘲讽同行及刷分行为",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "沐秋",
+      "target": "seedance-2-5",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "沐秋批评Seedance 2.5在长镜头生成时一直暂停并用遮罩欺骗用户",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "186"
+      ],
+      "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "沐秋批评Seedance 2.5在长镜头生成时一直暂停并用遮罩欺骗用户",
           "weight": 1
         }
       ]
@@ -507,6 +561,58 @@
     },
     {
       "source": "沐秋",
+      "target": "happywan",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "沐秋称赞HappyWan运镜行云流水、空间感强，并非路边货色",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "186"
+      ],
+      "evidences": [
+        {
+          "article_id": "186",
+          "title": "Happy和Wan活了一下",
+          "permalink": "/articles/186",
+          "markdown_link": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
+          "date": "2026-12-10",
+          "label": "沐秋称赞HappyWan运镜行云流水、空间感强，并非路边货色",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "沐秋",
+      "target": "作业帮",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "沐秋认为作业帮转型成人教育极其成功",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "沐秋认为作业帮转型成人教育极其成功",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "沐秋",
       "target": "印奇",
       "relation_type": "praises",
       "type": "praises",
@@ -653,25 +759,55 @@
     {
       "source": "minimax",
       "target": "沐秋",
-      "score": 0.5731,
+      "score": 0.6437,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 3 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "122",
         "131",
-        "162"
+        "162",
+        "182"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "字节跳动",
+      "target": "沐秋",
+      "score": 0.5631,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
+      "evidence_article_ids": [
+        "155",
+        "160",
+        "182",
+        "186"
       ],
       "status": "suggested"
     },
     {
       "source": "沐秋",
-      "target": "豆包",
-      "score": 0.4297,
+      "target": "阿里巴巴",
+      "score": 0.499,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
+        "122",
+        "137",
+        "186"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "anthropic",
+      "target": "沐秋",
+      "score": 0.4666,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "122",
         "123",
-        "155"
+        "162",
+        "171"
       ],
       "status": "suggested"
     }

@@ -4,17 +4,23 @@
     "name": "千问办公",
     "type": "product",
     "description": "阿里巴巴推出的办公Agent产品，与Qoder存在内部竞争或整合关系",
-    "mention_count": 24,
-    "article_count": 4,
-    "aliases": [],
+    "mention_count": 27,
+    "article_count": 7,
+    "aliases": [
+      "通义千问"
+    ],
     "tags": [
+      "AI Agent",
+      "AI应用",
       "Agent",
+      "Personal Agent",
       "办公",
       "办公Agent",
-      "办公工具"
+      "办公工具",
+      "国产AI"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 7,
+    "source_article_count": 7,
     "source_articles": [
       {
         "article_id": "144",
@@ -35,6 +41,33 @@
         "mention_count": 6
       },
       {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 1
+      },
+      {
+        "article_id": "174",
+        "title": "Personal Agent是我的赛博爹",
+        "date": "2026-11-19",
+        "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "permalink": "/articles/174",
+        "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "mention_count": 1
+      },
+      {
+        "article_id": "167",
+        "title": "实践是检验AI的唯一标准",
+        "date": "2026-11-09",
+        "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "permalink": "/articles/167",
+        "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "133",
         "title": "速来网吧线下真实所有大模型",
         "date": "2026-08-14",
@@ -53,10 +86,127 @@
         "mention_count": 1
       }
     ],
-    "degree": 8,
-    "composite_weight": 0.114
+    "degree": 15,
+    "composite_weight": 0.1442
   },
   "links": [
+    {
+      "source": "codex",
+      "target": "千问办公",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将千问办公与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "文中将千问办公与Codex并列，认为其占据电脑端具有先发优势",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "workbuddy",
+      "target": "千问办公",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "167"
+      ],
+      "evidences": [
+        {
+          "article_id": "167",
+          "title": "实践是检验AI的唯一标准",
+          "permalink": "/articles/167",
+          "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "date": "2026-11-09",
+          "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "千问办公",
+      "target": "codex",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将千问办公与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "千问办公",
+      "target": "workbuddy",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "千问办公",
+      "target": "豆包工作",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "167"
+      ],
+      "evidences": [
+        {
+          "article_id": "167",
+          "title": "实践是检验AI的唯一标准",
+          "permalink": "/articles/167",
+          "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "date": "2026-11-09",
+          "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "豆包工作",
+      "target": "千问办公",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "qoder",
       "target": "千问办公",
@@ -266,6 +416,32 @@
           "path": "articles/133_2026-08-14_沐秋_速来网吧线下真实所有大模型.md",
           "date": "2026-08-14",
           "label": "建议使用千问办公作为构建懂模帝bench的Harness工具",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "陈宇森",
+      "target": "千问办公",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "千问办公向其汇报",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "千问办公向其汇报",
           "weight": 1
         }
       ]

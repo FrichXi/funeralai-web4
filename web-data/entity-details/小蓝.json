@@ -1,0 +1,84 @@
+{
+  "node": {
+    "id": "小蓝",
+    "name": "小蓝",
+    "type": "person",
+    "description": "文章作者的测试搭档，参与了对LongCat-2.5的实测并给出评价",
+    "mention_count": 2,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "测评者"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "169",
+        "title": "本本分分LongCat",
+        "date": "2026-11-11",
+        "path": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+        "permalink": "/articles/169",
+        "markdown_link": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0184
+  },
+  "links": [
+    {
+      "source": "小蓝",
+      "target": "longcat-2-5",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "小蓝指出LongCat-2.5存在过度思考导致上下文过长、多步效果不如交互式修改等问题",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "169"
+      ],
+      "evidences": [
+        {
+          "article_id": "169",
+          "title": "本本分分LongCat",
+          "permalink": "/articles/169",
+          "markdown_link": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "path": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "date": "2026-11-11",
+          "label": "小蓝指出LongCat-2.5存在过度思考导致上下文过长、多步效果不如交互式修改等问题",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "小蓝",
+      "target": "longcat-2-5",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "小蓝评价LongCat-2.5大致和Opus 4.8在一个区间，可满足70%普通人办公需求",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "169"
+      ],
+      "evidences": [
+        {
+          "article_id": "169",
+          "title": "本本分分LongCat",
+          "permalink": "/articles/169",
+          "markdown_link": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "path": "articles/169_2026-11-11_未署名_本本分分LongCat.md",
+          "date": "2026-11-11",
+          "label": "小蓝评价LongCat-2.5大致和Opus 4.8在一个区间，可满足70%普通人办公需求",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

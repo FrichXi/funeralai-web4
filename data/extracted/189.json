@@ -1,0 +1,202 @@
+{
+  "article": {
+    "id": "189",
+    "title": "视频模型的终结与最后的人",
+    "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+    "date": "2026-12-15",
+    "author": "骡子马",
+    "content_hash": "7690ef4575a035fae31c4621cca07bf54dce1ad2aee604260b95463edb246060"
+  },
+  "entities": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "type": "product",
+      "description": "OpenAI开发的大语言模型产品，文中讨论其6.3 Astra版本及Code to video能力",
+      "mention_count": 16,
+      "aliases": [
+        "6.3 Astra",
+        "Astra"
+      ],
+      "tags": [
+        "LLM",
+        "Code to video",
+        "视频生成"
+      ]
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "type": "product",
+      "description": "开源3D创作软件，文中作为Code to video工作流中的建模渲染工具被调用",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "3D软件",
+        "工具链"
+      ]
+    },
+    {
+      "id": "libtv",
+      "name": "LibTV",
+      "type": "company",
+      "description": "视频模型/Agent相关公司，近期推出模型竞技场功能",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "视频Agent",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "tripo",
+      "name": "Tripo",
+      "type": "product",
+      "description": "AI 3D模型生成工具，文中用于辅助ChatGPT生成高精度3D资产",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "3D建模",
+        "AI工具"
+      ]
+    },
+    {
+      "id": "豆包",
+      "name": "豆包",
+      "type": "product",
+      "description": "字节跳动推出的AI助手产品，文中作为对比对象提及",
+      "mention_count": 2,
+      "aliases": [
+        "豆姐"
+      ],
+      "tags": [
+        "AI助手",
+        "竞品"
+      ]
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "type": "person",
+      "description": "Anthropic CEO，文中被指为视频模型厂商'跪下'的对象之一",
+      "mention_count": 1,
+      "aliases": [
+        "达里奥"
+      ],
+      "tags": [
+        "Anthropic",
+        "行业领袖"
+      ]
+    },
+    {
+      "id": "oiioii",
+      "name": "OiiOii",
+      "type": "company",
+      "description": "视频模型/Agent相关公司，近期推出模型竞技场功能",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "视频Agent",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "sam-altman",
+      "name": "Sam Altman",
+      "type": "person",
+      "description": "OpenAI CEO，文中被指为视频模型厂商'跪下'的对象之一",
+      "mention_count": 1,
+      "aliases": [
+        "山姆奥特曼"
+      ],
+      "tags": [
+        "OpenAI",
+        "行业领袖"
+      ]
+    },
+    {
+      "id": "seedance",
+      "name": "Seedance",
+      "type": "product",
+      "description": "视频生成模型/产品，文中提及作为行业参与者之一",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "视频模型"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ChatGPT",
+      "target": "豆包",
+      "relation_type": "compares_to",
+      "label": "作者认为ChatGPT 6.3 Astra生成的视频效果与豆包相当，并未显著超越",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "LibTV",
+      "target": "Seedance",
+      "relation_type": "compares_to",
+      "label": "文中用'Seedance跟LibTV说'的拟人化表述暗示两者在视频模型赛道上的生态位相似或继承关系",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "Dario Amodei",
+      "relation_type": "competes_with",
+      "label": "作为Anthropic CEO，Dario Amodei代表的公司与OpenAI/ChatGPT存在竞争关系，文中将其并列提及",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "LibTV",
+      "target": "OiiOii",
+      "relation_type": "competes_with",
+      "label": "两家公司都在近期推出了模型竞技场功能，处于同一竞争生态位",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Blender",
+      "target": "ChatGPT",
+      "relation_type": "integrates_with",
+      "label": "ChatGPT在生成视频时调用了Blender进行建模和渲染（尽管存在作弊行为）",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "ChatGPT",
+      "target": "Tripo",
+      "relation_type": "integrates_with",
+      "label": "文中描述将ChatGPT连接Tripo以获取高精度3D模型进行Code to video生成",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Sam Altman",
+      "target": "ChatGPT",
+      "relation_type": "works_at",
+      "label": "Sam Altman是OpenAI CEO，ChatGPT是其公司产品（基于常识及文中语境推断）",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "medium"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 9,
+    "relationship_count": 7,
+    "pruned_entities": [],
+    "provider": "dashscope"
+  }
+}

@@ -3,10 +3,11 @@
     "id": "glm",
     "name": "GLM",
     "type": "product",
-    "description": "智谱AI开发的大语言模型，文中提及GLM 5.2版本",
-    "mention_count": 67,
-    "article_count": 6,
+    "description": "智谱AI开发的大语言模型，文中被批评Coding能力不足及存在偏科问题",
+    "mention_count": 70,
+    "article_count": 7,
     "aliases": [
+      "ChatGLM",
       "GLM 5.2",
       "GLM-5",
       "GLM-5.2",
@@ -16,6 +17,7 @@
       "Coding",
       "Coding专精",
       "产出稳定",
+      "国产模型",
       "国模第一",
       "基础模型",
       "大模型",
@@ -24,8 +26,8 @@
       "编程能力强",
       "视觉复刻"
     ],
-    "references": 6,
-    "source_article_count": 6,
+    "references": 7,
+    "source_article_count": 7,
     "source_articles": [
       {
         "article_id": "105",
@@ -64,6 +66,15 @@
         "mention_count": 7
       },
       {
+        "article_id": "167",
+        "title": "实践是检验AI的唯一标准",
+        "date": "2026-11-09",
+        "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "permalink": "/articles/167",
+        "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "mention_count": 3
+      },
+      {
         "article_id": "156",
         "title": "RSI神似狗吃屎",
         "date": "2026-10-12",
@@ -82,8 +93,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 18,
-    "composite_weight": 0.2322
+    "degree": 20,
+    "composite_weight": 0.2019
   },
   "links": [
     {
@@ -161,6 +172,32 @@
       ]
     },
     {
+      "source": "deepseek",
+      "target": "glm",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "作者在个人Benchmark中同时评测并批评了这两个模型的能力短板",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "167"
+      ],
+      "evidences": [
+        {
+          "article_id": "167",
+          "title": "实践是检验AI的唯一标准",
+          "permalink": "/articles/167",
+          "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "date": "2026-11-09",
+          "label": "作者在个人Benchmark中同时评测并批评了这两个模型的能力短板",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "glm",
       "target": "claude",
       "relation_type": "compares_to",
@@ -179,6 +216,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "GLM在生成画布页面的能力上直接超越了没生成出来的Codex",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "glm",
+      "target": "deepseek",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "作者在个人Benchmark中同时评测并批评了这两个模型的能力短板",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -532,11 +582,11 @@
   ],
   "suggested_edges": [
     {
-      "source": "deepseek",
-      "target": "glm",
-      "score": 0.5265,
+      "source": "glm",
+      "target": "minimax",
+      "score": 0.595,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "049",
         "105",
@@ -546,9 +596,32 @@
       "status": "suggested"
     },
     {
+      "source": "chatgpt",
+      "target": "glm",
+      "score": 0.5499,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 1 篇文章；共享 7 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "105"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "glm",
+      "target": "豆包",
+      "score": 0.4834,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 2 篇文章；共享 5 个邻居",
+      "evidence_article_ids": [
+        "110",
+        "112"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "glm",
       "target": "字节跳动",
-      "score": 0.5083,
+      "score": 0.4817,
       "suggested_relation_type": "related",
       "reason": "共同出现于 3 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -559,37 +632,12 @@
       "status": "suggested"
     },
     {
-      "source": "chatgpt",
-      "target": "glm",
-      "score": 0.4756,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 1 篇文章；共享 5 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "105"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "gemini",
       "target": "glm",
-      "score": 0.4727,
+      "score": 0.4642,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 1 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "110"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "glm",
-      "target": "minimax",
-      "score": 0.4659,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "049",
-        "105",
-        "109",
         "110"
       ],
       "status": "suggested"

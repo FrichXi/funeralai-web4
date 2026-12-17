@@ -4,14 +4,15 @@
     "name": "Seedance",
     "type": "product",
     "description": "字节跳动旗下的视频生成模型，文中作为Video Rebirth的竞品提及",
-    "mention_count": 132,
-    "article_count": 15,
+    "mention_count": 142,
+    "article_count": 18,
     "aliases": [
       "Seedance 2.0",
       "Seedance 2.5",
       "Seedance 35折",
       "Seedance API",
-      "Seedance2.0"
+      "Seedance2.0",
+      "Seedance2.5"
     ],
     "tags": [
       "AI短剧",
@@ -29,8 +30,8 @@
       "视频生成",
       "视频生成模型"
     ],
-    "references": 15,
-    "source_article_count": 15,
+    "references": 18,
+    "source_article_count": 18,
     "source_articles": [
       {
         "article_id": "132",
@@ -69,6 +70,15 @@
         "mention_count": 8
       },
       {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 6
+      },
+      {
         "article_id": "165",
         "title": "偷LibTV算力被判三年",
         "date": "2026-11-03",
@@ -94,6 +104,15 @@
         "permalink": "/articles/116",
         "markdown_link": "articles/116_2026-07-09_沐秋_民办大模型MiniMax努力专升本.md",
         "mention_count": 4
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 3
       },
       {
         "article_id": "106",
@@ -150,6 +169,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "189",
+        "title": "视频模型的终结与最后的人",
+        "date": "2026-12-15",
+        "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "permalink": "/articles/189",
+        "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "113",
         "title": "世界模型走了一些弯路",
         "date": "2026-07-02",
@@ -168,8 +196,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 34,
-    "composite_weight": 0.4071
+    "degree": 40,
+    "composite_weight": 0.3884
   },
   "links": [
     {
@@ -220,6 +248,58 @@
           "path": "articles/132_2026-08-12_骡子马_Seedance 2.5自绝于网民.md",
           "date": "2026-08-12",
           "label": "文章对比了Seedance 2.5与Kling 3.0 Omini的视频生成成本",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "libtv",
+      "target": "seedance",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中用'Seedance跟LibTV说'的拟人化表述暗示两者在视频模型赛道上的生态位相似或继承关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "189"
+      ],
+      "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "文中用'Seedance跟LibTV说'的拟人化表述暗示两者在视频模型赛道上的生态位相似或继承关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "magi-2",
+      "target": "seedance",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "同为视频模型，MAGI-2展示了推理生成能力",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "同为视频模型，MAGI-2展示了推理生成能力",
           "weight": 1
         }
       ]
@@ -321,6 +401,32 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章对比了Seedance 2.5与Kling 3.0 Omini的视频生成成本",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "libtv",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中用'Seedance跟LibTV说'的拟人化表述暗示两者在视频模型赛道上的生态位相似或继承关系",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "magi-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "同为视频模型，MAGI-2展示了推理生成能力",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -565,13 +671,26 @@
       "target": "可灵",
       "relation_type": "competes_with",
       "type": "competes_with",
-      "label": "Seedance和可灵都是AI视频生成产品",
+      "label": "同为视频模型赛道竞争者",
       "weight": 1,
       "strength": 3,
-      "effective_weight": 3,
-      "article_count": 0,
-      "evidence_articles": [],
-      "evidences": []
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "同为视频模型赛道竞争者",
+          "weight": 1
+        }
+      ]
     },
     {
       "source": "seedance",
@@ -617,7 +736,7 @@
       "target": "seedance",
       "relation_type": "competes_with",
       "type": "competes_with",
-      "label": "Seedance和可灵都是AI视频生成产品",
+      "label": "同为视频模型赛道竞争者",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -670,10 +789,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动研发了Seedance视频生成大模型。",
-      "weight": 8,
+      "weight": 9,
       "strength": 4,
-      "effective_weight": 40,
-      "article_count": 8,
+      "effective_weight": 45,
+      "article_count": 9,
       "evidence_articles": [
         "062",
         "063",
@@ -682,9 +801,20 @@
         "106",
         "132",
         "156",
-        "163"
+        "163",
+        "190"
       ],
       "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "字节开发Seedance视频模型",
+          "weight": 1
+        },
         {
           "article_id": "163",
           "title": "AI 3D公司纯在底层互害",
@@ -763,6 +893,32 @@
           "path": "articles/062_2026-02-10_骡子马_Seedance 2.0让字节元神启动.md",
           "date": "2026-02-10",
           "label": "字节跳动研发了Seedance视频生成大模型。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "火山引擎",
+      "target": "seedance",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "火山引擎负责Seedance模型的销售与结算",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "火山引擎负责Seedance模型的销售与结算",
           "weight": 1
         }
       ]
@@ -932,16 +1088,27 @@
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "即梦应用底层接入了Seedance模型来提供视频和图片复刻能力。",
-      "weight": 3,
+      "weight": 4,
       "strength": 2,
-      "effective_weight": 9,
-      "article_count": 3,
+      "effective_weight": 12,
+      "article_count": 4,
       "evidence_articles": [
         "062",
         "063",
-        "132"
+        "132",
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "即梦使用Seedance模型，且曾有模型独占期",
+          "weight": 1
+        },
         {
           "article_id": "132",
           "title": "Seedance 2.5自绝于网民",
@@ -1051,15 +1218,41 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "曾妍",
+      "target": "seedance",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "曾妍做出Seedance模型并接管即梦模型技术",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "曾妍做出Seedance模型并接管即梦模型技术",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": [
     {
       "source": "seedance",
       "target": "陈冕",
-      "score": 0.7461,
+      "score": 0.7401,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 9 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "078",
         "106",
@@ -1070,26 +1263,11 @@
       "status": "suggested"
     },
     {
-      "source": "oiioii",
-      "target": "seedance",
-      "score": 0.6651,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "062",
-        "065",
-        "078",
-        "136",
-        "165"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "minimax",
       "target": "seedance",
-      "score": 0.6487,
+      "score": 0.706,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "099",
         "116",
@@ -1100,9 +1278,24 @@
       "status": "suggested"
     },
     {
+      "source": "oiioii",
+      "target": "seedance",
+      "score": 0.6656,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "062",
+        "065",
+        "078",
+        "136",
+        "165"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "kimi",
       "target": "seedance",
-      "score": 0.5302,
+      "score": 0.5293,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -1116,16 +1309,14 @@
     },
     {
       "source": "seedance",
-      "target": "智谱ai",
-      "score": 0.4816,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 2 个邻居",
+      "target": "豆包",
+      "score": 0.5091,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "065",
-        "099",
         "113",
-        "116",
-        "117"
+        "189"
       ],
       "status": "suggested"
     }

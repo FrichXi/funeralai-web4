@@ -1,0 +1,140 @@
+{
+  "node": {
+    "id": "benchmarks-last-exam",
+    "name": "Benchmarks' Last Exam",
+    "type": "product",
+    "description": "由James发起的独立Benchmark审计项目，专门审查其他Benchmark题目的合理性",
+    "mention_count": 6,
+    "article_count": 1,
+    "aliases": [
+      "BLE",
+      "Bench的Bench"
+    ],
+    "tags": [
+      "Benchmark审计",
+      "Independent Benchmark audit"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "188",
+        "title": "一切Bench都该被Bench",
+        "date": "2026-12-14",
+        "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "permalink": "/articles/188",
+        "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "mention_count": 6
+      }
+    ],
+    "degree": 4,
+    "composite_weight": 0.0382
+  },
+  "links": [
+    {
+      "source": "benchmarks-last-exam",
+      "target": "artificial-analysis",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BLE项目专门针对AA Index等榜单进行审计，指出其部分Benchmark缺陷率极高",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "BLE项目专门针对AA Index等榜单进行审计，指出其部分Benchmark缺陷率极高",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "benchmarks-last-exam",
+      "target": "automationbench",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BLE审查发现AutomationBench的缺陷率超过40%",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "BLE审查发现AutomationBench的缺陷率超过40%",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "benchmarks-last-exam",
+      "target": "terminal-bench-4-0",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BLE审查发现Terminal-Bench 4.0存在参考答案自相矛盾、版本错配及时间轴硬截断等严重缺陷",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "BLE审查发现Terminal-Bench 4.0存在参考答案自相矛盾、版本错配及时间轴硬截断等严重缺陷",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "james",
+      "target": "benchmarks-last-exam",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "James发起并主导了Benchmarks' Last Exam项目的开发与审计工作",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "James发起并主导了Benchmarks' Last Exam项目的开发与审计工作",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

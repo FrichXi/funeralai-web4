@@ -3,20 +3,25 @@
     "id": "豆包工作",
     "name": "豆包工作",
     "type": "product",
-    "description": "字节跳动推出的办公Agent产品，整合了飞书等基建",
-    "mention_count": 27,
-    "article_count": 2,
+    "description": "字节跳动旗下的AI办公助手，文中作为自动化测试工具提及",
+    "mention_count": 29,
+    "article_count": 4,
     "aliases": [
+      "豆包",
       "豆姐"
     ],
     "tags": [
+      "AI Agent",
       "Agent",
+      "Personal Agent",
       "办公",
       "办公Agent",
+      "办公工具",
+      "国产AI",
       "闭源"
     ],
-    "references": 2,
-    "source_article_count": 2,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
       {
         "article_id": "144",
@@ -35,12 +40,147 @@
         "permalink": "/articles/145",
         "markdown_link": "articles/145_2026-09-08_沐秋_主观评价字节阿里腾讯之Agent大战.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "174",
+        "title": "Personal Agent是我的赛博爹",
+        "date": "2026-11-19",
+        "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "permalink": "/articles/174",
+        "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+        "mention_count": 1
+      },
+      {
+        "article_id": "167",
+        "title": "实践是检验AI的唯一标准",
+        "date": "2026-11-09",
+        "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "permalink": "/articles/167",
+        "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+        "mention_count": 1
       }
     ],
-    "degree": 8,
-    "composite_weight": 0.1123
+    "degree": 14,
+    "composite_weight": 0.1305
   },
   "links": [
+    {
+      "source": "codex",
+      "target": "豆包工作",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将豆包工作与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "174"
+      ],
+      "evidences": [
+        {
+          "article_id": "174",
+          "title": "Personal Agent是我的赛博爹",
+          "permalink": "/articles/174",
+          "markdown_link": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+          "date": "2026-11-19",
+          "label": "文中将豆包工作与Codex并列，认为其占据电脑端具有先发优势",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "workbuddy",
+      "target": "豆包工作",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "167"
+      ],
+      "evidences": [
+        {
+          "article_id": "167",
+          "title": "实践是检验AI的唯一标准",
+          "permalink": "/articles/167",
+          "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "date": "2026-11-09",
+          "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "千问办公",
+      "target": "豆包工作",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "167"
+      ],
+      "evidences": [
+        {
+          "article_id": "167",
+          "title": "实践是检验AI的唯一标准",
+          "permalink": "/articles/167",
+          "markdown_link": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "path": "articles/167_2026-11-09_未署名_实践是检验AI的唯一标准.md",
+          "date": "2026-11-09",
+          "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "豆包工作",
+      "target": "codex",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将豆包工作与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "豆包工作",
+      "target": "workbuddy",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "豆包工作",
+      "target": "千问办公",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者列为同类AI助手工具，均可用于执行自动化Benchmark任务",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "workbuddy",
       "target": "豆包工作",

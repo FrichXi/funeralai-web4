@@ -3,18 +3,20 @@
     "id": "tipsy",
     "name": "Tipsy",
     "type": "product",
-    "description": "一款主打女性向、高ARPPU的AI情感陪伴产品，被称为赛博牛郎店",
-    "mention_count": 41,
-    "article_count": 1,
+    "description": "头部AI角色聊天应用，ARR曾超3亿美元，近期被App Store下架",
+    "mention_count": 53,
+    "article_count": 2,
     "aliases": [],
     "tags": [
       "AI陪伴",
       "NSFW",
+      "下架",
       "出海",
-      "女性向"
+      "女性向",
+      "角色扮演"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
       {
         "article_id": "158",
@@ -24,10 +26,19 @@
         "permalink": "/articles/158",
         "markdown_link": "articles/158_2026-10-19_沐秋_揭秘Tipsy：千万美金的赛博牛郎店.md",
         "mention_count": 41
+      },
+      {
+        "article_id": "182",
+        "title": "AI陪伴产品集体重开",
+        "date": "2026-12-04",
+        "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "permalink": "/articles/182",
+        "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "mention_count": 12
       }
     ],
-    "degree": 10,
-    "composite_weight": 0.1251
+    "degree": 22,
+    "composite_weight": 0.189
   },
   "links": [
     {
@@ -109,6 +120,58 @@
       ]
     },
     {
+      "source": "ooc",
+      "target": "tipsy",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将OOC与Tipsy在商业模式（高ARR路线）上进行对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "文中将OOC与Tipsy在商业模式（高ARR路线）上进行对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "seahaze",
+      "target": "tipsy",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "SeaHaze产品形态与Tipsy非常接近，被视为接棒者",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "SeaHaze产品形态与Tipsy非常接近，被视为接棒者",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "tipsy",
       "target": "c-ai",
       "relation_type": "compares_to",
@@ -140,6 +203,32 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章对比了Tipsy和Emochi在女性向内容、客单价及模型策略上的差异",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "tipsy",
+      "target": "ooc",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将OOC与Tipsy在商业模式（高ARR路线）上进行对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "tipsy",
+      "target": "seahaze",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "SeaHaze产品形态与Tipsy非常接近，被视为接棒者",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -182,6 +271,162 @@
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "chai",
+      "target": "tipsy",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为头部AI角色聊天应用，均遭下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "同为头部AI角色聊天应用，均遭下架",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "crushie-ai",
+      "target": "tipsy",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "作业帮马甲包Crushie AI在Tipsy下架后抢占市场",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "作业帮马甲包Crushie AI在Tipsy下架后抢占市场",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "talkie",
+      "target": "tipsy",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为头部AI角色聊天应用，均遭下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "同为头部AI角色聊天应用，均遭下架",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "tipsy",
+      "target": "chai",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为头部AI角色聊天应用，均遭下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "tipsy",
+      "target": "crushie-ai",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "作业帮马甲包Crushie AI在Tipsy下架后抢占市场",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "tipsy",
+      "target": "talkie",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为头部AI角色聊天应用，均遭下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "tipsy",
+      "target": "zeta",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者均为头部AI陪伴应用，同批被App Store下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "两者均为头部AI陪伴应用，同批被App Store下架",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "zeta",
+      "target": "tipsy",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者均为头部AI陪伴应用，同批被App Store下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []

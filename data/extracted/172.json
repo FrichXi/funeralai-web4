@@ -1,0 +1,286 @@
+{
+  "article": {
+    "id": "172",
+    "title": "黄仁勋做空美国AI",
+    "path": "articles/172_2026-11-15_葬爱咸鱼_黄仁勋做空美国AI.md",
+    "date": "2026-11-15",
+    "author": "葬爱咸鱼",
+    "content_hash": "c31a4da3697449a82ce6797083f83531a6f556811729a708fdb9ee766fe4359c"
+  },
+  "entities": [
+    {
+      "id": "黄仁勋",
+      "name": "黄仁勋",
+      "type": "person",
+      "description": "英伟达创始人，文中被描述为因政治压力辞职的AI行业关键人物",
+      "mention_count": 33,
+      "aliases": [
+        "Jensen Huang",
+        "老黄"
+      ],
+      "tags": [
+        "AI芯片",
+        "开源AI",
+        "政治迫害"
+      ]
+    },
+    {
+      "id": "纽约时报",
+      "name": "纽约时报",
+      "type": "company",
+      "description": "美国主流媒体，文中被指责通过匿名信源制造针对黄仁勋的负面叙事",
+      "mention_count": 11,
+      "aliases": [
+        "NYT"
+      ],
+      "tags": [
+        "政治工具",
+        "舆论攻击"
+      ]
+    },
+    {
+      "id": "英伟达",
+      "name": "英伟达",
+      "type": "company",
+      "description": "全球领先的AI芯片公司，黄仁勋创立的企业",
+      "mention_count": 11,
+      "aliases": [
+        "NVIDIA"
+      ],
+      "tags": [
+        "AI芯片",
+        "算力",
+        "开源支持"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "company",
+      "description": "坚持闭源路线的AI公司，文中被视为与黄仁勋及开源路线对立",
+      "mention_count": 7,
+      "aliases": [],
+      "tags": [
+        "闭源AI",
+        "AI安全",
+        "垄断"
+      ]
+    },
+    {
+      "id": "卢比奥",
+      "name": "卢比奥",
+      "type": "person",
+      "description": "美国政客/国务卿，文中被指推动针对黄仁勋的调查和芯片禁运",
+      "mention_count": 6,
+      "aliases": [
+        "Marco Rubio"
+      ],
+      "tags": [
+        "芯片禁运",
+        "政治斗争"
+      ]
+    },
+    {
+      "id": "longcat",
+      "name": "LongCat",
+      "type": "product",
+      "description": "使用国产芯片训练的中国AI模型，被作者评价为伟大",
+      "mention_count": 3,
+      "aliases": [
+        "龙猫"
+      ],
+      "tags": [
+        "国产芯片",
+        "开源模型"
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "type": "product",
+      "description": "Anthropic开发的闭源大模型，文中作为LongCat的对标对象",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "闭源模型",
+        "编程能力"
+      ]
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "type": "person",
+      "description": "Anthropic CEO，文中被批评持有AI监护人意识形态",
+      "mention_count": 2,
+      "aliases": [
+        "Dario"
+      ],
+      "tags": [
+        "闭源主义",
+        "AI监管"
+      ]
+    },
+    {
+      "id": "david-sacks",
+      "name": "David Sacks",
+      "type": "person",
+      "description": "特朗普总统科学技术顾问委员会联席主席，硅谷投资人，呼吁调查泄密并支持开源",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "开源支持",
+        "All-In播客"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "type": "company",
+      "description": "中国开源大模型产品，文中作为反垄断和国产算力的代表",
+      "mention_count": 2,
+      "aliases": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "tags": [
+        "开源模型",
+        "国产芯片适配",
+        "高性价比"
+      ]
+    },
+    {
+      "id": "stephen-witt",
+      "name": "Stephen Witt",
+      "type": "person",
+      "description": "美国记者、黄仁勋传记作者，撰文批评黄仁勋的傲慢",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "媒体人",
+        "批评者"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Claude",
+      "target": "LongCat",
+      "relation_type": "compares_to",
+      "label": "文中提到LongCat总对标一年前的Claude模型",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Anthropic",
+      "target": "黄仁勋",
+      "relation_type": "competes_with",
+      "label": "Anthropic坚持闭源路线，与黄仁勋支持的开源AI路线存在直接理念和利益冲突",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Claude",
+      "target": "DeepSeek",
+      "relation_type": "competes_with",
+      "label": "DeepSeek以低推理成本打破了Claude等闭源模型的垄断地位",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "David Sacks",
+      "target": "卢比奥",
+      "relation_type": "criticizes",
+      "label": "David Sacks批评卢比奥拿媒体当枪使且毫无担当",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "Stephen Witt",
+      "target": "黄仁勋",
+      "relation_type": "criticizes",
+      "label": "Stephen Witt撰写文章论证黄仁勋的傲慢导致其垮台",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "卢比奥",
+      "target": "黄仁勋",
+      "relation_type": "criticizes",
+      "label": "卢比奥主持起草警告备忘录，推动针对黄仁勋的调查和政治打击",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "纽约时报",
+      "target": "黄仁勋",
+      "relation_type": "criticizes",
+      "label": "纽约时报通过多篇匿名信源报道对黄仁勋进行人身羞辱和间谍嫌疑指控",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "黄仁勋",
+      "target": "英伟达",
+      "relation_type": "founder_of",
+      "label": "黄仁勋是英伟达的创始人",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "David Sacks",
+      "target": "黄仁勋",
+      "relation_type": "praises",
+      "label": "David Sacks质疑间谍叙事崩塌，担忧黄仁勋倒台后无人捍卫开源",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "Anthropic",
+      "target": "英伟达",
+      "relation_type": "related",
+      "label": "英伟达支持开源生态与Anthropic的闭源垄断模式存在结构性矛盾",
+      "weight": 1,
+      "strength": 1,
+      "confidence": "medium"
+    },
+    {
+      "source": "DeepSeek",
+      "target": "黄仁勋",
+      "relation_type": "related",
+      "label": "黄仁勋反对芯片禁运客观上延缓了DeepSeek等国产模型全面转向国产芯片的进程",
+      "weight": 1,
+      "strength": 1,
+      "confidence": "low"
+    },
+    {
+      "source": "Dario Amodei",
+      "target": "Anthropic",
+      "relation_type": "works_at",
+      "label": "Dario Amodei是Anthropic的负责人/CEO",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 11,
+    "relationship_count": 12,
+    "pruned_entities": [
+      {
+        "name": "周受资",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

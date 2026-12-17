@@ -4,8 +4,8 @@
     "name": "OiiOii",
     "type": "product",
     "description": "一款被作者提及并与Medeo在动画短片生成能力上进行对比的AI产品。",
-    "mention_count": 35,
-    "article_count": 10,
+    "mention_count": 37,
+    "article_count": 12,
     "aliases": [
       "Oii",
       "Oii TV"
@@ -13,6 +13,7 @@
     "tags": [
       "AI视频生成",
       "Agent",
+      "Benchmark",
       "Video Agent",
       "初创产品",
       "动画Agent",
@@ -21,8 +22,8 @@
       "视频agent",
       "视频生成"
     ],
-    "references": 10,
-    "source_article_count": 10,
+    "references": 12,
+    "source_article_count": 12,
     "source_articles": [
       {
         "article_id": "041",
@@ -41,6 +42,24 @@
         "permalink": "/articles/052",
         "markdown_link": "articles/052_2026-01-16_骡子马_剪映亲爹竟怀上AI剪映宝宝🫃.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "189",
+        "title": "视频模型的终结与最后的人",
+        "date": "2026-12-15",
+        "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "permalink": "/articles/189",
+        "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "mention_count": 1
+      },
+      {
+        "article_id": "170",
+        "title": "谁是中国最便宜的视频Agent",
+        "date": "2026-11-12",
+        "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "permalink": "/articles/170",
+        "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+        "mention_count": 1
       },
       {
         "article_id": "165",
@@ -116,7 +135,7 @@
       }
     ],
     "degree": 18,
-    "composite_weight": 0.1636
+    "composite_weight": 0.1483
   },
   "links": [
     {
@@ -125,14 +144,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "OiiOii升级到2.0后朝着TV形态看齐，致敬LibTV",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "119"
+        "119",
+        "170"
       ],
       "evidences": [
+        {
+          "article_id": "170",
+          "title": "谁是中国最便宜的视频Agent",
+          "permalink": "/articles/170",
+          "markdown_link": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+          "date": "2026-11-12",
+          "label": "文中将OiiOii的一波流降价与LibTV的持续降价进行对比",
+          "weight": 1
+        },
         {
           "article_id": "119",
           "title": "视频Agent进入大致敬时代",
@@ -266,15 +296,26 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为竞争首批接入底层模型的视频agent赛道产品",
-      "weight": 2,
+      "weight": 3,
       "strength": 3,
-      "effective_weight": 8,
-      "article_count": 2,
+      "effective_weight": 12,
+      "article_count": 3,
       "evidence_articles": [
         "078",
-        "165"
+        "165",
+        "189"
       ],
       "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "两家公司都在近期推出了模型竞技场功能，处于同一竞争生态位",
+          "weight": 1
+        },
         {
           "article_id": "165",
           "title": "偷LibTV算力被判三年",
@@ -510,7 +551,7 @@
     {
       "source": "oiioii",
       "target": "字节跳动",
-      "score": 0.7319,
+      "score": 0.7313,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -525,9 +566,9 @@
     {
       "source": "oiioii",
       "target": "seedance",
-      "score": 0.6651,
+      "score": 0.6656,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "065",
@@ -540,34 +581,36 @@
     {
       "source": "oiioii",
       "target": "剪映",
-      "score": 0.5767,
+      "score": 0.6466,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "046",
         "052",
-        "078"
+        "078",
+        "170"
       ],
       "status": "suggested"
     },
     {
       "source": "oiioii",
       "target": "即梦",
-      "score": 0.5699,
+      "score": 0.6394,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "078",
         "119",
-        "165"
+        "165",
+        "170"
       ],
       "status": "suggested"
     },
     {
       "source": "lovart",
       "target": "oiioii",
-      "score": 0.5013,
+      "score": 0.5002,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

@@ -3,16 +3,45 @@
     "id": "谭待",
     "name": "谭待",
     "type": "person",
-    "description": "火山引擎负责人",
-    "mention_count": 1,
-    "article_count": 1,
+    "description": "火山引擎相关负责人，负责Seedance模型销售与结算",
+    "mention_count": 5,
+    "article_count": 4,
     "aliases": [],
     "tags": [
+      "云计算",
+      "火山引擎",
       "高管"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 1
+      },
+      {
+        "article_id": "185",
+        "title": "字节无神论",
+        "date": "2026-12-09",
+        "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "permalink": "/articles/185",
+        "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "mention_count": 1
+      },
       {
         "article_id": "165",
         "title": "偷LibTV算力被判三年",
@@ -23,24 +52,72 @@
         "mention_count": 1
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0143
+    "degree": 2,
+    "composite_weight": 0.0391
   },
   "links": [
+    {
+      "source": "谭待",
+      "target": "字节跳动",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "谭待负责云计算（创造力服务平台）",
+      "weight": 2,
+      "strength": 4,
+      "effective_weight": 10,
+      "article_count": 2,
+      "evidence_articles": [
+        "185",
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "字节AI业务Super agent",
+          "weight": 1
+        },
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "谭待负责云计算（创造力服务平台）",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "谭待",
       "target": "火山引擎",
       "relation_type": "works_at",
       "type": "works_at",
       "label": "谭待是火山引擎的老板/负责人",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "165"
+        "165",
+        "181"
       ],
       "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "谭待是火山引擎相关负责人",
+          "weight": 1
+        },
         {
           "article_id": "165",
           "title": "偷LibTV算力被判三年",

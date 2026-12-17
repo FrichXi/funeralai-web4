@@ -4,9 +4,10 @@
     "name": "闫俊杰",
     "type": "person",
     "description": "MiniMax创始人，被称为“俊杰老师”、“剑眉星目闫俊杰”、“胖猫”",
-    "mention_count": 11,
-    "article_count": 6,
+    "mention_count": 34,
+    "article_count": 10,
     "aliases": [
+      "俊杰",
       "俊杰老师",
       "剑眉星目闫俊杰",
       "胖猫",
@@ -14,12 +15,34 @@
     ],
     "tags": [
       "CEO",
+      "国产大模型",
       "大模型",
-      "大模型创始人"
+      "大模型创始人",
+      "技术决策者",
+      "技术领袖",
+      "算力"
     ],
-    "references": 6,
-    "source_article_count": 6,
+    "references": 10,
+    "source_article_count": 10,
     "source_articles": [
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 15
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 4
+      },
       {
         "article_id": "152",
         "title": "世界模型是上不了桌的另开一桌",
@@ -37,6 +60,24 @@
         "permalink": "/articles/141",
         "markdown_link": "articles/141_2026-09-01_葬爱咸鱼_再爱MiniMax一次.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "180",
+        "title": "Anthropic做烂AI行业",
+        "date": "2026-11-27",
+        "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "permalink": "/articles/180",
+        "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "179",
+        "title": "Sand ai进冕店",
+        "date": "2026-11-26",
+        "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "permalink": "/articles/179",
+        "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+        "mention_count": 2
       },
       {
         "article_id": "163",
@@ -76,7 +117,7 @@
       }
     ],
     "degree": 9,
-    "composite_weight": 0.0987
+    "composite_weight": 0.1453
   },
   "links": [
     {
@@ -163,18 +204,62 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "闫俊杰创立了MiniMax",
-      "weight": 5,
+      "weight": 9,
       "strength": 5,
-      "effective_weight": 30,
-      "article_count": 5,
+      "effective_weight": 54,
+      "article_count": 9,
       "evidence_articles": [
         "085",
         "141",
         "151",
         "152",
-        "163"
+        "163",
+        "179",
+        "180",
+        "183",
+        "190"
       ],
       "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "MiniMax创始人，亲自带领模型训练",
+          "weight": 1
+        },
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "文中明确提到“闫俊杰阁下”、“闫神”创造了MiniMax，且为其技术路线做决策",
+          "weight": 1
+        },
+        {
+          "article_id": "180",
+          "title": "Anthropic做烂AI行业",
+          "permalink": "/articles/180",
+          "markdown_link": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "path": "articles/180_2026-11-27_葬爱咸鱼_Anthropic做烂AI行业.md",
+          "date": "2026-11-27",
+          "label": "闫俊杰创立了MiniMax",
+          "weight": 1
+        },
+        {
+          "article_id": "179",
+          "title": "Sand ai进冕店",
+          "permalink": "/articles/179",
+          "markdown_link": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "path": "articles/179_2026-11-26_未署名_Sand ai进冕店.md",
+          "date": "2026-11-26",
+          "label": "根据行业常识及文中“闫神”指代推断其为MiniMax负责人/创始人",
+          "weight": 1
+        },
         {
           "article_id": "163",
           "title": "AI 3D公司纯在底层互害",
@@ -334,31 +419,32 @@
   ],
   "suggested_edges": [
     {
+      "source": "闫俊杰",
+      "target": "陈冕",
+      "score": 0.5692,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 1 个邻居",
+      "evidence_article_ids": [
+        "049",
+        "085",
+        "141",
+        "151",
+        "190"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "kimi",
       "target": "闫俊杰",
-      "score": 0.6017,
+      "score": 0.5497,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "049",
         "085",
         "141",
         "152",
         "163"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "闫俊杰",
-      "target": "陈冕",
-      "score": 0.4976,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 1 个邻居",
-      "evidence_article_ids": [
-        "049",
-        "085",
-        "141",
-        "151"
       ],
       "status": "suggested"
     }

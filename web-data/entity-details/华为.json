@@ -3,15 +3,18 @@
     "id": "华为",
     "name": "华为",
     "type": "company",
-    "description": "安卓手机厂商，文中作为豆包手机在质感与创新方面的对比对象",
-    "mention_count": 4,
-    "article_count": 1,
+    "description": "提供950DT芯片，MiniMax M4在其上实现了高效推理",
+    "mention_count": 7,
+    "article_count": 3,
     "aliases": [],
     "tags": [
-      "手机厂商"
+      "国产算力",
+      "手机厂商",
+      "昇腾",
+      "芯片厂商"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
       {
         "article_id": "160",
@@ -21,12 +24,69 @@
         "permalink": "/articles/160",
         "markdown_link": "articles/160_2026-10-22_葬爱咸鱼_豆包手机纯属豆姐痛机.md",
         "mention_count": 4
+      },
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 1
       }
     ],
-    "degree": 2,
-    "composite_weight": 0.0271
+    "degree": 7,
+    "composite_weight": 0.0622
   },
   "links": [
+    {
+      "source": "华为",
+      "target": "平头哥",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者并列为无法完全满足市场需求的国产芯片供应商",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "文中将两者并列为无法完全满足市场需求的国产芯片供应商",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "平头哥",
+      "target": "华为",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将两者并列为无法完全满足市场需求的国产芯片供应商",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "华为",
       "target": "豆包手机",
@@ -65,6 +125,84 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "华为",
+      "target": "昇腾950",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "华为开发的国产AI训练芯片",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "华为开发的国产AI训练芯片",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "minimax-m4",
+      "target": "华为",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "M4通过架构创新充分利用华为950DT进行推理部署",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "M4通过架构创新充分利用华为950DT进行推理部署",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "中芯国际",
+      "target": "华为",
+      "relation_type": "partners_with",
+      "type": "partners_with",
+      "label": "中芯国际为华为等国产芯片厂商提供代工服务，文中暗示产线拉满配合生产",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "173"
+      ],
+      "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "中芯国际为华为等国产芯片厂商提供代工服务，文中暗示产线拉满配合生产",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": []

@@ -4,8 +4,8 @@
     "name": "张一鸣",
     "type": "person",
     "description": "字节跳动创始人，文中建议其让齐俊元接管豆包手机业务",
-    "mention_count": 7,
-    "article_count": 5,
+    "mention_count": 8,
+    "article_count": 6,
     "aliases": [
       "一鸣"
     ],
@@ -14,10 +14,11 @@
       "大厂创始人",
       "字节跳动创始人",
       "对标对象",
-      "老板视角"
+      "老板视角",
+      "行业人物"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 6,
+    "source_article_count": 6,
     "source_articles": [
       {
         "article_id": "040",
@@ -27,6 +28,15 @@
         "permalink": "/articles/040",
         "markdown_link": "articles/040_2025-12-12_沐秋_出走字节狂投AI锦秋基金为什么不叫「杨洁跳动」AI死机.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 1
       },
       {
         "article_id": "155",
@@ -66,7 +76,7 @@
       }
     ],
     "degree": 7,
-    "composite_weight": 0.0634
+    "composite_weight": 0.0592
   },
   "links": [
     {
@@ -192,16 +202,27 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "张一鸣是字节跳动创始人",
-      "weight": 3,
+      "weight": 4,
       "strength": 5,
-      "effective_weight": 18,
-      "article_count": 3,
+      "effective_weight": 24,
+      "article_count": 4,
       "evidence_articles": [
         "017",
         "040",
-        "155"
+        "155",
+        "183"
       ],
       "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "张一鸣为字节跳动创始人，文中提及其对模型发展的规划",
+          "weight": 1
+        },
         {
           "article_id": "155",
           "title": "Personal agent把用户当傻子",

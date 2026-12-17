@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "chai",
+    "name": "CHAI",
+    "type": "product",
+    "description": "头部AI角色聊天应用之一，已被App Store下架",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "AI陪伴",
+      "下架"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "182",
+        "title": "AI陪伴产品集体重开",
+        "date": "2026-12-04",
+        "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "permalink": "/articles/182",
+        "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0171
+  },
+  "links": [
+    {
+      "source": "chai",
+      "target": "tipsy",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为头部AI角色聊天应用，均遭下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "同为头部AI角色聊天应用，均遭下架",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "tipsy",
+      "target": "chai",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为头部AI角色聊天应用，均遭下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

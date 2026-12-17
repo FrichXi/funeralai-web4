@@ -4,23 +4,25 @@
     "name": "Qoder",
     "type": "product",
     "description": "文中建议用于构建bench场景的主力Harness工具",
-    "mention_count": 22,
-    "article_count": 9,
+    "mention_count": 23,
+    "article_count": 10,
     "aliases": [
       "QoderWork"
     ],
     "tags": [
       "AI工具",
+      "AI应用",
       "Agent",
       "IDE",
       "办公Agent",
       "国产AI",
       "开发工具",
+      "编程",
       "编程Agent",
       "编程工具"
     ],
-    "references": 9,
-    "source_article_count": 9,
+    "references": 10,
+    "source_article_count": 10,
     "source_articles": [
       {
         "article_id": "144",
@@ -57,6 +59,15 @@
         "permalink": "/articles/100",
         "markdown_link": "articles/100_2026-06-07_沐秋_网吧黑客松里有真黑客.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 1
       },
       {
         "article_id": "133",
@@ -104,8 +115,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 12,
-    "composite_weight": 0.1405
+    "degree": 13,
+    "composite_weight": 0.1242
   },
   "links": [
     {
@@ -409,13 +420,52 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "陈宇森",
+      "target": "qoder",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "Qoder向其汇报",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "Qoder向其汇报",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": [
     {
+      "source": "qoder",
+      "target": "workbuddy",
+      "score": 0.5821,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "128",
+        "144",
+        "145"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "kimi",
       "target": "qoder",
-      "score": 0.5705,
+      "score": 0.5667,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -429,28 +479,30 @@
     },
     {
       "source": "qoder",
-      "target": "workbuddy",
-      "score": 0.5286,
+      "target": "qwen",
+      "score": 0.5014,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
-        "128",
-        "144",
-        "145"
+        "027",
+        "029",
+        "103",
+        "133",
+        "190"
       ],
       "status": "suggested"
     },
     {
       "source": "qoder",
-      "target": "qwen",
-      "score": 0.4335,
-      "suggested_relation_type": "compares_to",
+      "target": "字节跳动",
+      "score": 0.4368,
+      "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
-        "027",
-        "029",
         "103",
-        "133"
+        "144",
+        "145",
+        "190"
       ],
       "status": "suggested"
     }

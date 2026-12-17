@@ -1,0 +1,59 @@
+{
+  "node": {
+    "id": "automationbench",
+    "name": "AutomationBench",
+    "type": "product",
+    "description": "被BLE项目审查发现缺陷率超40%的Benchmark数据集",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "Benchmark",
+      "高缺陷率"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "188",
+        "title": "一切Bench都该被Bench",
+        "date": "2026-12-14",
+        "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "permalink": "/articles/188",
+        "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0122
+  },
+  "links": [
+    {
+      "source": "benchmarks-last-exam",
+      "target": "automationbench",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "BLE审查发现AutomationBench的缺陷率超过40%",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "BLE审查发现AutomationBench的缺陷率超过40%",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

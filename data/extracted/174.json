@@ -1,0 +1,313 @@
+{
+  "article": {
+    "id": "174",
+    "title": "Personal Agent是我的赛博爹",
+    "path": "articles/174_2026-11-19_沐秋_Personal Agent是我的赛博爹.md",
+    "date": "2026-11-19",
+    "author": "沐秋",
+    "content_hash": "6f1559743a79927213bbe161710bab3cc993ba71df3f2ea191a69452d78889b5"
+  },
+  "entities": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "company",
+      "description": "开发Claude、Duet及Claude Code的AI公司",
+      "mention_count": 7,
+      "aliases": [
+        "Claude"
+      ],
+      "tags": [
+        "大模型厂商"
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "type": "product",
+      "description": "Anthropic的代码工具，目前尚未与Duet直接打通",
+      "mention_count": 7,
+      "aliases": [
+        "Claude Code",
+        "Claude Code Desktop"
+      ],
+      "tags": [
+        "代码工具",
+        "AI编程"
+      ]
+    },
+    {
+      "id": "duet",
+      "name": "Duet",
+      "type": "product",
+      "description": "Claude推出的Personal Agent产品，设计思路较好但缺乏与Claude Code的直接打通",
+      "mention_count": 7,
+      "aliases": [
+        "Claude Duet"
+      ],
+      "tags": [
+        "Personal Agent",
+        "Claude生态"
+      ]
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "type": "product",
+      "description": "OpenAI的代码生成/执行工具，已集成Dots入口",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "代码工具",
+        "AI编程"
+      ]
+    },
+    {
+      "id": "dots",
+      "name": "Dots",
+      "type": "product",
+      "description": "OpenAI推出的Personal Agent产品，被形容为Codex遥控器，与Codex集成度高",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "Personal Agent",
+        "Codex集成"
+      ]
+    },
+    {
+      "id": "grok-bot",
+      "name": "Grok Bot",
+      "type": "product",
+      "description": "一款Personal Agent产品，被文中评价为适合程序员的赛博助理，但在律师场景下表现不佳",
+      "mention_count": 4,
+      "aliases": [
+        "Grokbot"
+      ],
+      "tags": [
+        "Personal Agent",
+        "AI助理"
+      ]
+    },
+    {
+      "id": "workbuddy",
+      "name": "Workbuddy",
+      "type": "product",
+      "description": "国内AI办公产品，被认为具有电脑端先发优势",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "Personal Agent",
+        "国产AI"
+      ]
+    },
+    {
+      "id": "chatgpt-work",
+      "name": "ChatGPT Work",
+      "type": "product",
+      "description": "ChatGPT中的工作模式，文中作为Duet和Dots的对标对象",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI办公"
+      ]
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "type": "person",
+      "description": "Anthropic CEO，文中被作者喊话落实Duet改进反馈",
+      "mention_count": 1,
+      "aliases": [
+        "Dario同志"
+      ],
+      "tags": [
+        "CEO"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "company",
+      "description": "开发Dots和Codex的AI公司",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大模型厂商"
+      ]
+    },
+    {
+      "id": "千问办公",
+      "name": "千问办公",
+      "type": "product",
+      "description": "阿里通义千问旗下的办公产品",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "Personal Agent",
+        "国产AI"
+      ]
+    },
+    {
+      "id": "豆包工作",
+      "name": "豆包工作",
+      "type": "product",
+      "description": "字节跳动豆包旗下的办公产品",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "Personal Agent",
+        "国产AI"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "ChatGPT Work",
+      "target": "Dots",
+      "relation_type": "compares_to",
+      "label": "文中对比Dots与ChatGPT Work，认为Dots实际做事表现差很多",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Claude",
+      "target": "Duet",
+      "relation_type": "compares_to",
+      "label": "文中指出Duet太像Claude Code Desktop，且两者尚未打通",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Codex",
+      "target": "Workbuddy",
+      "relation_type": "compares_to",
+      "label": "文中将Workbuddy与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "Codex",
+      "target": "千问办公",
+      "relation_type": "compares_to",
+      "label": "文中将千问办公与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "Codex",
+      "target": "豆包工作",
+      "relation_type": "compares_to",
+      "label": "文中将豆包工作与Codex并列，认为其占据电脑端具有先发优势",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "Dots",
+      "target": "Duet",
+      "relation_type": "compares_to",
+      "label": "文中详细对比了Duet与Dots在集成能力和界面设计上的差距",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Dots",
+      "target": "Grok Bot",
+      "relation_type": "compares_to",
+      "label": "文中将Grok Bot与Dots进行对比，指出各自优缺点",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Duet",
+      "target": "Grok Bot",
+      "relation_type": "compares_to",
+      "label": "文中将Grok Bot与Duet进行对比，认为Duet更像样",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Anthropic",
+      "target": "Claude",
+      "relation_type": "develops",
+      "label": "Anthropic开发了代码工具Claude Code",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "Anthropic",
+      "target": "Duet",
+      "relation_type": "develops",
+      "label": "Anthropic（Claude）开发了Personal Agent产品Duet",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Codex",
+      "relation_type": "develops",
+      "label": "OpenAI开发了代码工具Codex",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "OpenAI",
+      "target": "Dots",
+      "relation_type": "develops",
+      "label": "OpenAI开发了Personal Agent产品Dots",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "Codex",
+      "target": "Dots",
+      "relation_type": "integrates_with",
+      "label": "Codex集成了Dots的入口，允许Dots直接接管任务线",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Dario Amodei",
+      "target": "Anthropic",
+      "relation_type": "works_at",
+      "label": "Dario Amodei是Anthropic的关键人物（CEO）",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "Dario Amodei",
+      "target": "Duet",
+      "relation_type": "works_on",
+      "label": "作者恳请Dario同志落实Duet的改进反馈，暗示其对产品负责",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 12,
+    "relationship_count": 15,
+    "pruned_entities": [
+      {
+        "name": "Today AI",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

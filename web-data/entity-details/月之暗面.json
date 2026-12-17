@@ -3,22 +3,36 @@
     "id": "月之暗面",
     "name": "月之暗面",
     "type": "company",
-    "description": "Kimi背后的公司，其股东参与了YouWare的投资",
-    "mention_count": 14,
-    "article_count": 4,
+    "description": "Kimi智能助手开发公司，文中提及账面现金在33亿-100亿美元之间",
+    "mention_count": 35,
+    "article_count": 7,
     "aliases": [
       "Kimi",
-      "Moonshot"
+      "Moonshot",
+      "Moonshot AI"
     ],
     "tags": [
       "AI公司",
+      "四小龙",
       "国产大模型公司",
       "大模型",
-      "大模型厂商"
+      "大模型公司",
+      "大模型创业公司",
+      "大模型厂商",
+      "算力采购"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 7,
+    "source_article_count": 7,
     "source_articles": [
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 19
+      },
       {
         "article_id": "103",
         "title": "Kimi看天讨饭吃",
@@ -36,6 +50,24 @@
         "permalink": "/articles/162",
         "markdown_link": "articles/162_2026-10-30_葬爱咸鱼_开源模型亟需另开一桌.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 1
+      },
+      {
+        "article_id": "171",
+        "title": "Kimi开启模型大外包时代",
+        "date": "2026-11-13",
+        "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "permalink": "/articles/171",
+        "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "mention_count": 1
       },
       {
         "article_id": "036",
@@ -56,8 +88,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 28,
-    "composite_weight": 0.197
+    "degree": 31,
+    "composite_weight": 0.2371
   },
   "links": [
     {
@@ -66,14 +98,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文中将Kimi与Minimax的上市和估值进行对比",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "103"
+        "103",
+        "173"
       ],
       "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "文中将两者并列为账面现金在33亿-100亿美元之间的国内模型厂商",
+          "weight": 1
+        },
         {
           "article_id": "103",
           "title": "Kimi看天讨饭吃",
@@ -269,6 +312,32 @@
       "evidences": []
     },
     {
+      "source": "月之暗面",
+      "target": "腾讯",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "混元资源充足过Kimi，且定位为Kimi Flash的替代",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "168"
+      ],
+      "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "混元资源充足过Kimi，且定位为Kimi Flash的替代",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "百川智能",
       "target": "月之暗面",
       "relation_type": "competes_with",
@@ -282,20 +351,55 @@
       "evidences": []
     },
     {
+      "source": "腾讯",
+      "target": "月之暗面",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "混元资源充足过Kimi，且定位为Kimi Flash的替代",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "月之暗面",
       "target": "kimi",
       "relation_type": "develops",
       "type": "develops",
       "label": "月之暗面是Kimi的开发公司",
-      "weight": 2,
+      "weight": 4,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 20,
+      "article_count": 4,
       "evidence_articles": [
         "010",
-        "036"
+        "036",
+        "168",
+        "171"
       ],
       "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "月之暗面是Kimi的开发公司",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "月之暗面开发Kimi大模型",
+          "weight": 1
+        },
         {
           "article_id": "036",
           "title": "灵感式写作",
@@ -480,14 +584,25 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "杨圣让月之暗面再次伟大，指代其创始人身份",
-      "weight": 1,
+      "weight": 2,
       "strength": 5,
-      "effective_weight": 6,
-      "article_count": 1,
+      "effective_weight": 12,
+      "article_count": 2,
       "evidence_articles": [
-        "103"
+        "103",
+        "168"
       ],
       "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "杨植麟（予彤）是月之暗面的创始人",
+          "weight": 1
+        },
         {
           "article_id": "103",
           "title": "Kimi看天讨饭吃",
@@ -548,6 +663,32 @@
           "path": "articles/103_2026-06-10_葬爱咸鱼_Kimi看天讨饭吃.md",
           "date": "2026-06-10",
           "label": "Kimi率先与Manner联名打开思路",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "tripo",
+      "target": "月之暗面",
+      "relation_type": "partners_with",
+      "type": "partners_with",
+      "label": "文章指出月之暗面（Kimi）与Tripo进行强强联合的商业合作",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "文章指出月之暗面（Kimi）与Tripo进行强强联合的商业合作",
           "weight": 1
         }
       ]
@@ -692,14 +833,39 @@
   ],
   "suggested_edges": [
     {
+      "source": "月之暗面",
+      "target": "阿里巴巴",
+      "score": 0.4948,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 2 篇文章；共享 5 个邻居",
+      "evidence_article_ids": [
+        "103",
+        "168"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "claude",
       "target": "月之暗面",
-      "score": 0.4411,
+      "score": 0.434,
       "suggested_relation_type": "related",
       "reason": "共同出现于 2 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "036",
         "103"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "openai",
+      "target": "月之暗面",
+      "score": 0.432,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "103",
+        "171",
+        "173"
       ],
       "status": "suggested"
     }

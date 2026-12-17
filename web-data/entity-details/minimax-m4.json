@@ -1,0 +1,245 @@
+{
+  "node": {
+    "id": "minimax-m4",
+    "name": "Minimax M4",
+    "type": "product",
+    "description": "MiniMax推出的通用大模型，在多项Benchmark中表现优异，支持国产芯片推理",
+    "mention_count": 40,
+    "article_count": 1,
+    "aliases": [
+      "M4",
+      "MiniMax M4"
+    ],
+    "tags": [
+      "Agent",
+      "国产芯片适配",
+      "开源模型"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 40
+      }
+    ],
+    "degree": 9,
+    "composite_weight": 0.1019
+  },
+  "links": [
+    {
+      "source": "kimi-k3-1",
+      "target": "minimax-m4",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中引用SemiAnalysis数据，对比M4在华为950DT上的吞吐与Kimi K3.1在GB300上的表现",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "文中引用SemiAnalysis数据，对比M4在华为950DT上的吞吐与Kimi K3.1在GB300上的表现",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "minimax-m4",
+      "target": "kimi-k3-1",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中引用SemiAnalysis数据，对比M4在华为950DT上的吞吐与Kimi K3.1在GB300上的表现",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "minimax-m4",
+      "target": "seed",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章标题及正文反复讨论MiniMax是否为“民办Seed”，并将两者技术路线（不蒸馏）进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "文章标题及正文反复讨论MiniMax是否为“民办Seed”，并将两者技术路线（不蒸馏）进行类比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "seed",
+      "target": "minimax-m4",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章标题及正文反复讨论MiniMax是否为“民办Seed”，并将两者技术路线（不蒸馏）进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "minimax",
+      "target": "minimax-m4",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "MiniMax M4是MiniMax公司推出的核心产品",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "MiniMax M4是MiniMax公司推出的核心产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "minimax-m4",
+      "target": "华为",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "M4通过架构创新充分利用华为950DT进行推理部署",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "M4通过架构创新充分利用华为950DT进行推理部署",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "minimax-m4",
+      "target": "平头哥",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "M4适配了平头哥真武M890超节点",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "M4适配了平头哥真武M890超节点",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "凯一",
+      "target": "minimax-m4",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "凯一评价“我服了”、“肌肉长得比梁圣还大了”、“伟大”，并制作视觉Bench验证其能力",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "凯一评价“我服了”、“肌肉长得比梁圣还大了”、“伟大”，并制作视觉Bench验证其能力",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "尚晋",
+      "target": "minimax-m4",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "尚晋通过MiuLifeBench测试证明M4在Agent能力上显著领先，属于正面评价",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "尚晋通过MiuLifeBench测试证明M4在Agent能力上显著领先，属于正面评价",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

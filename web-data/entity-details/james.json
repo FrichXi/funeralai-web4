@@ -1,0 +1,85 @@
+{
+  "node": {
+    "id": "james",
+    "name": "James",
+    "type": "person",
+    "description": "Benchmarks' Last Exam项目发起人，前模型公司实习生，致力于Benchmark审计",
+    "mention_count": 3,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "BLE创始人",
+      "Benchmark审计"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "188",
+        "title": "一切Bench都该被Bench",
+        "date": "2026-12-14",
+        "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "permalink": "/articles/188",
+        "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+        "mention_count": 3
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0216
+  },
+  "links": [
+    {
+      "source": "james",
+      "target": "artificial-analysis",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "James撰文及在项目中批评AA榜单被hack、题目不合理且存在数据倒卖现象",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "James撰文及在项目中批评AA榜单被hack、题目不合理且存在数据倒卖现象",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "james",
+      "target": "benchmarks-last-exam",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "James发起并主导了Benchmarks' Last Exam项目的开发与审计工作",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "188"
+      ],
+      "evidences": [
+        {
+          "article_id": "188",
+          "title": "一切Bench都该被Bench",
+          "permalink": "/articles/188",
+          "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
+          "date": "2026-12-14",
+          "label": "James发起并主导了Benchmarks' Last Exam项目的开发与审计工作",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

@@ -3,25 +3,35 @@
     "id": "chatgpt",
     "name": "ChatGPT",
     "type": "product",
-    "description": "OpenAI旗下产品，文中作为通用Agent代表，具备云电脑和邮件预订功能",
-    "mention_count": 100,
-    "article_count": 27,
+    "description": "OpenAI开发的大语言模型产品，文中讨论其6.3 Astra版本及Code to video能力",
+    "mention_count": 147,
+    "article_count": 32,
     "aliases": [
+      "6.3 Astra",
+      "Astra",
+      "ChatGPT 6 Astra",
       "GPT",
       "GPT 5.6 luna",
       "GPT-5.5",
-      "GPT-5.6"
+      "GPT-5.6",
+      "GPT-6",
+      "Opus"
     ],
     "tags": [
       "2C",
       "3D伴游方向",
+      "3D生成",
+      "AI助手",
       "AI医生",
       "AI大模型",
       "AI应用",
       "AI热点",
       "ChatBot",
       "Chatbot",
+      "Code to video",
+      "C端产品",
       "LLM",
+      "OpenAI",
       "SOTA",
       "云端AI",
       "全双工",
@@ -32,14 +42,34 @@
       "搜索",
       "文本生成",
       "竞品",
+      "视频生成",
       "语音模式",
       "超级APP",
       "通用AI",
-      "通用Agent"
+      "通用Agent",
+      "闭源模型"
     ],
-    "references": 27,
-    "source_article_count": 27,
+    "references": 32,
+    "source_article_count": 32,
     "source_articles": [
+      {
+        "article_id": "171",
+        "title": "Kimi开启模型大外包时代",
+        "date": "2026-11-13",
+        "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "permalink": "/articles/171",
+        "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "mention_count": 17
+      },
+      {
+        "article_id": "189",
+        "title": "视频模型的终结与最后的人",
+        "date": "2026-12-15",
+        "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "permalink": "/articles/189",
+        "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "mention_count": 16
+      },
       {
         "article_id": "161",
         "title": "伊朗闭门造AI",
@@ -66,6 +96,15 @@
         "permalink": "/articles/048",
         "markdown_link": "articles/048_2025-12-30_葬爱咸鱼_第一届Manus杯新加坡概念作文大赛.md",
         "mention_count": 8
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 7
       },
       {
         "article_id": "034",
@@ -120,6 +159,15 @@
         "permalink": "/articles/031",
         "markdown_link": "articles/031_2025-10-27_葬爱咸鱼_追忆AI四小龙，热潮是怎么完蛋的.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "166",
+        "title": "梁圣做空Anthropic",
+        "date": "2026-11-06",
+        "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "permalink": "/articles/166",
+        "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+        "mention_count": 2
       },
       {
         "article_id": "113",
@@ -275,6 +323,15 @@
         "mention_count": 6
       },
       {
+        "article_id": "184",
+        "title": "我发起了一场大模型文风整顿运动",
+        "date": "2026-12-08",
+        "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "permalink": "/articles/184",
+        "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "mention_count": 5
+      },
+      {
         "article_id": "111",
         "title": "用豆包办公得坐小孩那桌",
         "date": "2026-06-25",
@@ -284,10 +341,49 @@
         "mention_count": 2
       }
     ],
-    "degree": 46,
-    "composite_weight": 0.4932
+    "degree": 59,
+    "composite_weight": 0.5787
   },
   "links": [
+    {
+      "source": "astra",
+      "target": "chatgpt",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Astra是GPT系列中少了很多密集排比问题的特例",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "184"
+      ],
+      "evidences": [
+        {
+          "article_id": "184",
+          "title": "我发起了一场大模型文风整顿运动",
+          "permalink": "/articles/184",
+          "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "date": "2026-12-08",
+          "label": "Astra是GPT系列中少了很多密集排比问题的特例",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "chatgpt",
+      "target": "astra",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Astra是GPT系列中少了很多密集排比问题的特例",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "chatgpt",
       "target": "chatgpt-deep-research",
@@ -507,6 +603,43 @@
     },
     {
       "source": "chatgpt",
+      "target": "kimi",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到Kimi平替Claude/GPT，宣传片蒸馏自Claude",
+      "weight": 2,
+      "strength": 2,
+      "effective_weight": 6,
+      "article_count": 2,
+      "evidence_articles": [
+        "168",
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "文章通过多个案例详细对比了Kimi与ChatGPT在3D游戏生成方面的效果差异",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "文中提到Kimi平替Claude/GPT，宣传片蒸馏自Claude",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "chatgpt",
       "target": "manus",
       "relation_type": "compares_to",
       "type": "compares_to",
@@ -641,17 +774,28 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "豆包走的是类似ChatGPT的独立产品闭环道路",
-      "weight": 4,
+      "weight": 5,
       "strength": 2,
-      "effective_weight": 12,
-      "article_count": 4,
+      "effective_weight": 15,
+      "article_count": 5,
       "evidence_articles": [
         "031",
         "058",
         "091",
-        "155"
+        "155",
+        "189"
       ],
       "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "作者认为ChatGPT 6.3 Astra生成的视频效果与豆包相当，并未显著超越",
+          "weight": 1
+        },
         {
           "article_id": "155",
           "title": "Personal agent把用户当傻子",
@@ -690,6 +834,32 @@
           "path": "articles/031_2025-10-27_葬爱咸鱼_追忆AI四小龙，热潮是怎么完蛋的.md",
           "date": "2025-10-27",
           "label": "豆包走的是类似ChatGPT的独立产品闭环道路",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "chatgpt",
+      "target": "豆包app",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中分别以豆包App和ChatGPT为例，说明国内外普通人AGI需求已被满足的现状，构成平行对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "166"
+      ],
+      "evidences": [
+        {
+          "article_id": "166",
+          "title": "梁圣做空Anthropic",
+          "permalink": "/articles/166",
+          "markdown_link": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "path": "articles/166_2026-11-06_葬爱咸鱼_梁圣做空Anthropic.md",
+          "date": "2026-11-06",
+          "label": "文中分别以豆包App和ChatGPT为例，说明国内外普通人AGI需求已被满足的现状，构成平行对比",
           "weight": 1
         }
       ]
@@ -849,6 +1019,19 @@
       "evidences": []
     },
     {
+      "source": "kimi",
+      "target": "chatgpt",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到Kimi平替Claude/GPT，宣传片蒸馏自Claude",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "manus",
       "target": "chatgpt",
       "relation_type": "compares_to",
@@ -927,6 +1110,19 @@
       "evidences": []
     },
     {
+      "source": "豆包app",
+      "target": "chatgpt",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中分别以豆包App和ChatGPT为例，说明国内外普通人AGI需求已被满足的现状，构成平行对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "chatgpt",
       "target": "claude",
       "relation_type": "competes_with",
@@ -991,6 +1187,32 @@
     },
     {
       "source": "chatgpt",
+      "target": "dario-amodei",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "作为Anthropic CEO，Dario Amodei代表的公司与OpenAI/ChatGPT存在竞争关系，文中将其并列提及",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "189"
+      ],
+      "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "作为Anthropic CEO，Dario Amodei代表的公司与OpenAI/ChatGPT存在竞争关系，文中将其并列提及",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "chatgpt",
       "target": "gemini",
       "relation_type": "competes_with",
       "type": "competes_with",
@@ -1011,6 +1233,32 @@
           "path": "articles/009_2025-06-28_葬爱咸鱼_阶跃星辰没有新闻.md",
           "date": "2025-06-28",
           "label": "同属于用户会选择的顶级大模型竞品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "chatgpt",
+      "target": "kimi",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者在3D生成和游戏制作领域存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "两者在3D生成和游戏制作领域存在直接竞争关系",
           "weight": 1
         }
       ]
@@ -1146,11 +1394,37 @@
       "evidences": []
     },
     {
+      "source": "dario-amodei",
+      "target": "chatgpt",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "作为Anthropic CEO，Dario Amodei代表的公司与OpenAI/ChatGPT存在竞争关系，文中将其并列提及",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "gemini",
       "target": "chatgpt",
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同属于用户会选择的顶级大模型竞品",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "kimi",
+      "target": "chatgpt",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者在3D生成和游戏制作领域存在直接竞争关系",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -1216,15 +1490,26 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "文中提及美国先有了ChatGPT moment，OpenAI开创了潮流",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "008",
-        "031"
+        "031",
+        "171"
       ],
       "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "OpenAI是ChatGPT的开发公司（基于常识及文中语境推断）",
+          "weight": 1
+        },
         {
           "article_id": "031",
           "title": "追忆AI四小龙，热潮是怎么完蛋的",
@@ -1243,6 +1528,32 @@
           "path": "articles/008_2025-06-27_葬爱咸鱼_前后不一李开复.md",
           "date": "2025-06-27",
           "label": "文中提及美国先有了ChatGPT moment，OpenAI开创了潮流",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "blender",
+      "target": "chatgpt",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "ChatGPT在生成视频时调用了Blender进行建模和渲染（尽管存在作弊行为）",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "189"
+      ],
+      "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "ChatGPT在生成视频时调用了Blender进行建模和渲染（尽管存在作弊行为）",
           "weight": 1
         }
       ]
@@ -1324,28 +1635,80 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "chatgpt",
+      "target": "tripo",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中描述将ChatGPT连接Tripo以获取高精度3D模型进行Code to video生成",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "189"
+      ],
+      "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "文中描述将ChatGPT连接Tripo以获取高精度3D模型进行Code to video生成",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "sam-altman",
+      "target": "chatgpt",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "Sam Altman是OpenAI CEO，ChatGPT是其公司产品（基于常识及文中语境推断）",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "189"
+      ],
+      "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "Sam Altman是OpenAI CEO，ChatGPT是其公司产品（基于常识及文中语境推断）",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": [
     {
-      "source": "chatgpt",
-      "target": "kimi",
-      "score": 0.8282,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 8 个邻居",
+      "source": "anthropic",
+      "target": "chatgpt",
+      "score": 0.7471,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "030",
+        "031",
         "040",
-        "048",
+        "070",
         "105",
-        "142"
+        "136"
       ],
       "status": "suggested"
     },
     {
       "source": "chatgpt",
       "target": "飞书",
-      "score": 0.6621,
+      "score": 0.6629,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -1358,26 +1721,11 @@
       "status": "suggested"
     },
     {
-      "source": "anthropic",
-      "target": "chatgpt",
-      "score": 0.5984,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "031",
-        "040",
-        "070",
-        "105",
-        "136"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "chatgpt",
       "target": "智谱ai",
-      "score": 0.5567,
+      "score": 0.6163,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "009",
         "070",
@@ -1389,10 +1737,21 @@
     },
     {
       "source": "chatgpt",
+      "target": "glm",
+      "score": 0.5499,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 1 篇文章；共享 7 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "105"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "chatgpt",
       "target": "字节跳动",
-      "score": 0.5456,
+      "score": 0.5389,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 10 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "017",
         "040",

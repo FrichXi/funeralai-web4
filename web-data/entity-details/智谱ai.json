@@ -4,8 +4,8 @@
     "name": "智谱AI",
     "type": "company",
     "description": "被文章推测为“牛来大模型”背后厂商，多次采用匿名打榜营销策略的中国AI公司",
-    "mention_count": 159,
-    "article_count": 29,
+    "mention_count": 160,
+    "article_count": 30,
     "aliases": [
       "Zhipu",
       "智谱",
@@ -40,10 +40,11 @@
       "模型层",
       "清华系",
       "独角兽",
+      "算力采购",
       "编程场景"
     ],
-    "references": 29,
-    "source_article_count": 29,
+    "references": 30,
+    "source_article_count": 30,
     "source_articles": [
       {
         "article_id": "006",
@@ -208,6 +209,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "173",
+        "title": "我宣布美国芯片法案是一张废纸",
+        "date": "2026-11-18",
+        "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "permalink": "/articles/173",
+        "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "159",
         "title": "阶跃手机是投降派",
         "date": "2026-10-21",
@@ -308,7 +318,7 @@
       }
     ],
     "degree": 70,
-    "composite_weight": 0.6965
+    "composite_weight": 0.5718
   },
   "links": [
     {
@@ -369,19 +379,30 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "两者作为表现亮眼的模型厂被并列提及",
-      "weight": 6,
+      "weight": 7,
       "strength": 2,
-      "effective_weight": 18,
-      "article_count": 6,
+      "effective_weight": 21,
+      "article_count": 7,
       "evidence_articles": [
         "089",
         "099",
         "117",
         "134",
         "141",
-        "152"
+        "152",
+        "173"
       ],
       "evidences": [
+        {
+          "article_id": "173",
+          "title": "我宣布美国芯片法案是一张废纸",
+          "permalink": "/articles/173",
+          "markdown_link": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "path": "articles/173_2026-11-18_葬爱咸鱼_我宣布美国芯片法案是一张废纸.md",
+          "date": "2026-11-18",
+          "label": "文中将两者并列为拥有充裕现金、具备海外扫货能力的头部大模型厂商",
+          "weight": 1
+        },
         {
           "article_id": "152",
           "title": "世界模型是上不了桌的另开一桌",
@@ -2040,7 +2061,7 @@
     {
       "source": "claude",
       "target": "智谱ai",
-      "score": 0.8904,
+      "score": 0.8817,
       "suggested_relation_type": "related",
       "reason": "共同出现于 10 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
@@ -2055,7 +2076,7 @@
     {
       "source": "qwen",
       "target": "智谱ai",
-      "score": 0.7881,
+      "score": 0.7829,
       "suggested_relation_type": "related",
       "reason": "共同出现于 9 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -2070,7 +2091,7 @@
     {
       "source": "智谱ai",
       "target": "杨植麟",
-      "score": 0.7071,
+      "score": 0.705,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -2085,7 +2106,7 @@
     {
       "source": "智谱ai",
       "target": "豆包",
-      "score": 0.6648,
+      "score": 0.6632,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2098,17 +2119,17 @@
       "status": "suggested"
     },
     {
-      "source": "codex",
+      "source": "chatgpt",
       "target": "智谱ai",
-      "score": 0.5688,
+      "score": 0.6163,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
+        "009",
+        "070",
         "089",
-        "100",
-        "103",
         "105",
-        "109"
+        "113"
       ],
       "status": "suggested"
     }

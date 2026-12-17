@@ -4,8 +4,8 @@
     "name": "Tripo",
     "type": "company",
     "description": "AI 3D生成公司，开发了Tripo3D产品，近期获得国资投资并计划港股上市",
-    "mention_count": 88,
-    "article_count": 8,
+    "mention_count": 104,
+    "article_count": 10,
     "aliases": [
       "Tirpo",
       "Tripo AI",
@@ -13,18 +13,20 @@
       "VAST"
     ],
     "tags": [
+      "3D建模",
       "3D模型",
       "3D游戏",
       "3D生成",
       "AI 3D",
       "AI公司",
       "AI工具",
+      "API服务",
       "世界模型",
       "港股",
       "赞助方"
     ],
-    "references": 8,
-    "source_article_count": 8,
+    "references": 10,
+    "source_article_count": 10,
     "source_articles": [
       {
         "article_id": "164",
@@ -43,6 +45,15 @@
         "permalink": "/articles/163",
         "markdown_link": "articles/163_2026-11-02_沐秋_AI 3D公司纯在底层互害.md",
         "mention_count": 19
+      },
+      {
+        "article_id": "171",
+        "title": "Kimi开启模型大外包时代",
+        "date": "2026-11-13",
+        "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "permalink": "/articles/171",
+        "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+        "mention_count": 14
       },
       {
         "article_id": "115",
@@ -81,6 +92,15 @@
         "mention_count": 3
       },
       {
+        "article_id": "189",
+        "title": "视频模型的终结与最后的人",
+        "date": "2026-12-15",
+        "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "permalink": "/articles/189",
+        "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "093",
         "title": "在网吧办黑客松才是正经事",
         "date": "2026-05-19",
@@ -99,8 +119,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 23,
-    "composite_weight": 0.3209
+    "degree": 25,
+    "composite_weight": 0.2991
   },
   "links": [
     {
@@ -503,19 +523,56 @@
       ]
     },
     {
-      "source": "kimi",
+      "source": "chatgpt",
       "target": "tripo",
       "relation_type": "integrates_with",
       "type": "integrates_with",
-      "label": "Kimi work调用了Tripo的3D生成能力",
+      "label": "文中描述将ChatGPT连接Tripo以获取高精度3D模型进行Code to video生成",
       "weight": 1,
       "strength": 2,
       "effective_weight": 3,
       "article_count": 1,
       "evidence_articles": [
-        "163"
+        "189"
       ],
       "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "文中描述将ChatGPT连接Tripo以获取高精度3D模型进行Code to video生成",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "kimi",
+      "target": "tripo",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Kimi work调用了Tripo的3D生成能力",
+      "weight": 2,
+      "strength": 2,
+      "effective_weight": 6,
+      "article_count": 2,
+      "evidence_articles": [
+        "163",
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "Kimi在生成人物/动物3D模型时调用Tripo服务",
+          "weight": 1
+        },
         {
           "article_id": "163",
           "title": "AI 3D公司纯在底层互害",
@@ -566,6 +623,32 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "tripo",
+      "target": "月之暗面",
+      "relation_type": "partners_with",
+      "type": "partners_with",
+      "label": "文章指出月之暗面（Kimi）与Tripo进行强强联合的商业合作",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "171"
+      ],
+      "evidences": [
+        {
+          "article_id": "171",
+          "title": "Kimi开启模型大外包时代",
+          "permalink": "/articles/171",
+          "markdown_link": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "path": "articles/171_2026-11-13_骡子马_Kimi开启模型大外包时代.md",
+          "date": "2026-11-13",
+          "label": "文章指出月之暗面（Kimi）与Tripo进行强强联合的商业合作",
+          "weight": 1
+        }
+      ]
     },
     {
       "source": "tripo",
@@ -624,9 +707,9 @@
     {
       "source": "minimax",
       "target": "tripo",
-      "score": 0.5065,
+      "score": 0.5752,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "100",
         "152",

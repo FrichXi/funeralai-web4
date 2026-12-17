@@ -1,0 +1,60 @@
+{
+  "node": {
+    "id": "xiaomi",
+    "name": "Xiaomi",
+    "type": "company",
+    "description": "MiMo模型开发商，在本次评测中排名倒数第一",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [
+      "小米"
+    ],
+    "tags": [
+      "大模型厂商"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "187",
+        "title": "发一个模型通人性Benchmark",
+        "date": "2026-12-13",
+        "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+        "permalink": "/articles/187",
+        "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0122
+  },
+  "links": [
+    {
+      "source": "xiaomi",
+      "target": "mimo-v2-6-pro",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "小米开发MiMo V2.6 Pro模型",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "187"
+      ],
+      "evidences": [
+        {
+          "article_id": "187",
+          "title": "发一个模型通人性Benchmark",
+          "permalink": "/articles/187",
+          "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "date": "2026-12-13",
+          "label": "小米开发MiMo V2.6 Pro模型",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

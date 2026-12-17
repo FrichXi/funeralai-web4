@@ -3,17 +3,38 @@
     "id": "凯一",
     "name": "凯一",
     "type": "person",
-    "description": "在文中对Seed模型测试表现及能力倾向进行解释和辩护的人",
-    "mention_count": 3,
-    "article_count": 2,
+    "description": "AI行业评论者，对MiniMax M4进行了视觉Bench测试并给予高度评价",
+    "mention_count": 12,
+    "article_count": 4,
     "aliases": [],
     "tags": [
+      "Agent评测专家",
+      "测评者",
       "测试者",
-      "知情人"
+      "知情人",
+      "行业KOL"
     ],
-    "references": 2,
-    "source_article_count": 2,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
+      {
+        "article_id": "183",
+        "title": "MiniMax复活",
+        "date": "2026-12-04",
+        "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "permalink": "/articles/183",
+        "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+        "mention_count": 5
+      },
+      {
+        "article_id": "176",
+        "title": "Agent大评测指南",
+        "date": "2026-11-23",
+        "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "permalink": "/articles/176",
+        "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+        "mention_count": 4
+      },
       {
         "article_id": "110",
         "title": "葬AI基准测试更新：Seed 2.1 Pro急需摆脱平庸的重力",
@@ -33,8 +54,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 5,
-    "composite_weight": 0.0404
+    "degree": 9,
+    "composite_weight": 0.0819
   },
   "links": [
     {
@@ -117,6 +138,32 @@
     },
     {
       "source": "凯一",
+      "target": "minimax-m4",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "凯一评价“我服了”、“肌肉长得比梁圣还大了”、“伟大”，并制作视觉Bench验证其能力",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "183"
+      ],
+      "evidences": [
+        {
+          "article_id": "183",
+          "title": "MiniMax复活",
+          "permalink": "/articles/183",
+          "markdown_link": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "path": "articles/183_2026-12-04_葬爱咸鱼_MiniMax复活.md",
+          "date": "2026-12-04",
+          "label": "凯一评价“我服了”、“肌肉长得比梁圣还大了”、“伟大”，并制作视觉Bench验证其能力",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "凯一",
       "target": "字节跳动",
       "relation_type": "works_at",
       "type": "works_at",
@@ -137,6 +184,58 @@
           "path": "articles/110_2026-06-24_葬爱咸鱼_葬AI基准测试更新：Seed 2.1 Pro急需摆脱平庸的重力.md",
           "date": "2026-06-24",
           "label": "凯一了解字节内部测试数据并为Seed模型解释，推断为内部员工",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "凯一",
+      "target": "offloop",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "凯一过去半年给Offloop做过评测相关工作或进行过交流",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "176"
+      ],
+      "evidences": [
+        {
+          "article_id": "176",
+          "title": "Agent大评测指南",
+          "permalink": "/articles/176",
+          "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "date": "2026-11-23",
+          "label": "凯一过去半年给Offloop做过评测相关工作或进行过交流",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "凯一",
+      "target": "persom",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "凯一过去半年给Persom做过评测相关工作或进行过交流",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "176"
+      ],
+      "evidences": [
+        {
+          "article_id": "176",
+          "title": "Agent大评测指南",
+          "permalink": "/articles/176",
+          "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "date": "2026-11-23",
+          "label": "凯一过去半年给Persom做过评测相关工作或进行过交流",
           "weight": 1
         }
       ]
@@ -166,30 +265,58 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "凯一",
+      "target": "tabbit-browser",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "凯一过去半年给Tabbit Browser做过评测相关工作或进行过交流",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "176"
+      ],
+      "evidences": [
+        {
+          "article_id": "176",
+          "title": "Agent大评测指南",
+          "permalink": "/articles/176",
+          "markdown_link": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "path": "articles/176_2026-11-23_沐秋_Agent大评测指南.md",
+          "date": "2026-11-23",
+          "label": "凯一过去半年给Tabbit Browser做过评测相关工作或进行过交流",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": [
     {
       "source": "claude",
       "target": "凯一",
-      "score": 0.4736,
+      "score": 0.4828,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "105",
-        "110"
+        "110",
+        "176"
       ],
       "status": "suggested"
     },
     {
-      "source": "qwen",
+      "source": "minimax",
       "target": "凯一",
-      "score": 0.4066,
+      "score": 0.4821,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "105",
-        "110"
+        "110",
+        "183"
       ],
       "status": "suggested"
     }

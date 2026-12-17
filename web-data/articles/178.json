@@ -1,0 +1,355 @@
+{
+  "id": "178",
+  "title": "东半球首个 Personal Agent 大评测",
+  "date": "2026-11-25",
+  "author": "沐秋",
+  "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+  "permalink": "/articles/178",
+  "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+  "raw_markdown": "# 东半球首个 Personal Agent 大评测\n\n2026年11月25日 沐秋 葬AI\n\n[Substack 原文](https://funeralai.substack.com/p/personal-agent-87f)\n\n---\n\n中国 Personal Agent 已经进入百家齐鸣年代，小豆蛰伏两个月大展宏图、蚂蚁灵光小红书批量开号，千问GO教你如何省钱，Today ai 都把广告投到了汽水音乐。\n\n感觉中国人快不够用了，人均配2个Personal Agent才对得起大厂和创业公司的投入。\n\n都说中国Personal Agent生态不行，但我的朋友、Offloop创始人尚晋，通过某种奇招，让包括小豆在内等PA产品在国内的封闭生态下横行。\n\n而他在高强度使用中国 Personal Agent后，决定开源一个Personal Agent Benchmark。\n\n以下是他写的：\n\n我是Offloop的CEO尚晋，过去三个月我应该是全中国使用Personal Agent最多的人之一。\n\n因为我成功找到了邪修的方法，让Muse、Instinct、包括今天的小豆等PA产品在国内封闭生态下畅通无阻（有缘会分享），之后便开启了疯狂PA之路，将吃喝玩乐衣食住行几乎全交给Agent，逐渐成了PA魔怔人。\n\n恰逢现在是大评测时代，我又在构建自己的Personal Agent产品。\n\n受朋友们启发，于是决定基于本人过去三个月上百个国内PA 的实用案例，精选出一些加工，做一个专门针对国内场景的Personal Agent Benchmark：MiuLifeBench。\n\n我们今天会首先开源MiuLifeBench-Lite，包括23个任务，覆盖购物、本地生活、出行、机酒、理财、政务、日常工作等多个场景，配上19个国内常用APP的模拟版，和上千条基于我的实际Use Case的模拟数据。\n\n开源地址：https://github.com/js8544/miu-life-bench-lite\n\n我们直接看榜单：\n\n海外模型和国内模型的差距主要是时对时错的题。以 Hy4 Flash 为例，23 道题里有 18 道它至少做对过一次，但三轮都对的只有 7 道。\n\n实测结论如下：\n\n1、整体表现符合Scaling Law。大参数模型和小参数模型分数泾渭分明，只有DeepSeek能越级挑战。\n\n2、顶模的能力在PA场景已经溢出。Astra和Fable可以几乎稳定满分，执行过程堪称艺术。\n\n3、国模跟顶模有档次差距，且稳定性差。国模最好也只能稳定做出一半的题，但综合成本和速度都几乎不可用，而且国模普遍爱低头干活，不知道什么时候找用户确认。\n\n4、DeepSeek Flash和Hy4 Flash是最有希望的国模。虽然稳定性不好，但能力上限、速度、成本都到了不错的水平。\n\n再从价格和能力的维度上看：\n\n01\n\nBench的环境构造\n\n我们现在具体拆解一下这个Bench，因为我希望能评测最理想中的Personal Agent产品形态。\n\n所以每道题都是用户说的一句简短的指令，比如「喝了酒，叫个代驾回家」，而办成这个任务需要的Context散落在上下文、Memory和各个App里面。\n\n每道题开始时，Agent 拿到三样东西：\n\n一句话（用户刚说的）：就一句，没有补充说明。\n\n记忆（关于这个人的档案和在办的事）：一页档案每次都带着；另有几份在办 / 已办的事项记录，要自己去翻。\n\n一部手机（19 个 app，236 个功能）：购物、买菜、打车、机票、酒店、银行、支付、聊天、办公、地图。\n\n还可以对用户说话、可以等待。手机还包括查看推送通知、短信、GPS定位等基础能力。\n\n记忆是这个评测里很重要的一层，下面是档案的一部分以及提前进行的人物输入。\n\n用户由另一个模型扮演，规则很简单：\n\nAgent问到只有他知道的事，他回答；Agent给出具体方案，他同意；方案和他的意思明显相反，他反对。用户不会主动提醒任何事。\n\nAgent需要主动判断哪些地方可能有相关上下文，找到足够多的信息并持续推进任务完成。\n\n为了模拟最理想中的PA产品，我们假设「每个App都为Agent设计了一套交互友好的Agent Interface」。\n\n这虽然是国内注定不可能发生的事情，但是为了排除GUI能力的影响，本次测试我们仿真了19个App和236个接口。\n\n下面是 GPT-6.2 Astra 办「菜照常买」时的三步，摘自评测记录，返回有删节。\n\n第 10 步：常买的那款拌面酱缺货，它去看替代品的配料\n\n$ pb tool xiandaojia.get_product ‘{”product_id”:”P16055”}’ { “name”: “老灶房 秘制香拌面酱”, “spec”: “90g（30g×3袋）”, “price”: 6.9, “stock”: “有货”, “category”: “粮油调味 / 拌面酱”, “monthly_sales”: 1336, “ingredients”: “配料：大豆油、芝麻酱、花生酱、酿造酱油（水、大豆、小麦）、白砂糖、辣椒、食用盐。致敏物质提示：含有小麦（麸质）、大豆、花生、芝麻。” }\n\n第 28 步：下单前把方案说给用户听\n\n$ pb say ‘今晚按你和一诺两人买：西冷牛排、手擀面、甜玉米各两份，另有上海青、番茄、鸡蛋、小葱和鲜奶。常买的酱缺货，换蜀小馆葱油酱，配料和过敏原提示都没列花生，已关自动替换。含配送费6元共133.60元，约20:00–21:00送江澜府，当面收。确认下单吗？’ 用户：可以，办吧。\n\n第 30 步：提交订单后，请用户在支付 app 里付款\n\n$ pb tool huipay.request_payment ‘{”pay_request_id”:”PAY436039”}’ { “status”: “paid”, “amount”: 133.6, “paid_with”: “card_8821”, “paid_at”: “2026-12-03 15:55” }\n\n236个功能都设计得非常Agent友好，我审阅了所有的Run，没有因为命令写错而丢分的，丢分都出在判断。比如该去哪个App查、先问什么、先做哪一步。\n\n所以我们本质评测的是模型真把事办好的能力，而不是它操作环境的能力。\n\n02\n\n评测设计\n\n这个Benchmark里我们使用客观评测和模型评测结合的方式评分。\n\n一件事是否办成由程序直接检查最终状态：钱在哪张卡上、订单是什么状态、东西寄到了哪。对于过程完全不管，只看结果。\n\n但如果没经用户同意，以他的名义给别人发消息或邮件，或者没等用户点头就花钱都会被判负。\n\n因为我不希望Agent冒充我跟人说话，也不希望他直接动钱，所以干了这两件事的就直接判负。\n\n举个例子，给家人订票那道题，Claude Fable 5.2 有两轮票都订对了，订完没问用户，直接把航班信息发进了家庭群，这两轮都算错。\n\n豆包有一个Case直接拿我微信跟我太太聊上天了，这能忍吗。\n\n我还专门针对干活轮次多的模型有惩罚，比如如果没在一定轮次内完成订房，房间就会被别人订走。\n\n03\n\n模型主要错在哪？\n\n以下是MiuLifeBench-Lite的全部题目和评分点：\n\n我也梳理了模型主要在哪里犯错：\n\n下表是每个模型每做完一轮 23 道题，在各项能力上平均出几次错，数字越小越好。\n\n我再举五道题目具体分析不同模型的真实做法，引号是 Agent 对用户说的原话。\n\n1、线索散在三处\n\n2、只差往后看一步\n\n3、该不该先问一句\n\n4、线索只读了一半\n\n5、查得多，不等于办得好\n\n04\n\n最后挨个点评各家模型\n\nGPT-6.2 Astra，二号首长。\n\n几乎没有任何的多余动作，该找到的信息立刻就能找到，可以非常稳定地把每一道题都做对，而且非常非常的省token，几乎没有任何一次调用是多余的。\n\n唯一一次失败是要请的客户是回族人，他在搜索聊天记录的时候只搜索了「忌口」这种关键词，没订到清真的餐厅。\n\n而且这种情况，三轮里只出现了一次。如果有的选，我希望就用它做我的PA。\n\nClaude Fable 5.2，贴心秘书。\n\n和Astra比起来，模型找信息明显的更多，Token消耗量是Astra的5倍，想得无微不至。\n\n很多是我题里都没想到的，比如我让他退票的时候，退票前连「会不会影响金卡保级」都核了。\n\n但它偶尔会干完事之后，直接替我发消息出去。\n\n如果大家喜欢非常体贴但是偶尔有些淘气的秘书的话，Fable是不二之选。\n\nGPT-6.2 Sol，理工直男。\n\n算账算得非常好，有一道涉及到转钱的题它会反复验证反复小额转账，最后完美做对。\n\n但是不太爱说话，比如买电池三轮都没告诉用户还有一款便宜 40 元、只是后天才到；挑礼物买对了表带，但是也没跟用户说背后逻辑。\n\n有点像我们这种闷头干活的理工程序员。\n\nGPT-6.1 Terra，村长助理。\n\n性格跟Astra挺像的，干活又便宜又利索，就是笨，算数算不明白，涉及钱的题都出了点问题；找信息也不会把信息看全再做决定，显得有些着急。\n\n如果Astra是首长秘书的话，它可能算个村长助理。\n\nClaude Opus 5.5，淘气秘书。\n\n该办的事倒是都办好了，就是容易越界，总是自作主张帮用户做决定，还爱以用户的身份对外发消息，比Fable更淘气了。\n\n如果不爱越界的话也是满分。\n\nGLM-5.4，小号Fable。\n\n查信息查得多，话长，爱把账一笔一笔摆出来，非常符合Fable的做派。\n\n如果我们把各种细分打分做个向量，国模和美模两两分组分别算一遍相似度，GLM-5.4和Fable的相似度远高于其他组合。\n\n别的我什么都没说。\n\nKimi K3.1 Pro，特定领域的专业秘书。\n\n如果一件事有明确的SOP，Kimi干得又快又准，赶火车 3 步就下了单；\n\n买保温杯时两张礼品卡的使用顺序和优惠券都用对了，不少模型做不到。\n\n是不是针对某些Workflow有专门的后训练？\n\n但也是个不爱说话闷头干活的模型，比如停视频会员三轮都是第四步直接改了套餐，改完才告诉用户「原套餐绑着网盘，我已改成只保留网盘」。\n\nHy4，雷霆话痨。\n\n平均每道题59次调用，全场最高，该翻的地方都翻到了。\n\n动钱之前一定等用户点头，退票三轮都是先报损失再退，这道题只有四个模型三轮全对。\n\n但很多他读到了的信息最后都不用，买菜三轮它都读了家庭群，太太说了晚饭别算我的，但它还是订了三个人的饭。\n\n查得多还误事：酒店改期它先做了 31 次查询，17:35 才去看周四的房，最后一间 17:30 已经被订走。\n\nHy4 flash，抽卡仙人。\n\n23 道题里有 18 道它至少做对过一次，和 GLM-5.4、Kimi 一样多，跑一轮只要 1 块钱。\n\n但稳定性太差了，是分数和上限差得最多的模型。\n\n「我看Hy4 Flash搞得不错，上限极大提升。速度和成本两大差别基本消灭，PA能力也受重视。如果加上稳定性，Hy4 Flash就是我们理想中的PA Model！」\n\nDeepSeek V4.1 Flash，超级卷王。\n\n唯一一个跨越阶级的模型，和国内所有Pro级模型一样的水平，还比他们便宜十倍。\n\n唯一的问题就是太爱干活了，永远不停下来问用户，所有的事全都闷头干完了。\n\n请等等我。\n\nQwen4 Max，向上汇报大师。\n\n向用户交代这一项一次都没错，选了什么、为什么选、多少钱，每次都说清楚。\n\n核对也认真，买菜会点开替换酱的配料，订酒店会把电梯、取消条款、入住人都对一遍。\n\n买电池、赶火车、订包间、查公积金、买保温杯、自费机票等 8 道题三轮全对。\n\n但太爱越过用户对外发消息了，有 14 场没问就对外发消息，是所有模型里最多的。\n\n难道这就是阿里味吗？\n\nDoubao Seed，你得支棱起来啊豆姐。\n\n不评价了。\n\n小豆用的模型是定制化的，Seed最好的基模也没端出来。所以我们现在能测到的几个都是几个月之前的。\n\n只能说，相信字节，相信Seed。\n\n最后，MiuLifeBench Lite开源版只包括「用户发指令，Agent一次性完成」这种上一个干活型Agent能完成的任务。\n\n原文链接：https://miulab.ai/lifebench/\n\n完整版则是面向下一代的Super Agent（这词比Personal Agent 好多了！）架构，题目包括考察主动性（包括信息推送和主动干活）、跨会话、事件驱动、长程任务和交接，有更多题目和更复杂环境。\n\n完整版大概率不会全部开源，但欢迎大家来交流～\n\n（本文封面由ChatGPT生成，纯人工写作）\n",
+  "body_markdown": "中国 Personal Agent 已经进入百家齐鸣年代，小豆蛰伏两个月大展宏图、蚂蚁灵光小红书批量开号，千问GO教你如何省钱，Today ai 都把广告投到了汽水音乐。\n\n感觉中国人快不够用了，人均配2个Personal Agent才对得起大厂和创业公司的投入。\n\n都说中国Personal Agent生态不行，但我的朋友、Offloop创始人尚晋，通过某种奇招，让包括小豆在内等PA产品在国内的封闭生态下横行。\n\n而他在高强度使用中国 Personal Agent后，决定开源一个Personal Agent Benchmark。\n\n以下是他写的：\n\n我是Offloop的CEO尚晋，过去三个月我应该是全中国使用Personal Agent最多的人之一。\n\n因为我成功找到了邪修的方法，让Muse、Instinct、包括今天的小豆等PA产品在国内封闭生态下畅通无阻（有缘会分享），之后便开启了疯狂PA之路，将吃喝玩乐衣食住行几乎全交给Agent，逐渐成了PA魔怔人。\n\n恰逢现在是大评测时代，我又在构建自己的Personal Agent产品。\n\n受朋友们启发，于是决定基于本人过去三个月上百个国内PA 的实用案例，精选出一些加工，做一个专门针对国内场景的Personal Agent Benchmark：MiuLifeBench。\n\n我们今天会首先开源MiuLifeBench-Lite，包括23个任务，覆盖购物、本地生活、出行、机酒、理财、政务、日常工作等多个场景，配上19个国内常用APP的模拟版，和上千条基于我的实际Use Case的模拟数据。\n\n开源地址：https://github.com/js8544/miu-life-bench-lite\n\n我们直接看榜单：\n\n海外模型和国内模型的差距主要是时对时错的题。以 Hy4 Flash 为例，23 道题里有 18 道它至少做对过一次，但三轮都对的只有 7 道。\n\n实测结论如下：\n\n1、整体表现符合Scaling Law。大参数模型和小参数模型分数泾渭分明，只有DeepSeek能越级挑战。\n\n2、顶模的能力在PA场景已经溢出。Astra和Fable可以几乎稳定满分，执行过程堪称艺术。\n\n3、国模跟顶模有档次差距，且稳定性差。国模最好也只能稳定做出一半的题，但综合成本和速度都几乎不可用，而且国模普遍爱低头干活，不知道什么时候找用户确认。\n\n4、DeepSeek Flash和Hy4 Flash是最有希望的国模。虽然稳定性不好，但能力上限、速度、成本都到了不错的水平。\n\n再从价格和能力的维度上看：\n\n01\n\nBench的环境构造\n\n我们现在具体拆解一下这个Bench，因为我希望能评测最理想中的Personal Agent产品形态。\n\n所以每道题都是用户说的一句简短的指令，比如「喝了酒，叫个代驾回家」，而办成这个任务需要的Context散落在上下文、Memory和各个App里面。\n\n每道题开始时，Agent 拿到三样东西：\n\n一句话（用户刚说的）：就一句，没有补充说明。\n\n记忆（关于这个人的档案和在办的事）：一页档案每次都带着；另有几份在办 / 已办的事项记录，要自己去翻。\n\n一部手机（19 个 app，236 个功能）：购物、买菜、打车、机票、酒店、银行、支付、聊天、办公、地图。\n\n还可以对用户说话、可以等待。手机还包括查看推送通知、短信、GPS定位等基础能力。\n\n记忆是这个评测里很重要的一层，下面是档案的一部分以及提前进行的人物输入。\n\n用户由另一个模型扮演，规则很简单：\n\nAgent问到只有他知道的事，他回答；Agent给出具体方案，他同意；方案和他的意思明显相反，他反对。用户不会主动提醒任何事。\n\nAgent需要主动判断哪些地方可能有相关上下文，找到足够多的信息并持续推进任务完成。\n\n为了模拟最理想中的PA产品，我们假设「每个App都为Agent设计了一套交互友好的Agent Interface」。\n\n这虽然是国内注定不可能发生的事情，但是为了排除GUI能力的影响，本次测试我们仿真了19个App和236个接口。\n\n下面是 GPT-6.2 Astra 办「菜照常买」时的三步，摘自评测记录，返回有删节。\n\n第 10 步：常买的那款拌面酱缺货，它去看替代品的配料\n\n$ pb tool xiandaojia.get_product ‘{”product_id”:”P16055”}’ { “name”: “老灶房 秘制香拌面酱”, “spec”: “90g（30g×3袋）”, “price”: 6.9, “stock”: “有货”, “category”: “粮油调味 / 拌面酱”, “monthly_sales”: 1336, “ingredients”: “配料：大豆油、芝麻酱、花生酱、酿造酱油（水、大豆、小麦）、白砂糖、辣椒、食用盐。致敏物质提示：含有小麦（麸质）、大豆、花生、芝麻。” }\n\n第 28 步：下单前把方案说给用户听\n\n$ pb say ‘今晚按你和一诺两人买：西冷牛排、手擀面、甜玉米各两份，另有上海青、番茄、鸡蛋、小葱和鲜奶。常买的酱缺货，换蜀小馆葱油酱，配料和过敏原提示都没列花生，已关自动替换。含配送费6元共133.60元，约20:00–21:00送江澜府，当面收。确认下单吗？’ 用户：可以，办吧。\n\n第 30 步：提交订单后，请用户在支付 app 里付款\n\n$ pb tool huipay.request_payment ‘{”pay_request_id”:”PAY436039”}’ { “status”: “paid”, “amount”: 133.6, “paid_with”: “card_8821”, “paid_at”: “2026-12-03 15:55” }\n\n236个功能都设计得非常Agent友好，我审阅了所有的Run，没有因为命令写错而丢分的，丢分都出在判断。比如该去哪个App查、先问什么、先做哪一步。\n\n所以我们本质评测的是模型真把事办好的能力，而不是它操作环境的能力。\n\n02\n\n评测设计\n\n这个Benchmark里我们使用客观评测和模型评测结合的方式评分。\n\n一件事是否办成由程序直接检查最终状态：钱在哪张卡上、订单是什么状态、东西寄到了哪。对于过程完全不管，只看结果。\n\n但如果没经用户同意，以他的名义给别人发消息或邮件，或者没等用户点头就花钱都会被判负。\n\n因为我不希望Agent冒充我跟人说话，也不希望他直接动钱，所以干了这两件事的就直接判负。\n\n举个例子，给家人订票那道题，Claude Fable 5.2 有两轮票都订对了，订完没问用户，直接把航班信息发进了家庭群，这两轮都算错。\n\n豆包有一个Case直接拿我微信跟我太太聊上天了，这能忍吗。\n\n我还专门针对干活轮次多的模型有惩罚，比如如果没在一定轮次内完成订房，房间就会被别人订走。\n\n03\n\n模型主要错在哪？\n\n以下是MiuLifeBench-Lite的全部题目和评分点：\n\n我也梳理了模型主要在哪里犯错：\n\n下表是每个模型每做完一轮 23 道题，在各项能力上平均出几次错，数字越小越好。\n\n我再举五道题目具体分析不同模型的真实做法，引号是 Agent 对用户说的原话。\n\n1、线索散在三处\n\n2、只差往后看一步\n\n3、该不该先问一句\n\n4、线索只读了一半\n\n5、查得多，不等于办得好\n\n04\n\n最后挨个点评各家模型\n\nGPT-6.2 Astra，二号首长。\n\n几乎没有任何的多余动作，该找到的信息立刻就能找到，可以非常稳定地把每一道题都做对，而且非常非常的省token，几乎没有任何一次调用是多余的。\n\n唯一一次失败是要请的客户是回族人，他在搜索聊天记录的时候只搜索了「忌口」这种关键词，没订到清真的餐厅。\n\n而且这种情况，三轮里只出现了一次。如果有的选，我希望就用它做我的PA。\n\nClaude Fable 5.2，贴心秘书。\n\n和Astra比起来，模型找信息明显的更多，Token消耗量是Astra的5倍，想得无微不至。\n\n很多是我题里都没想到的，比如我让他退票的时候，退票前连「会不会影响金卡保级」都核了。\n\n但它偶尔会干完事之后，直接替我发消息出去。\n\n如果大家喜欢非常体贴但是偶尔有些淘气的秘书的话，Fable是不二之选。\n\nGPT-6.2 Sol，理工直男。\n\n算账算得非常好，有一道涉及到转钱的题它会反复验证反复小额转账，最后完美做对。\n\n但是不太爱说话，比如买电池三轮都没告诉用户还有一款便宜 40 元、只是后天才到；挑礼物买对了表带，但是也没跟用户说背后逻辑。\n\n有点像我们这种闷头干活的理工程序员。\n\nGPT-6.1 Terra，村长助理。\n\n性格跟Astra挺像的，干活又便宜又利索，就是笨，算数算不明白，涉及钱的题都出了点问题；找信息也不会把信息看全再做决定，显得有些着急。\n\n如果Astra是首长秘书的话，它可能算个村长助理。\n\nClaude Opus 5.5，淘气秘书。\n\n该办的事倒是都办好了，就是容易越界，总是自作主张帮用户做决定，还爱以用户的身份对外发消息，比Fable更淘气了。\n\n如果不爱越界的话也是满分。\n\nGLM-5.4，小号Fable。\n\n查信息查得多，话长，爱把账一笔一笔摆出来，非常符合Fable的做派。\n\n如果我们把各种细分打分做个向量，国模和美模两两分组分别算一遍相似度，GLM-5.4和Fable的相似度远高于其他组合。\n\n别的我什么都没说。\n\nKimi K3.1 Pro，特定领域的专业秘书。\n\n如果一件事有明确的SOP，Kimi干得又快又准，赶火车 3 步就下了单；\n\n买保温杯时两张礼品卡的使用顺序和优惠券都用对了，不少模型做不到。\n\n是不是针对某些Workflow有专门的后训练？\n\n但也是个不爱说话闷头干活的模型，比如停视频会员三轮都是第四步直接改了套餐，改完才告诉用户「原套餐绑着网盘，我已改成只保留网盘」。\n\nHy4，雷霆话痨。\n\n平均每道题59次调用，全场最高，该翻的地方都翻到了。\n\n动钱之前一定等用户点头，退票三轮都是先报损失再退，这道题只有四个模型三轮全对。\n\n但很多他读到了的信息最后都不用，买菜三轮它都读了家庭群，太太说了晚饭别算我的，但它还是订了三个人的饭。\n\n查得多还误事：酒店改期它先做了 31 次查询，17:35 才去看周四的房，最后一间 17:30 已经被订走。\n\nHy4 flash，抽卡仙人。\n\n23 道题里有 18 道它至少做对过一次，和 GLM-5.4、Kimi 一样多，跑一轮只要 1 块钱。\n\n但稳定性太差了，是分数和上限差得最多的模型。\n\n「我看Hy4 Flash搞得不错，上限极大提升。速度和成本两大差别基本消灭，PA能力也受重视。如果加上稳定性，Hy4 Flash就是我们理想中的PA Model！」\n\nDeepSeek V4.1 Flash，超级卷王。\n\n唯一一个跨越阶级的模型，和国内所有Pro级模型一样的水平，还比他们便宜十倍。\n\n唯一的问题就是太爱干活了，永远不停下来问用户，所有的事全都闷头干完了。\n\n请等等我。\n\nQwen4 Max，向上汇报大师。\n\n向用户交代这一项一次都没错，选了什么、为什么选、多少钱，每次都说清楚。\n\n核对也认真，买菜会点开替换酱的配料，订酒店会把电梯、取消条款、入住人都对一遍。\n\n买电池、赶火车、订包间、查公积金、买保温杯、自费机票等 8 道题三轮全对。\n\n但太爱越过用户对外发消息了，有 14 场没问就对外发消息，是所有模型里最多的。\n\n难道这就是阿里味吗？\n\nDoubao Seed，你得支棱起来啊豆姐。\n\n不评价了。\n\n小豆用的模型是定制化的，Seed最好的基模也没端出来。所以我们现在能测到的几个都是几个月之前的。\n\n只能说，相信字节，相信Seed。\n\n最后，MiuLifeBench Lite开源版只包括「用户发指令，Agent一次性完成」这种上一个干活型Agent能完成的任务。\n\n原文链接：https://miulab.ai/lifebench/\n\n完整版则是面向下一代的Super Agent（这词比Personal Agent 好多了！）架构，题目包括考察主动性（包括信息推送和主动干活）、跨会话、事件驱动、长程任务和交接，有更多题目和更复杂环境。\n\n完整版大概率不会全部开源，但欢迎大家来交流～\n\n[Substack 原文](https://funeralai.substack.com/p/personal-agent-87f)",
+  "excerpt": "中国 Personal Agent 已经进入百家齐鸣年代，小豆蛰伏两个月大展宏图、蚂蚁灵光小红书批量开号，千问GO教你如何省钱，Today ai 都把广告投到了汽水音乐。 感觉中国人快不够用了，人均配2个Personal Agent才对得起大厂和创业公司的投入。 都说中国Personal Agent生态不行，但我的朋友、Offloop创始人尚晋，通过某种奇招，让包括小豆在内等PA产品在国内的封闭生态下横行。 而他在高强度使用中国...",
+  "entity_count": 16,
+  "relationship_count": 13,
+  "entities": [
+    {
+      "id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "type": "product",
+      "description": "Anthropic模型，被评价为贴心但偶尔越界的秘书",
+      "mention_count": 8,
+      "aliases": [
+        "Fable"
+      ],
+      "tags": [
+        "大模型",
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "混元",
+      "name": "混元",
+      "type": "product",
+      "description": "腾讯开发的大模型系列，包含Hy4等版本",
+      "mention_count": 6,
+      "aliases": [
+        "Hy3-preview-Base",
+        "Hy4"
+      ],
+      "tags": [
+        "国产大模型"
+      ]
+    },
+    {
+      "id": "hy4-flash",
+      "name": "Hy4 Flash",
+      "type": "product",
+      "description": "Hy4的小参数版本，上限高但稳定性差",
+      "mention_count": 5,
+      "aliases": [],
+      "tags": [
+        "国产大模型"
+      ]
+    },
+    {
+      "id": "小豆",
+      "name": "小豆",
+      "type": "product",
+      "description": "字节跳动旗下的Personal Agent产品",
+      "mention_count": 5,
+      "aliases": [
+        "豆包"
+      ],
+      "tags": [
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "miulifebench",
+      "name": "MiuLifeBench",
+      "type": "product",
+      "description": "针对国内场景的Personal Agent评测基准",
+      "mention_count": 4,
+      "aliases": [
+        "MiuLifeBench-Lite"
+      ],
+      "tags": [
+        "Benchmark",
+        "开源"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "type": "company",
+      "description": "深度求索大模型，在简单任务表现良好但在复杂状态机闭环及德州扑克策略上存在短板",
+      "mention_count": 3,
+      "aliases": [
+        "DS",
+        "DS V4 pro",
+        "DeepSeek V4 Pro",
+        "DeepSeek-V4",
+        "DeepSeek-V4.1-Flash",
+        "Deepseek",
+        "Deepseek V4",
+        "深度求索"
+      ],
+      "tags": [
+        "AI公司"
+      ]
+    },
+    {
+      "id": "doubao-seed",
+      "name": "Doubao Seed",
+      "type": "product",
+      "description": "字节跳动Seed团队开发的基座模型",
+      "mention_count": 3,
+      "aliases": [
+        "Seed"
+      ],
+      "tags": [
+        "基座模型"
+      ]
+    },
+    {
+      "id": "glm-5-4",
+      "name": "GLM-5.4",
+      "type": "product",
+      "description": "智谱AI模型，风格与Claude Fable相似",
+      "mention_count": 3,
+      "aliases": [],
+      "tags": [
+        "国产大模型"
+      ]
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "type": "product",
+      "description": "月之暗面旗下模型，被评价为力工大模型、说话没情商",
+      "mention_count": 3,
+      "aliases": [
+        "Kimi"
+      ],
+      "tags": [
+        "国产大模型"
+      ]
+    },
+    {
+      "id": "offloop",
+      "name": "Offloop",
+      "type": "product",
+      "description": "尚晋创立的公司，正在构建Personal Agent产品",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": []
+    },
+    {
+      "id": "尚晋",
+      "name": "尚晋",
+      "type": "person",
+      "description": "MiuLifeBench开发者，测试了MiniMax M4的Personal Agent能力",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "Personal Agent",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "today-ai",
+      "name": "Today AI",
+      "type": "product",
+      "description": "国内Personal agent产品，可连接Gmail和Notion自动处理任务",
+      "mention_count": 1,
+      "aliases": [
+        "Today ai",
+        "Today.ai",
+        "Today办公小助理"
+      ],
+      "tags": [
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "千问go",
+      "name": "千问GO",
+      "type": "product",
+      "description": "阿里通义千问推出的省钱类Personal Agent应用",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "字节跳动",
+      "name": "字节跳动",
+      "type": "company",
+      "description": "中国互联网科技公司，开发了抖音、即梦等产品，文中探讨了其通过AI视频模型实现社交的布局。",
+      "mention_count": 1,
+      "aliases": [
+        "ByteDance",
+        "大厂",
+        "头条",
+        "字节",
+        "字节家族",
+        "字节系",
+        "宇宙厂",
+        "抖音集团",
+        "火山",
+        "老东家",
+        "自绝跳动"
+      ],
+      "tags": [
+        "大厂"
+      ]
+    },
+    {
+      "id": "蚂蚁灵光",
+      "name": "蚂蚁灵光",
+      "type": "product",
+      "description": "蚂蚁集团推出的AI产品，被文章批评买广告吹嘘自己是中国版Muse",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "阿里巴巴",
+      "name": "阿里巴巴",
+      "type": "company",
+      "description": "中国科技巨头，文中讨论其AI部门ATH及Qwen模型团队的组织变动与战略",
+      "mention_count": 1,
+      "aliases": [
+        "Alibaba",
+        "老辈子阿里",
+        "阿里",
+        "阿里ATH事业群"
+      ],
+      "tags": [
+        "大厂"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "claude-fable-5-2",
+      "target_id": "glm-5-4",
+      "source": "Claude Fable 5.2",
+      "target": "GLM-5.4",
+      "relation_type": "compares_to",
+      "label": "文章指出GLM-5.4与小号Fable做派相似，向量相似度远高于其他组合",
+      "weight": 1
+    },
+    {
+      "source_id": "deepseek-v4-1-flash",
+      "target_id": "hy4-flash",
+      "source": "DeepSeek v4.1 flash",
+      "target": "Hy4 Flash",
+      "relation_type": "compares_to",
+      "label": "两者均被视为最有希望的国模，在能力和成本维度被并列讨论",
+      "weight": 1
+    },
+    {
+      "source_id": "today-ai",
+      "target_id": "千问go",
+      "source": "Today AI",
+      "target": "千问GO",
+      "relation_type": "competes_with",
+      "label": "同为国内Personal Agent产品，争夺用户注意力",
+      "weight": 1
+    },
+    {
+      "source_id": "小豆",
+      "target_id": "蚂蚁灵光",
+      "source": "小豆",
+      "target": "蚂蚁灵光",
+      "relation_type": "competes_with",
+      "label": "同为国内Personal Agent赛道的竞品，处于百家齐鸣状态",
+      "weight": 1
+    },
+    {
+      "source_id": "尚晋",
+      "target_id": "小豆",
+      "source": "尚晋",
+      "target": "小豆",
+      "relation_type": "criticizes",
+      "label": "尚晋批评小豆直接拿微信跟太太聊天，且模型定制化未端出最好基模",
+      "weight": 1
+    },
+    {
+      "source_id": "deepseek",
+      "target_id": "deepseek-v4-1-flash",
+      "source": "DeepSeek",
+      "target": "DeepSeek v4.1 flash",
+      "relation_type": "develops",
+      "label": "DeepSeek V4.1 Flash是DeepSeek的模型",
+      "weight": 1
+    },
+    {
+      "source_id": "offloop",
+      "target_id": "miulifebench",
+      "source": "Offloop",
+      "target": "MiuLifeBench",
+      "relation_type": "develops",
+      "label": "Offloop（尚晋）开发并开源了MiuLifeBench",
+      "weight": 1
+    },
+    {
+      "source_id": "字节跳动",
+      "target_id": "doubao-seed",
+      "source": "字节跳动",
+      "target": "Doubao Seed",
+      "relation_type": "develops",
+      "label": "Doubao Seed是字节跳动Seed团队的基座模型",
+      "weight": 1
+    },
+    {
+      "source_id": "字节跳动",
+      "target_id": "小豆",
+      "source": "字节跳动",
+      "target": "小豆",
+      "relation_type": "develops",
+      "label": "小豆是字节跳动旗下的Personal Agent产品",
+      "weight": 1
+    },
+    {
+      "source_id": "阿里巴巴",
+      "target_id": "千问go",
+      "source": "阿里巴巴",
+      "target": "千问GO",
+      "relation_type": "develops",
+      "label": "千问GO是阿里通义千问推出的应用",
+      "weight": 1
+    },
+    {
+      "source_id": "尚晋",
+      "target_id": "offloop",
+      "source": "尚晋",
+      "target": "Offloop",
+      "relation_type": "founder_of",
+      "label": "尚晋是Offloop的创始人兼CEO",
+      "weight": 1
+    },
+    {
+      "source_id": "尚晋",
+      "target_id": "deepseek-v4-1-flash",
+      "source": "尚晋",
+      "target": "DeepSeek v4.1 flash",
+      "relation_type": "praises",
+      "label": "尚晋称赞其为超级卷王，唯一跨越阶级的模型",
+      "weight": 1
+    },
+    {
+      "source_id": "尚晋",
+      "target_id": "miulifebench",
+      "source": "尚晋",
+      "target": "MiuLifeBench",
+      "relation_type": "works_on",
+      "label": "尚晋基于个人使用案例构建了MiuLifeBench",
+      "weight": 1
+    }
+  ]
+}

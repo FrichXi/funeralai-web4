@@ -4,8 +4,8 @@
     "name": "豆包",
     "type": "product",
     "description": "字节跳动旗下的AI聊天机器人，文中被视为国内Personal agent的实际第一名",
-    "mention_count": 293,
-    "article_count": 33,
+    "mention_count": 298,
+    "article_count": 36,
     "aliases": [
       "Doubao",
       "糖包",
@@ -41,6 +41,7 @@
       "大模型",
       "大模型应用",
       "大语言模型",
+      "竞品",
       "虚拟角色",
       "视频生成",
       "语音交互",
@@ -48,8 +49,8 @@
       "超级APP",
       "通用Agent"
     ],
-    "references": 33,
-    "source_article_count": 33,
+    "references": 36,
+    "source_article_count": 36,
     "source_articles": [
       {
         "article_id": "065",
@@ -178,6 +179,24 @@
         "mention_count": 3
       },
       {
+        "article_id": "189",
+        "title": "视频模型的终结与最后的人",
+        "date": "2026-12-15",
+        "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "permalink": "/articles/189",
+        "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "mention_count": 2
+      },
+      {
+        "article_id": "185",
+        "title": "字节无神论",
+        "date": "2026-12-09",
+        "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "permalink": "/articles/185",
+        "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "154",
         "title": "个人主义才能救AI",
         "date": "2026-09-27",
@@ -268,6 +287,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "153",
         "title": "阶跃应该在桌上而不是桌底",
         "date": "2026-09-22",
@@ -349,8 +377,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 77,
-    "composite_weight": 0.8225
+    "degree": 78,
+    "composite_weight": 0.6903
   },
   "links": [
     {
@@ -411,17 +439,28 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "豆包走的是类似ChatGPT的独立产品闭环道路",
-      "weight": 4,
+      "weight": 5,
       "strength": 2,
-      "effective_weight": 12,
-      "article_count": 4,
+      "effective_weight": 15,
+      "article_count": 5,
       "evidence_articles": [
         "031",
         "058",
         "091",
-        "155"
+        "155",
+        "189"
       ],
       "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "作者认为ChatGPT 6.3 Astra生成的视频效果与豆包相当，并未显著超越",
+          "weight": 1
+        },
         {
           "article_id": "155",
           "title": "Personal agent把用户当傻子",
@@ -1183,14 +1222,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "作者要求阶跃手机的功能至少应满足用户对豆包提出的要求",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "123"
+        "123",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章开头将阶跃手机和豆包手机并列讨论作为AI手机的问题案例",
+          "weight": 1
+        },
         {
           "article_id": "123",
           "title": "阶跃软的不行来硬的",
@@ -1794,10 +1844,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发了豆包产品",
-      "weight": 11,
+      "weight": 13,
       "strength": 4,
-      "effective_weight": 55,
-      "article_count": 11,
+      "effective_weight": 65,
+      "article_count": 13,
       "evidence_articles": [
         "065",
         "084",
@@ -1809,9 +1859,31 @@
         "112",
         "113",
         "125",
-        "155"
+        "155",
+        "175",
+        "185"
       ],
       "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "豆包是字节跳动的AI产品",
+          "weight": 1
+        },
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "豆包是字节跳动推出的AI产品",
+          "weight": 1
+        },
         {
           "article_id": "155",
           "title": "Personal agent把用户当傻子",
@@ -2038,15 +2110,56 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "朱骏",
+      "target": "豆包",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "朱骏负责豆包Agent",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "朱骏负责豆包Agent",
+          "weight": 1
+        }
+      ]
     }
   ],
   "suggested_edges": [
     {
+      "source": "minimax",
+      "target": "豆包",
+      "score": 0.7664,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 7 个邻居",
+      "evidence_article_ids": [
+        "004",
+        "057",
+        "110",
+        "128",
+        "185"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "豆包",
       "target": "阿里巴巴",
-      "score": 0.7488,
+      "score": 0.7483,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 8 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 10 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "034",
         "065",
@@ -2059,7 +2172,7 @@
     {
       "source": "manus",
       "target": "豆包",
-      "score": 0.7299,
+      "score": 0.7261,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
@@ -2073,7 +2186,7 @@
     {
       "source": "智谱ai",
       "target": "豆包",
-      "score": 0.6648,
+      "score": 0.6632,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2088,7 +2201,7 @@
     {
       "source": "葬爱咸鱼",
       "target": "豆包",
-      "score": 0.6531,
+      "score": 0.6275,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2096,20 +2209,6 @@
         "111",
         "125",
         "153"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "minimax",
-      "target": "豆包",
-      "score": 0.6162,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 5 个邻居",
-      "evidence_article_ids": [
-        "004",
-        "057",
-        "110",
-        "128"
       ],
       "status": "suggested"
     }

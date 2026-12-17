@@ -3,19 +3,50 @@
     "id": "梁汝波",
     "name": "梁汝波",
     "type": "person",
-    "description": "字节跳动CEO，决策将飞书、Trae、Coze划归豆包体系",
-    "mention_count": 4,
-    "article_count": 1,
+    "description": "字节跳动CEO，在文中被比喻为调度垂直Agent的Super Agent，直接管理Seed部门核心人员",
+    "mention_count": 20,
+    "article_count": 4,
     "aliases": [
       "一鸣",
+      "帝皇",
+      "汝波",
       "老板"
     ],
     "tags": [
+      "CEO",
+      "Super Agent",
       "高管"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
+      {
+        "article_id": "185",
+        "title": "字节无神论",
+        "date": "2026-12-09",
+        "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "permalink": "/articles/185",
+        "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+        "mention_count": 6
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 5
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 5
+      },
       {
         "article_id": "144",
         "title": "客观评价字节阿里腾讯之Agent大战",
@@ -26,24 +57,72 @@
         "mention_count": 4
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0189
+    "degree": 3,
+    "composite_weight": 0.0711
   },
   "links": [
+    {
+      "source": "梁汝波",
+      "target": "字节跳动",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "字节跳动CEO/创始人（文中称帝皇/一鸣）",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "字节跳动CEO/创始人（文中称帝皇/一鸣）",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "梁汝波",
       "target": "字节跳动",
       "relation_type": "works_at",
       "type": "works_at",
       "label": "梁汝波（一鸣）是字节跳动CEO，主导了Agent战略调整",
-      "weight": 1,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
-        "144"
+        "144",
+        "168",
+        "185"
       ],
       "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "梁汝波是字节跳动CEO，作为Super Agent调度整个公司",
+          "weight": 1
+        },
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "梁汝波（一鸣）是字节跳动的决策者",
+          "weight": 1
+        },
         {
           "article_id": "144",
           "title": "客观评价字节阿里腾讯之Agent大战",
@@ -52,6 +131,32 @@
           "path": "articles/144_2026-09-06_葬爱咸鱼_客观评价字节阿里腾讯之Agent大战.md",
           "date": "2026-09-06",
           "label": "梁汝波（一鸣）是字节跳动CEO，主导了Agent战略调整",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "梁汝波",
+      "target": "seed",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "梁汝波亲自对接Seed部门9个核心负责人以确保上下文无损耗",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "185"
+      ],
+      "evidences": [
+        {
+          "article_id": "185",
+          "title": "字节无神论",
+          "permalink": "/articles/185",
+          "markdown_link": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "path": "articles/185_2026-12-09_沐秋_字节无神论.md",
+          "date": "2026-12-09",
+          "label": "梁汝波亲自对接Seed部门9个核心负责人以确保上下文无损耗",
           "weight": 1
         }
       ]

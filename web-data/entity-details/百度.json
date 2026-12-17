@@ -3,9 +3,9 @@
     "id": "百度",
     "name": "百度",
     "type": "company",
-    "description": "中国头部互联网公司，文中讨论其AI办公Agent业务及内部赛马机制",
-    "mention_count": 139,
-    "article_count": 14,
+    "description": "中国互联网巨头，文章认为其因过去业务失败无内部阻力，最有机会做成AI手机和Personal Agent",
+    "mention_count": 175,
+    "article_count": 16,
     "aliases": [
       "Baidu",
       "百度战投"
@@ -13,7 +13,9 @@
     "tags": [
       "AI办公",
       "AI应用",
+      "AI手机",
       "Agent",
+      "Personal Agent",
       "互联网公司",
       "办公Agent",
       "大厂",
@@ -25,8 +27,8 @@
       "搜索引擎",
       "落后版本"
     ],
-    "references": 14,
-    "source_article_count": 14,
+    "references": 16,
+    "source_article_count": 16,
     "source_articles": [
       {
         "article_id": "146",
@@ -47,6 +49,15 @@
         "mention_count": 43
       },
       {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 29
+      },
+      {
         "article_id": "022",
         "title": "GenSpark重做百度",
         "date": "2025-09-15",
@@ -63,6 +74,15 @@
         "permalink": "/articles/055",
         "markdown_link": "articles/055_2026-01-22_沐秋_来认识下2025年最活跃的CVC.md",
         "mention_count": 10
+      },
+      {
+        "article_id": "168",
+        "title": "混元就是我们理想中的Kimi Flash",
+        "date": "2026-11-10",
+        "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "permalink": "/articles/168",
+        "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+        "mention_count": 7
       },
       {
         "article_id": "059",
@@ -155,10 +175,36 @@
         "mention_count": 1
       }
     ],
-    "degree": 32,
-    "composite_weight": 0.3769
+    "degree": 41,
+    "composite_weight": 0.415
   },
   "links": [
+    {
+      "source": "muse",
+      "target": "百度",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章明确提出'中国版Muse就是复活过去失败业务的百度'",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章明确提出'中国版Muse就是复活过去失败业务的百度'",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "openai",
       "target": "百度",
@@ -210,6 +256,19 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "source": "百度",
+      "target": "muse",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章明确提出'中国版Muse就是复活过去失败业务的百度'",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
     },
     {
       "source": "百度",
@@ -277,20 +336,57 @@
       "evidences": []
     },
     {
+      "source": "oppo",
+      "target": "百度",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "在AI手机赛道上，百度被视为OPPO等传统厂商的潜在破局竞争者",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "在AI手机赛道上，百度被视为OPPO等传统厂商的潜在破局竞争者",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "字节跳动",
       "target": "百度",
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "在搜索基本盘和AI应用上存在竞争关系",
-      "weight": 2,
+      "weight": 3,
       "strength": 3,
-      "effective_weight": 8,
-      "article_count": 2,
+      "effective_weight": 12,
+      "article_count": 3,
       "evidence_articles": [
         "125",
-        "146"
+        "146",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章将百度做AI手机的策略与字节卷模型/办公Agent的策略进行对立比较",
+          "weight": 1
+        },
         {
           "article_id": "146",
           "title": "我妈不让我和百度搭子玩",
@@ -315,6 +411,19 @@
     },
     {
       "source": "百度",
+      "target": "oppo",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "在AI手机赛道上，百度被视为OPPO等传统厂商的潜在破局竞争者",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "百度",
       "target": "字节跳动",
       "relation_type": "competes_with",
       "type": "competes_with",
@@ -332,14 +441,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "在AI办公领域存在竞争关系",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "146"
+        "146",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章将百度与腾讯在AI手机/Agent生态位上进行对比",
+          "weight": 1
+        },
         {
           "article_id": "146",
           "title": "我妈不让我和百度搭子玩",
@@ -358,15 +478,26 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "在大模型和AI应用赛道存在竞争",
-      "weight": 2,
+      "weight": 3,
       "strength": 3,
-      "effective_weight": 8,
-      "article_count": 2,
+      "effective_weight": 12,
+      "article_count": 3,
       "evidence_articles": [
         "125",
-        "146"
+        "146",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章将百度与阿里在AI手机/Agent生态位上进行对比",
+          "weight": 1
+        },
         {
           "article_id": "146",
           "title": "我妈不让我和百度搭子玩",
@@ -532,6 +663,32 @@
     },
     {
       "source": "百度",
+      "target": "度小满",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "度小满是百度孵化的金融服务产品",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "度小满是百度孵化的金融服务产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "百度",
       "target": "文心5-1",
       "relation_type": "develops",
       "type": "develops",
@@ -561,17 +718,28 @@
       "target": "文心一言",
       "relation_type": "develops",
       "type": "develops",
-      "label": "百度开发了文心一言产品",
-      "weight": 3,
+      "label": "百度开发文心一言大模型",
+      "weight": 4,
       "strength": 4,
-      "effective_weight": 15,
-      "article_count": 3,
+      "effective_weight": 20,
+      "article_count": 4,
       "evidence_articles": [
         "125",
         "144",
-        "146"
+        "146",
+        "168"
       ],
       "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "百度开发文心一言大模型",
+          "weight": 1
+        },
         {
           "article_id": "146",
           "title": "我妈不让我和百度搭子玩",
@@ -652,6 +820,32 @@
           "path": "articles/146_2026-09-09_沐秋_我妈不让我和百度搭子玩.md",
           "date": "2026-09-09",
           "label": "百度开发文心快码",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "百度",
+      "target": "百度地图",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "百度地图是百度的核心产品之一",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "百度地图是百度的核心产品之一",
           "weight": 1
         }
       ]
@@ -746,6 +940,32 @@
       ]
     },
     {
+      "source": "百度",
+      "target": "萝卜快跑",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "萝卜快跑是百度旗下的无人驾驶出行服务",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "萝卜快跑是百度旗下的无人驾驶出行服务",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "robin",
       "target": "百度",
       "relation_type": "founder_of",
@@ -767,6 +987,32 @@
           "path": "articles/146_2026-09-09_沐秋_我妈不让我和百度搭子玩.md",
           "date": "2026-09-09",
           "label": "Robin（李彦宏）是百度创始人",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "李彦宏",
+      "target": "百度",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "李彦宏是百度的创始人，文中提到'李彦宏他想的比我们都远'",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "李彦宏是百度的创始人，文中提到'李彦宏他想的比我们都远'",
           "weight": 1
         }
       ]
@@ -998,6 +1244,32 @@
       ]
     },
     {
+      "source": "孙天祥",
+      "target": "百度",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "孙天祥被百度收购后负责重训文心一言",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "168"
+      ],
+      "evidences": [
+        {
+          "article_id": "168",
+          "title": "混元就是我们理想中的Kimi Flash",
+          "permalink": "/articles/168",
+          "markdown_link": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "path": "articles/168_2026-11-10_葬爱咸鱼_混元就是我们理想中的Kimi Flash.md",
+          "date": "2026-11-10",
+          "label": "孙天祥被百度收购后负责重训文心一言",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "景鲲",
       "target": "百度",
       "relation_type": "works_at",
@@ -1028,7 +1300,7 @@
     {
       "source": "workbuddy",
       "target": "百度",
-      "score": 0.6315,
+      "score": 0.6324,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -1043,7 +1315,7 @@
     {
       "source": "manus",
       "target": "百度",
-      "score": 0.6176,
+      "score": 0.6173,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -1056,11 +1328,25 @@
       "status": "suggested"
     },
     {
+      "source": "百度",
+      "target": "蚂蚁集团",
+      "score": 0.6111,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
+      "evidence_article_ids": [
+        "055",
+        "099",
+        "162",
+        "175"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "kimi",
       "target": "百度",
-      "score": 0.5632,
+      "score": 0.5606,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "055",
         "099",
@@ -1071,30 +1357,16 @@
       "status": "suggested"
     },
     {
-      "source": "百度",
-      "target": "蚂蚁集团",
-      "score": 0.5421,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "055",
-        "099",
-        "162"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "deepseek",
+      "source": "libtv",
       "target": "百度",
-      "score": 0.521,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
+      "score": 0.5366,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "099",
-        "122",
         "125",
         "136",
-        "162"
+        "168"
       ],
       "status": "suggested"
     }

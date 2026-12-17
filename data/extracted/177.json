@@ -1,0 +1,60 @@
+{
+  "article": {
+    "id": "177",
+    "title": "AI应用后训练纯幽默",
+    "path": "articles/177_2026-11-24_沐秋_AI应用后训练纯幽默.md",
+    "date": "2026-11-24",
+    "author": "沐秋",
+    "content_hash": "757a5b28594bbdea545a85adf5c4dbd8a8c8638da5d2bc3dbb39380f6d668d03"
+  },
+  "entities": [
+    {
+      "id": "manus",
+      "name": "Manus",
+      "type": "product",
+      "description": "文中作为AI产品或模型公司价值下跌的参照对象",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI Agent",
+        "行业对标"
+      ]
+    },
+    {
+      "id": "小泽",
+      "name": "小泽",
+      "type": "person",
+      "description": "前大厂产品经理，AI应用后训练领域的实践者与批评者",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "后训练",
+        "Agent"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Manus",
+      "target": "小泽",
+      "relation_type": "compares_to",
+      "label": "文章将部分模型公司的现状与Manus进行对比，暗示其价值跌落或处境相似",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 2,
+    "relationship_count": 1,
+    "pruned_entities": [
+      {
+        "name": "Neo Lab",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

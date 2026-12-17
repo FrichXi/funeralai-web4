@@ -1,0 +1,71 @@
+{
+  "node": {
+    "id": "glm-5-4",
+    "name": "GLM-5.4",
+    "type": "product",
+    "description": "智谱AI模型，风格与Claude Fable相似",
+    "mention_count": 3,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "国产大模型"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "178",
+        "title": "东半球首个 Personal Agent 大评测",
+        "date": "2026-11-25",
+        "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "permalink": "/articles/178",
+        "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+        "mention_count": 3
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0208
+  },
+  "links": [
+    {
+      "source": "claude-fable-5-2",
+      "target": "glm-5-4",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章指出GLM-5.4与小号Fable做派相似，向量相似度远高于其他组合",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "178"
+      ],
+      "evidences": [
+        {
+          "article_id": "178",
+          "title": "东半球首个 Personal Agent 大评测",
+          "permalink": "/articles/178",
+          "markdown_link": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "path": "articles/178_2026-11-25_沐秋_东半球首个 Personal Agent 大评测.md",
+          "date": "2026-11-25",
+          "label": "文章指出GLM-5.4与小号Fable做派相似，向量相似度远高于其他组合",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "glm-5-4",
+      "target": "claude-fable-5-2",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章指出GLM-5.4与小号Fable做派相似，向量相似度远高于其他组合",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

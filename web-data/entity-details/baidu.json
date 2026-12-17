@@ -1,0 +1,86 @@
+{
+  "node": {
+    "id": "baidu",
+    "name": "Baidu",
+    "type": "company",
+    "description": "文心一言的开发商，在本次通人性Benchmark中国模表现最好",
+    "mention_count": 3,
+    "article_count": 1,
+    "aliases": [
+      "百度"
+    ],
+    "tags": [
+      "大模型厂商"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "187",
+        "title": "发一个模型通人性Benchmark",
+        "date": "2026-12-13",
+        "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+        "permalink": "/articles/187",
+        "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+        "mention_count": 3
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0215
+  },
+  "links": [
+    {
+      "source": "baidu",
+      "target": "文心一言",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "百度开发文心一言模型",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "187"
+      ],
+      "evidences": [
+        {
+          "article_id": "187",
+          "title": "发一个模型通人性Benchmark",
+          "permalink": "/articles/187",
+          "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "date": "2026-12-13",
+          "label": "百度开发文心一言模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "孙圣",
+      "target": "baidu",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "孙圣是百度相关负责人，负责文心一言模型",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "187"
+      ],
+      "evidences": [
+        {
+          "article_id": "187",
+          "title": "发一个模型通人性Benchmark",
+          "permalink": "/articles/187",
+          "markdown_link": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "path": "articles/187_2026-12-13_沐秋_发一个模型通人性Benchmark.md",
+          "date": "2026-12-13",
+          "label": "孙圣是百度相关负责人，负责文心一言模型",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

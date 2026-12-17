@@ -3,16 +3,18 @@
     "id": "blender",
     "name": "Blender",
     "type": "product",
-    "description": "开源3D创作软件，被GPT-6 Astra调用以生成3D模型",
-    "mention_count": 5,
-    "article_count": 3,
+    "description": "开源3D创作软件，文中作为Code to video工作流中的建模渲染工具被调用",
+    "mention_count": 7,
+    "article_count": 4,
     "aliases": [],
     "tags": [
       "3D工具",
-      "3D建模"
+      "3D建模",
+      "3D软件",
+      "工具链"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
       {
         "article_id": "148",
@@ -22,6 +24,15 @@
         "permalink": "/articles/148",
         "markdown_link": "articles/148_2026-09-11_葬爱咸鱼_GPT-6利好3D打印.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "189",
+        "title": "视频模型的终结与最后的人",
+        "date": "2026-12-15",
+        "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "permalink": "/articles/189",
+        "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+        "mention_count": 2
       },
       {
         "article_id": "163",
@@ -42,10 +53,36 @@
         "mention_count": 1
       }
     ],
-    "degree": 3,
-    "composite_weight": 0.0421
+    "degree": 4,
+    "composite_weight": 0.0473
   },
   "links": [
+    {
+      "source": "blender",
+      "target": "chatgpt",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "ChatGPT在生成视频时调用了Blender进行建模和渲染（尽管存在作弊行为）",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "189"
+      ],
+      "evidences": [
+        {
+          "article_id": "189",
+          "title": "视频模型的终结与最后的人",
+          "permalink": "/articles/189",
+          "markdown_link": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "path": "articles/189_2026-12-15_骡子马_视频模型的终结与最后的人.md",
+          "date": "2026-12-15",
+          "label": "ChatGPT在生成视频时调用了Blender进行建模和渲染（尽管存在作弊行为）",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "blender",
       "target": "claude",

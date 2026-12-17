@@ -3,16 +3,17 @@
     "id": "muse",
     "name": "Muse",
     "type": "product",
-    "description": "国外Personal agent产品，主打帮人打电话功能",
-    "mention_count": 4,
-    "article_count": 2,
+    "description": "海外AI产品，国内多款产品自称为其中国版，文章认为百度才是真平替",
+    "mention_count": 6,
+    "article_count": 3,
     "aliases": [],
     "tags": [
       "AI应用",
-      "Personal agent"
+      "Personal agent",
+      "对标对象"
     ],
-    "references": 2,
-    "source_article_count": 2,
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
       {
         "article_id": "154",
@@ -24,6 +25,15 @@
         "mention_count": 3
       },
       {
+        "article_id": "175",
+        "title": "百度再不做个人就别活了",
+        "date": "2026-11-20",
+        "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "permalink": "/articles/175",
+        "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "164",
         "title": "Tripo最会打小人",
         "date": "2026-11-03",
@@ -33,8 +43,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 6,
-    "composite_weight": 0.0549
+    "degree": 10,
+    "composite_weight": 0.0743
   },
   "links": [
     {
@@ -82,14 +92,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章将Today.ai与Muse作为国内外Personal agent的代表进行对比评测",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "154"
+        "154",
+        "175"
       ],
       "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章提到Today AI买广告吹自己是'中国版Muse'",
+          "weight": 1
+        },
         {
           "article_id": "154",
           "title": "个人主义才能救AI",
@@ -129,6 +150,58 @@
       ]
     },
     {
+      "source": "muse",
+      "target": "百度",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章明确提出'中国版Muse就是复活过去失败业务的百度'",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章明确提出'中国版Muse就是复活过去失败业务的百度'",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "muse",
+      "target": "蚂蚁灵光",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章提到蚂蚁灵光买广告吹自己是'中国版Muse'",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "175"
+      ],
+      "evidences": [
+        {
+          "article_id": "175",
+          "title": "百度再不做个人就别活了",
+          "permalink": "/articles/175",
+          "markdown_link": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "path": "articles/175_2026-11-20_未署名_百度再不做个人就别活了.md",
+          "date": "2026-11-20",
+          "label": "文章提到蚂蚁灵光买广告吹自己是'中国版Muse'",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "today-ai",
       "target": "muse",
       "relation_type": "compares_to",
@@ -147,6 +220,32 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文中将Tripo的人工修复模型服务与Muse的人工客服功能进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "百度",
+      "target": "muse",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章明确提出'中国版Muse就是复活过去失败业务的百度'",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "蚂蚁灵光",
+      "target": "muse",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章提到蚂蚁灵光买广告吹自己是'中国版Muse'",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,

@@ -3,18 +3,19 @@
     "id": "talkie",
     "name": "Talkie",
     "type": "product",
-    "description": "MiniMax旗下的海外C端情感陪伴产品",
-    "mention_count": 3,
-    "article_count": 1,
+    "description": "MiniMax旗下的AI角色聊天应用，已被App Store下架",
+    "mention_count": 4,
+    "article_count": 2,
     "aliases": [
       "星野"
     ],
     "tags": [
+      "AI陪伴",
       "C端应用",
       "情感陪伴"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
       {
         "article_id": "117",
@@ -24,26 +25,124 @@
         "permalink": "/articles/117",
         "markdown_link": "articles/117_2026-07-11_沐秋_我来给MiniMax道歉了.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "182",
+        "title": "AI陪伴产品集体重开",
+        "date": "2026-12-04",
+        "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "permalink": "/articles/182",
+        "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+        "mention_count": 1
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0146
+    "degree": 5,
+    "composite_weight": 0.0387
   },
   "links": [
+    {
+      "source": "talkie",
+      "target": "tipsy",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为头部AI角色聊天应用，均遭下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "同为头部AI角色聊天应用，均遭下架",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "talkie",
+      "target": "zeta",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为AI陪伴赛道头部产品",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "182"
+      ],
+      "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "同为AI陪伴赛道头部产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "tipsy",
+      "target": "talkie",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为头部AI角色聊天应用，均遭下架",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "zeta",
+      "target": "talkie",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为AI陪伴赛道头部产品",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "minimax",
       "target": "talkie",
       "relation_type": "develops",
       "type": "develops",
       "label": "MiniMax拥有并持续运营C端产品Talkie/星野",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "117"
+        "117",
+        "182"
       ],
       "evidences": [
+        {
+          "article_id": "182",
+          "title": "AI陪伴产品集体重开",
+          "permalink": "/articles/182",
+          "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "path": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
+          "date": "2026-12-04",
+          "label": "Talkie是MiniMax旗下的AI角色聊天应用",
+          "weight": 1
+        },
         {
           "article_id": "117",
           "title": "我来给MiniMax道歉了",

@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "astra",
+    "name": "Astra",
+    "type": "product",
+    "description": "GPT系列中表现较好的模型，减少了密集排比等问题",
+    "mention_count": 2,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "OpenAI",
+      "大模型"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "184",
+        "title": "我发起了一场大模型文风整顿运动",
+        "date": "2026-12-08",
+        "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "permalink": "/articles/184",
+        "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0193
+  },
+  "links": [
+    {
+      "source": "astra",
+      "target": "chatgpt",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Astra是GPT系列中少了很多密集排比问题的特例",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "184"
+      ],
+      "evidences": [
+        {
+          "article_id": "184",
+          "title": "我发起了一场大模型文风整顿运动",
+          "permalink": "/articles/184",
+          "markdown_link": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "path": "articles/184_2026-12-08_沐秋_我发起了一场大模型文风整顿运动.md",
+          "date": "2026-12-08",
+          "label": "Astra是GPT系列中少了很多密集排比问题的特例",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "chatgpt",
+      "target": "astra",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Astra是GPT系列中少了很多密集排比问题的特例",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

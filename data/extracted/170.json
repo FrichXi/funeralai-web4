@@ -1,0 +1,161 @@
+{
+  "article": {
+    "id": "170",
+    "title": "谁是中国最便宜的视频Agent",
+    "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
+    "date": "2026-11-12",
+    "author": "沐秋",
+    "content_hash": "5bf425d68c5ff117ad3f86ea3addc20a8711c73d2bd96c925163114002b60914"
+  },
+  "entities": [
+    {
+      "id": "即梦",
+      "name": "即梦",
+      "type": "product",
+      "description": "字节跳动旗下AI视频生成产品，与LibTV进行价格竞争",
+      "mention_count": 32,
+      "aliases": [],
+      "tags": [
+        "视频Agent",
+        "Seedance 2.5"
+      ]
+    },
+    {
+      "id": "libtv",
+      "name": "LibTV",
+      "type": "product",
+      "description": "视频Agent产品，主打低价策略，与即梦竞争激烈",
+      "mention_count": 29,
+      "aliases": [],
+      "tags": [
+        "视频Agent",
+        "Seedance 2.5"
+      ]
+    },
+    {
+      "id": "陈冕",
+      "name": "陈冕",
+      "type": "person",
+      "description": "LibTV创始人，被称为“冕神”，剪映商业化出身",
+      "mention_count": 13,
+      "aliases": [
+        "冕神"
+      ],
+      "tags": [
+        "视频Agent",
+        "价格战"
+      ]
+    },
+    {
+      "id": "剪映",
+      "name": "剪映",
+      "type": "product",
+      "description": "字节跳动旗下视频编辑工具，陈冕曾负责其商业化",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "视频工具"
+      ]
+    },
+    {
+      "id": "oiioii",
+      "name": "OiiOii",
+      "type": "product",
+      "description": "另一家视频Agent产品，近期也有降价动作",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "视频Agent"
+      ]
+    },
+    {
+      "id": "tibo",
+      "name": "Tibo",
+      "type": "person",
+      "description": "被提及作为对比对象的人物，拥有“降价键”梗",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "行业人物"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LibTV",
+      "target": "OiiOii",
+      "relation_type": "compares_to",
+      "label": "文中将OiiOii的一波流降价与LibTV的持续降价进行对比",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "LibTV",
+      "target": "即梦",
+      "relation_type": "compares_to",
+      "label": "文章核心内容是对比两者的套餐价格和积分消耗算法",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Tibo",
+      "target": "陈冕",
+      "relation_type": "compares_to",
+      "label": "作者建议陈冕cos Tibo，按降价键来应对竞争",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "LibTV",
+      "target": "即梦",
+      "relation_type": "competes_with",
+      "label": "两者在视频Agent领域进行激烈的价格战，争夺最低价",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "陈冕",
+      "target": "即梦",
+      "relation_type": "criticizes",
+      "label": "陈冕通过定价策略和舆论（自来水）针对即梦进行价格压制",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "陈冕",
+      "target": "LibTV",
+      "relation_type": "founder_of",
+      "label": "陈冕是LibTV的创始人，主导其定价策略",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "陈冕",
+      "target": "剪映",
+      "relation_type": "works_at",
+      "label": "文中提到陈冕是剪映商业化出身",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 6,
+    "relationship_count": 7,
+    "pruned_entities": [
+      {
+        "name": "字节跳动",
+        "reason": "not-in-body"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

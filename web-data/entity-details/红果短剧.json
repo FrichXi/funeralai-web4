@@ -3,16 +3,40 @@
     "id": "红果短剧",
     "name": "红果短剧",
     "type": "product",
-    "description": "短剧平台，文中分析其生态规律并认为其面临危险",
-    "mention_count": 1,
-    "article_count": 1,
-    "aliases": [],
-    "tags": [
-      "短剧平台"
+    "description": "字节旗下短剧平台，文中认为其引领了视频模型发展",
+    "mention_count": 7,
+    "article_count": 3,
+    "aliases": [
+      "红果"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "tags": [
+      "内容平台",
+      "分发渠道",
+      "短剧",
+      "短剧平台",
+      "视频模型驱动"
+    ],
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
+      {
+        "article_id": "181",
+        "title": "即梦张楠卸任，最伤心的是LibTV",
+        "date": "2026-12-02",
+        "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "permalink": "/articles/181",
+        "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+        "mention_count": 4
+      },
+      {
+        "article_id": "190",
+        "title": "阿里AI大运动",
+        "date": "2026-12-17",
+        "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "permalink": "/articles/190",
+        "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+        "mention_count": 2
+      },
       {
         "article_id": "151",
         "title": "冕神信仰公开课来了",
@@ -23,8 +47,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0128
+    "degree": 4,
+    "composite_weight": 0.0477
   },
   "links": [
     {
@@ -49,6 +73,95 @@
           "path": "articles/151_2026-09-17_沐秋_冕神信仰公开课来了.md",
           "date": "2026-09-17",
           "label": "陈冕分析短剧生态规律，作者解读为“红果也危险了”，隐含对红果短剧现状的批判性分析",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "字节跳动",
+      "target": "红果短剧",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "红果是字节跳动掌握的大分发渠道",
+      "weight": 2,
+      "strength": 4,
+      "effective_weight": 10,
+      "article_count": 2,
+      "evidence_articles": [
+        "181",
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "张超在字节做出红果短剧",
+          "weight": 1
+        },
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "红果是字节跳动掌握的大分发渠道",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "张超",
+      "target": "红果短剧",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "张超带着红果团队",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "181"
+      ],
+      "evidences": [
+        {
+          "article_id": "181",
+          "title": "即梦张楠卸任，最伤心的是LibTV",
+          "permalink": "/articles/181",
+          "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "path": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
+          "date": "2026-12-02",
+          "label": "张超带着红果团队",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "张超",
+      "target": "红果短剧",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "干出红果短剧",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "190"
+      ],
+      "evidences": [
+        {
+          "article_id": "190",
+          "title": "阿里AI大运动",
+          "permalink": "/articles/190",
+          "markdown_link": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "path": "articles/190_2026-12-17_葬爱咸鱼_阿里AI大运动.md",
+          "date": "2026-12-17",
+          "label": "干出红果短剧",
           "weight": 1
         }
       ]
