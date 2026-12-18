@@ -4,13 +4,15 @@
     "name": "微信",
     "type": "product",
     "description": "腾讯旗下国民社交软件，文中指出其未对Today.ai开放连接权限",
-    "mention_count": 33,
-    "article_count": 9,
+    "mention_count": 39,
+    "article_count": 10,
     "aliases": [
       "WeChat"
     ],
     "tags": [
       "IM",
+      "Personal Agent",
+      "Super App",
       "前端All in One",
       "生态封闭",
       "社交",
@@ -19,8 +21,8 @@
       "超级App",
       "通讯软件"
     ],
-    "references": 9,
-    "source_article_count": 9,
+    "references": 10,
+    "source_article_count": 10,
     "source_articles": [
       {
         "article_id": "064",
@@ -39,6 +41,15 @@
         "permalink": "/articles/102",
         "markdown_link": "articles/102_2026-06-09_沐秋_腾讯做了一堆情感陪伴Agent.md",
         "mention_count": 7
+      },
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 6
       },
       {
         "article_id": "154",
@@ -104,8 +115,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 10,
-    "composite_weight": 0.1054
+    "degree": 14,
+    "composite_weight": 0.1428
   },
   "links": [
     {
@@ -221,6 +232,84 @@
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "小红书",
+      "target": "微信",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者在Personal Agent赛道上分别代表不同的大厂死局类型",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "两者在Personal Agent赛道上分别代表不同的大厂死局类型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "微信",
+      "target": "小红书",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者在Personal Agent赛道上分别代表不同的大厂死局类型",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "微信",
+      "target": "抖音",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者同为Super App，在做PA时面临类似的内部阻力问题",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "两者同为Super App，在做PA时面临类似的内部阻力问题",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "抖音",
+      "target": "微信",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者同为Super App，在做PA时面临类似的内部阻力问题",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
@@ -366,6 +455,20 @@
   "suggested_edges": [
     {
       "source": "微信",
+      "target": "豆包",
+      "score": 0.556,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "064",
+        "097",
+        "154",
+        "175"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "微信",
       "target": "飞书",
       "score": 0.5345,
       "suggested_relation_type": "compares_to",
@@ -380,16 +483,31 @@
       "status": "suggested"
     },
     {
-      "source": "微信",
-      "target": "豆包",
-      "score": 0.4661,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
+      "source": "字节跳动",
+      "target": "微信",
+      "score": 0.489,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
+        "062",
         "064",
-        "097",
-        "154",
-        "175"
+        "102",
+        "175",
+        "191"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "微信",
+      "target": "阿里巴巴",
+      "score": 0.4829,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "055",
+        "102",
+        "175",
+        "191"
       ],
       "status": "suggested"
     }

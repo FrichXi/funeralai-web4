@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "小艺",
+    "name": "小艺",
+    "type": "product",
+    "description": "华为手机助手，文中用于对比豆包手机的体验",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "华为",
+      "手机助手"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0173
+  },
+  "links": [
+    {
+      "source": "小艺",
+      "target": "豆包手机",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到豆包手机用起来甚至不如小艺",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "文中提到豆包手机用起来甚至不如小艺",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "豆包手机",
+      "target": "小艺",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到豆包手机用起来甚至不如小艺",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

@@ -1,0 +1,166 @@
+{
+  "node": {
+    "id": "taku-os",
+    "name": "Taku OS",
+    "type": "product",
+    "description": "Austin开发的AI手机操作系统，原生支持Agent控制系统层",
+    "mention_count": 9,
+    "article_count": 1,
+    "aliases": [
+      "Taku"
+    ],
+    "tags": [
+      "AI OS",
+      "Personal Agent",
+      "开源"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 9
+      }
+    ],
+    "degree": 6,
+    "composite_weight": 0.055
+  },
+  "links": [
+    {
+      "source": "mindlab",
+      "target": "taku-os",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Mindlab的Neo Lab转型与Taku OS等AI应用公司的困境进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "文中将Mindlab的Neo Lab转型与Taku OS等AI应用公司的困境进行类比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "taku-os",
+      "target": "mindlab",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Mindlab的Neo Lab转型与Taku OS等AI应用公司的困境进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "taku-os",
+      "target": "豆包手机",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Taku OS作为AI OS与豆包手机的GUI路线形成路径对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Taku OS作为AI OS与豆包手机的GUI路线形成路径对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "豆包手机",
+      "target": "taku-os",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Taku OS作为AI OS与豆包手机的GUI路线形成路径对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "austin",
+      "target": "taku-os",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "Austin创立了Taku OS项目并主导开发",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Austin创立了Taku OS项目并主导开发",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "skydive",
+      "target": "taku-os",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Taku OS原生集成了SkyDive并使其能在手机端运行",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Taku OS原生集成了SkyDive并使其能在手机端运行",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

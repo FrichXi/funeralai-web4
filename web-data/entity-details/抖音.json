@@ -4,12 +4,14 @@
     "name": "抖音",
     "type": "product",
     "description": "短视频内容平台，作者提到用Medeo生成的解说视频适合发布在该平台上做营销号起号。",
-    "mention_count": 74,
-    "article_count": 10,
+    "mention_count": 82,
+    "article_count": 11,
     "aliases": [
       "TikTok"
     ],
     "tags": [
+      "Personal Agent",
+      "Super App",
       "内容平台",
       "出海",
       "字节跳动",
@@ -21,8 +23,8 @@
       "社交",
       "营销号"
     ],
-    "references": 10,
-    "source_article_count": 10,
+    "references": 11,
+    "source_article_count": 11,
     "source_articles": [
       {
         "article_id": "062",
@@ -50,6 +52,15 @@
         "permalink": "/articles/181",
         "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
         "mention_count": 10
+      },
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 8
       },
       {
         "article_id": "063",
@@ -115,8 +126,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 16,
-    "composite_weight": 0.1898
+    "degree": 18,
+    "composite_weight": 0.2208
   },
   "links": [
     {
@@ -224,6 +235,32 @@
       ]
     },
     {
+      "source": "微信",
+      "target": "抖音",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者同为Super App，在做PA时面临类似的内部阻力问题",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "两者同为Super App，在做PA时面临类似的内部阻力问题",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "快手",
       "target": "抖音",
       "relation_type": "competes_with",
@@ -255,6 +292,19 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中评论“最后干抖音指日可待”，暗示LibTV未来可能与抖音形成竞争或替代关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "抖音",
+      "target": "微信",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者同为Super App，在做PA时面临类似的内部阻力问题",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -572,7 +622,7 @@
     {
       "source": "抖音",
       "target": "飞书",
-      "score": 0.4833,
+      "score": 0.4798,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

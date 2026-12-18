@@ -1,0 +1,99 @@
+{
+  "node": {
+    "id": "today-app",
+    "name": "Today App",
+    "type": "product",
+    "description": "齐俊元开发的Personal Agent应用，国内版已下架",
+    "mention_count": 2,
+    "article_count": 1,
+    "aliases": [
+      "Today AI"
+    ],
+    "tags": [
+      "Personal Agent"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 3,
+    "composite_weight": 0.0246
+  },
+  "links": [
+    {
+      "source": "instinct",
+      "target": "today-app",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者均为Personal Agent产品，但Instinct在海外成功而Today App在国内受挫",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "两者均为Personal Agent产品，但Instinct在海外成功而Today App在国内受挫",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "today-app",
+      "target": "instinct",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者均为Personal Agent产品，但Instinct在海外成功而Today App在国内受挫",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "齐俊元",
+      "target": "today-app",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "齐俊元是Today App的创始人，融资2亿美金",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "齐俊元是Today App的创始人，融资2亿美金",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

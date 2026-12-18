@@ -4,8 +4,8 @@
     "name": "字节跳动",
     "type": "company",
     "description": "中国互联网科技公司，开发了抖音、即梦等产品，文中探讨了其通过AI视频模型实现社交的布局。",
-    "mention_count": 282,
-    "article_count": 53,
+    "mention_count": 283,
+    "article_count": 54,
     "aliases": [
       "ByteDance",
       "大厂",
@@ -27,6 +27,7 @@
       "AI战略",
       "AI手机",
       "AI研发",
+      "AI硬件",
       "AI社交",
       "AI视频生成",
       "Agent",
@@ -61,8 +62,8 @@
       "语音模型",
       "闭源模型"
     ],
-    "references": 53,
-    "source_article_count": 53,
+    "references": 54,
+    "source_article_count": 54,
     "source_articles": [
       {
         "article_id": "040",
@@ -360,6 +361,15 @@
         "permalink": "/articles/018",
         "markdown_link": "articles/018_2025-09-02_葬爱咸鱼_电骡快跑，Mulerun想做AI淘宝.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 1
       },
       {
         "article_id": "183",
@@ -2507,15 +2517,26 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发了豆包手机",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "159",
-        "160"
+        "160",
+        "191"
       ],
       "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "字节跳动开发了豆包手机产品",
+          "weight": 1
+        },
         {
           "article_id": "160",
           "title": "豆包手机纯属豆姐痛机",
@@ -3874,7 +3895,7 @@
     {
       "source": "kimi",
       "target": "字节跳动",
-      "score": 0.7974,
+      "score": 0.7972,
       "suggested_relation_type": "related",
       "reason": "共同出现于 11 篇文章；共享 7 个邻居",
       "evidence_article_ids": [

@@ -378,7 +378,7 @@
       }
     ],
     "degree": 78,
-    "composite_weight": 0.6903
+    "composite_weight": 0.6863
   },
   "links": [
     {
@@ -2140,6 +2140,21 @@
   ],
   "suggested_edges": [
     {
+      "source": "豆包",
+      "target": "阿里巴巴",
+      "score": 0.8383,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 10 篇文章；共享 6 个邻居",
+      "evidence_article_ids": [
+        "034",
+        "065",
+        "071",
+        "086",
+        "112"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "minimax",
       "target": "豆包",
       "score": 0.7664,
@@ -2151,21 +2166,6 @@
         "110",
         "128",
         "185"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "豆包",
-      "target": "阿里巴巴",
-      "score": 0.7483,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 10 篇文章；共享 5 个邻居",
-      "evidence_article_ids": [
-        "034",
-        "065",
-        "071",
-        "086",
-        "112"
       ],
       "status": "suggested"
     },

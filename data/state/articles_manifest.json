@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T03:59:33Z",
+  "updatedAt": "2026-12-18T06:04:48Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -3801,6 +3801,26 @@
       "artifact_path": "data/extracted/190.json",
       "raw_path": "data/gemini_raw/190.json",
       "extracted_at": "2026-12-17T03:59:33Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "191": {
+      "article_id": "191",
+      "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+      "title": "写在豆包手机被杀后",
+      "date": "2026-12-18",
+      "author": "沐秋",
+      "content_hash": "8f5ae3caee0f99fc728210e47dc164e3eb7e09c2d328e86b4fde4fa9fe2a75d3",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/191.json",
+      "raw_path": "data/gemini_raw/191.json",
+      "extracted_at": "2026-12-18T06:04:48Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",

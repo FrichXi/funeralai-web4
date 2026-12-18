@@ -212,7 +212,7 @@
       }
     ],
     "degree": 62,
-    "composite_weight": 0.4951
+    "composite_weight": 0.4928
   },
   "links": [
     {
@@ -1709,6 +1709,21 @@
       "status": "suggested"
     },
     {
+      "source": "美团",
+      "target": "阶跃星辰",
+      "score": 0.6395,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "116",
+        "137",
+        "155",
+        "159",
+        "175"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "claude",
       "target": "阶跃星辰",
       "score": 0.6125,
@@ -1733,21 +1748,6 @@
         "123",
         "134",
         "155"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "美团",
-      "target": "阶跃星辰",
-      "score": 0.5895,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "116",
-        "137",
-        "155",
-        "159",
-        "175"
       ],
       "status": "suggested"
     }

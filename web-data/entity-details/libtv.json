@@ -259,7 +259,7 @@
       }
     ],
     "degree": 62,
-    "composite_weight": 0.6292
+    "composite_weight": 0.6252
   },
   "links": [
     {
@@ -1902,21 +1902,6 @@
       "status": "suggested"
     },
     {
-      "source": "deepseek",
-      "target": "libtv",
-      "score": 0.5771,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "099",
-        "109",
-        "117",
-        "125",
-        "136"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "libtv",
       "target": "manus",
       "score": 0.5725,
@@ -1926,6 +1911,21 @@
         "073",
         "106",
         "126"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "deepseek",
+      "target": "libtv",
+      "score": 0.5703,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "099",
+        "109",
+        "117",
+        "125",
+        "136"
       ],
       "status": "suggested"
     },

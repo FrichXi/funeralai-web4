@@ -4,8 +4,8 @@
     "name": "豆包手机",
     "type": "product",
     "description": "字节跳动与努比亚联合研发的AI手机，搭载豆包手机助手消费者版",
-    "mention_count": 68,
-    "article_count": 4,
+    "mention_count": 82,
+    "article_count": 5,
     "aliases": [
       "努比亚NaviX Ultra",
       "豆二代"
@@ -15,12 +15,14 @@
       "AI硬件",
       "Agent手机",
       "GUI",
+      "GUI Agent",
       "GUI路线",
+      "Personal Agent",
       "Personal agent",
       "智能手机"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
       {
         "article_id": "160",
@@ -30,6 +32,15 @@
         "permalink": "/articles/160",
         "markdown_link": "articles/160_2026-10-22_葬爱咸鱼_豆包手机纯属豆姐痛机.md",
         "mention_count": 59
+      },
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 14
       },
       {
         "article_id": "159",
@@ -59,10 +70,36 @@
         "mention_count": 1
       }
     ],
-    "degree": 19,
-    "composite_weight": 0.1622
+    "degree": 24,
+    "composite_weight": 0.2219
   },
   "links": [
+    {
+      "source": "taku-os",
+      "target": "豆包手机",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Taku OS作为AI OS与豆包手机的GUI路线形成路径对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Taku OS作为AI OS与豆包手机的GUI路线形成路径对比",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "千问app",
       "target": "豆包手机",
@@ -90,11 +127,63 @@
       ]
     },
     {
+      "source": "小艺",
+      "target": "豆包手机",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到豆包手机用起来甚至不如小艺",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "文中提到豆包手机用起来甚至不如小艺",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "豆包手机",
+      "target": "taku-os",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Taku OS作为AI OS与豆包手机的GUI路线形成路径对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "豆包手机",
       "target": "千问app",
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "作者在海外使用场景下，认为豆包手机体验等同于用千问APP截图问答",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "豆包手机",
+      "target": "小艺",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到豆包手机用起来甚至不如小艺",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -298,6 +387,32 @@
       "evidences": []
     },
     {
+      "source": "austin",
+      "target": "豆包手机",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "Austin认为豆包手机及现有Personal Agent不够本质、自欺欺人",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Austin认为豆包手机及现有Personal Agent不够本质、自欺欺人",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "努比亚",
       "target": "豆包手机",
       "relation_type": "develops",
@@ -329,15 +444,26 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发了豆包手机",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "159",
-        "160"
+        "160",
+        "191"
       ],
       "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "字节跳动开发了豆包手机产品",
+          "weight": 1
+        },
         {
           "article_id": "160",
           "title": "豆包手机纯属豆姐痛机",
@@ -500,6 +626,19 @@
       "reason": "共同出现于 1 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "038"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "豆包手机",
+      "target": "齐俊元",
+      "score": 0.4424,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "159",
+        "160",
+        "191"
       ],
       "status": "suggested"
     }

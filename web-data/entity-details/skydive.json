@@ -1,0 +1,110 @@
+{
+  "node": {
+    "id": "skydive",
+    "name": "SkyDive",
+    "type": "product",
+    "description": "OpenAI发布的AI硬件/能力，被集成到Taku OS中",
+    "mention_count": 8,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "AI硬件"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 8
+      }
+    ],
+    "degree": 3,
+    "composite_weight": 0.0374
+  },
+  "links": [
+    {
+      "source": "openai",
+      "target": "skydive",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "OpenAI发布了SkyDive产品",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "OpenAI发布了SkyDive产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "skydive",
+      "target": "taku-os",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "Taku OS原生集成了SkyDive并使其能在手机端运行",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Taku OS原生集成了SkyDive并使其能在手机端运行",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "austin",
+      "target": "skydive",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "Austin团队将SkyDive原生集成到Taku OS中并增强其功能",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Austin团队将SkyDive原生集成到Taku OS中并增强其功能",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

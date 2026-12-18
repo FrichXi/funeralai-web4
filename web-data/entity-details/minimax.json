@@ -441,7 +441,7 @@
       }
     ],
     "degree": 67,
-    "composite_weight": 0.7807
+    "composite_weight": 0.7748
   },
   "links": [
     {
@@ -2436,21 +2436,6 @@
     },
     {
       "source": "minimax",
-      "target": "小米",
-      "score": 0.6688,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "057",
-        "109",
-        "128",
-        "131",
-        "162"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "minimax",
       "target": "沐秋",
       "score": 0.6437,
       "suggested_relation_type": "related",
@@ -2460,6 +2445,20 @@
         "131",
         "162",
         "182"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "minimax",
+      "target": "tripo",
+      "score": 0.6252,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "100",
+        "152",
+        "163",
+        "164"
       ],
       "status": "suggested"
     }

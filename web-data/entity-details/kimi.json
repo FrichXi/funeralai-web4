@@ -478,7 +478,7 @@
       }
     ],
     "degree": 88,
-    "composite_weight": 0.8848
+    "composite_weight": 0.8794
   },
   "links": [
     {
@@ -2504,7 +2504,7 @@
     {
       "source": "kimi",
       "target": "字节跳动",
-      "score": 0.7974,
+      "score": 0.7972,
       "suggested_relation_type": "related",
       "reason": "共同出现于 11 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -2518,23 +2518,8 @@
     },
     {
       "source": "kimi",
-      "target": "openai",
-      "score": 0.7218,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 5 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "005",
-        "048",
-        "099",
-        "109",
-        "138"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "kimi",
       "target": "美团",
-      "score": 0.7161,
+      "score": 0.7159,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2549,7 +2534,7 @@
     {
       "source": "kimi",
       "target": "蚂蚁集团",
-      "score": 0.7097,
+      "score": 0.7095,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -2561,15 +2546,32 @@
       "status": "suggested"
     },
     {
-      "source": "cursor",
-      "target": "kimi",
-      "score": 0.6216,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "source": "kimi",
+      "target": "openai",
+      "score": 0.6718,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 9 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
-        "004",
-        "030",
+        "005",
+        "048",
+        "099",
+        "109",
         "138"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "kimi",
+      "target": "libtv",
+      "score": 0.6032,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "099",
+        "109",
+        "116",
+        "117",
+        "132"
       ],
       "status": "suggested"
     }

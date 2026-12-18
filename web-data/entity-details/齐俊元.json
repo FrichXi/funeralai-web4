@@ -4,18 +4,19 @@
     "name": "齐俊元",
     "type": "person",
     "description": "Today AI创始人，被评价为独立思考但战略缺失，建议其接管豆包手机业务",
-    "mention_count": 8,
-    "article_count": 4,
+    "mention_count": 9,
+    "article_count": 5,
     "aliases": [
       "俊元同学"
     ],
     "tags": [
       "90后创业者",
+      "Personal Agent",
       "Today AI创始人",
       "比喻对象"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
       {
         "article_id": "155",
@@ -36,6 +37,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "160",
         "title": "豆包手机纯属豆姐痛机",
         "date": "2026-10-22",
@@ -54,8 +64,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 6,
-    "composite_weight": 0.0548
+    "degree": 7,
+    "composite_weight": 0.0665
   },
   "links": [
     {
@@ -150,6 +160,32 @@
       ]
     },
     {
+      "source": "齐俊元",
+      "target": "today-app",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "齐俊元是Today App的创始人，融资2亿美金",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "齐俊元是Today App的创始人，融资2亿美金",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "idg",
       "target": "齐俊元",
       "relation_type": "invests_in",
@@ -202,5 +238,19 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "豆包手机",
+      "target": "齐俊元",
+      "score": 0.4424,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "159",
+        "160",
+        "191"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

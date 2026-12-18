@@ -4,18 +4,29 @@
     "name": "小红书",
     "type": "company",
     "description": "社交平台，向涉飞的AI宠物项目投资了1200万人民币",
-    "mention_count": 10,
-    "article_count": 3,
+    "mention_count": 19,
+    "article_count": 4,
     "aliases": [],
     "tags": [
+      "Personal Agent",
+      "Super App",
       "内容社区",
       "投资方",
       "社交平台",
       "避雷"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 9
+      },
       {
         "article_id": "055",
         "title": "来认识下2025年最活跃的CVC",
@@ -44,8 +55,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 6,
-    "composite_weight": 0.0424
+    "degree": 10,
+    "composite_weight": 0.0869
   },
   "links": [
     {
@@ -75,6 +86,32 @@
       ]
     },
     {
+      "source": "小红书",
+      "target": "阿里巴巴",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "阿里缺Context与小红书缺Action形成互补性对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "阿里缺Context与小红书缺Action形成互补性对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "豆包",
       "target": "小红书",
       "relation_type": "compares_to",
@@ -83,6 +120,58 @@
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "阿里巴巴",
+      "target": "小红书",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "阿里缺Context与小红书缺Action形成互补性对比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "小红书",
+      "target": "微信",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者在Personal Agent赛道上分别代表不同的大厂死局类型",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "两者在Personal Agent赛道上分别代表不同的大厂死局类型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "微信",
+      "target": "小红书",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者在Personal Agent赛道上分别代表不同的大厂死局类型",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []

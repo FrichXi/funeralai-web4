@@ -78,7 +78,7 @@
       }
     ],
     "degree": 22,
-    "composite_weight": 0.1568
+    "composite_weight": 0.1562
   },
   "links": [
     {
@@ -537,6 +537,17 @@
   ],
   "suggested_edges": [
     {
+      "source": "pixverse",
+      "target": "seedance",
+      "score": 0.5049,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 1 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "113"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "jiaming",
       "target": "pixverse",
       "score": 0.4693,
@@ -549,11 +560,13 @@
     },
     {
       "source": "pixverse",
-      "target": "seedance",
-      "score": 0.4549,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 1 篇文章；共享 4 个邻居",
+      "target": "字节跳动",
+      "score": 0.4394,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
+        "086",
+        "104",
         "113"
       ],
       "status": "suggested"

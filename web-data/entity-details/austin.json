@@ -4,16 +4,17 @@
     "name": "Austin",
     "type": "person",
     "description": "Taku和Neo lab创始人，前Sapient联合创始人",
-    "mention_count": 5,
-    "article_count": 2,
+    "mention_count": 7,
+    "article_count": 3,
     "aliases": [],
     "tags": [
       "AI OS",
       "AI应用",
+      "Personal Agent",
       "连续创业者"
     ],
-    "references": 2,
-    "source_article_count": 2,
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
       {
         "article_id": "136",
@@ -25,6 +26,15 @@
         "mention_count": 3
       },
       {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "053",
         "title": "第一届葬AI炒作大赛（北京线下活动）",
         "date": "2026-01-19",
@@ -34,8 +44,8 @@
         "mention_count": 2
       }
     ],
-    "degree": 10,
-    "composite_weight": 0.0614
+    "degree": 14,
+    "composite_weight": 0.091
   },
   "links": [
     {
@@ -170,6 +180,58 @@
     },
     {
       "source": "austin",
+      "target": "豆包手机",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "Austin认为豆包手机及现有Personal Agent不够本质、自欺欺人",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Austin认为豆包手机及现有Personal Agent不够本质、自欺欺人",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "沐秋",
+      "target": "austin",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "沐秋认为Austin也在进行抽象炒作",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "沐秋认为Austin也在进行抽象炒作",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "austin",
       "target": "neo-lab",
       "relation_type": "founder_of",
       "type": "founder_of",
@@ -227,6 +289,32 @@
           "path": "articles/053_2026-01-19_葬爱咸鱼_第一届葬AI炒作大赛（北京线下活动）.md",
           "date": "2026-01-19",
           "label": "Austin是Taku的创始人",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "austin",
+      "target": "taku-os",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "Austin创立了Taku OS项目并主导开发",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Austin创立了Taku OS项目并主导开发",
           "weight": 1
         }
       ]
@@ -305,6 +393,32 @@
           "path": "articles/136_2026-08-23_葬爱咸鱼_AI应用骗钱，哦不融资指南.md",
           "date": "2026-08-23",
           "label": "Austin表示“理解马卡龙，成为马卡龙”，认可陈锴杰的路径",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "austin",
+      "target": "skydive",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "Austin团队将SkyDive原生集成到Taku OS中并增强其功能",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "Austin团队将SkyDive原生集成到Taku OS中并增强其功能",
           "weight": 1
         }
       ]

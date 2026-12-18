@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "mindlab",
+    "name": "Mindlab",
+    "type": "company",
+    "description": "由马卡龙转型而来的AI公司，被作为Neo Lab现象案例",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "AI应用",
+      "转型"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "191",
+        "title": "写在豆包手机被杀后",
+        "date": "2026-12-18",
+        "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "permalink": "/articles/191",
+        "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0173
+  },
+  "links": [
+    {
+      "source": "mindlab",
+      "target": "taku-os",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Mindlab的Neo Lab转型与Taku OS等AI应用公司的困境进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "191"
+      ],
+      "evidences": [
+        {
+          "article_id": "191",
+          "title": "写在豆包手机被杀后",
+          "permalink": "/articles/191",
+          "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+          "date": "2026-12-18",
+          "label": "文中将Mindlab的Neo Lab转型与Taku OS等AI应用公司的困境进行类比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "taku-os",
+      "target": "mindlab",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将Mindlab的Neo Lab转型与Taku OS等AI应用公司的困境进行类比",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

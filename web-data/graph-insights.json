@@ -10,8 +10,8 @@
     {
       "id": "c01",
       "name": "字节跳动 / 豆包 / LibTV 圈",
-      "node_count": 102,
-      "link_count": 299,
+      "node_count": 116,
+      "link_count": 350,
       "top_nodes": [
         {
           "id": "字节跳动",
@@ -25,160 +25,248 @@
           "name": "豆包",
           "type": "product",
           "degree": 78,
-          "composite_weight": 0.6903
+          "composite_weight": 0.6863
         },
         {
           "id": "libtv",
           "name": "LibTV",
           "type": "product",
           "degree": 62,
-          "composite_weight": 0.6292
+          "composite_weight": 0.6252
         },
         {
           "id": "seedance",
           "name": "Seedance",
           "type": "product",
           "degree": 40,
-          "composite_weight": 0.3884
+          "composite_weight": 0.3858
         },
         {
           "id": "seed",
           "name": "Seed",
           "type": "product",
           "degree": 39,
-          "composite_weight": 0.3771
+          "composite_weight": 0.3752
         }
       ],
       "color": "#7351cf"
     },
     {
-      "id": "c03",
-      "name": "MiniMax / 智谱AI / 阶跃星辰 圈",
-      "node_count": 92,
-      "link_count": 178,
-      "top_nodes": [
-        {
-          "id": "minimax",
-          "name": "MiniMax",
-          "type": "company",
-          "degree": 67,
-          "composite_weight": 0.7807
-        },
-        {
-          "id": "智谱ai",
-          "name": "智谱AI",
-          "type": "company",
-          "degree": 70,
-          "composite_weight": 0.5718
-        },
-        {
-          "id": "阶跃星辰",
-          "name": "阶跃星辰",
-          "type": "company",
-          "degree": 62,
-          "composite_weight": 0.4951
-        },
-        {
-          "id": "月之暗面",
-          "name": "月之暗面",
-          "type": "company",
-          "degree": 31,
-          "composite_weight": 0.2371
-        },
-        {
-          "id": "杨植麟",
-          "name": "杨植麟",
-          "type": "person",
-          "degree": 22,
-          "composite_weight": 0.1962
-        }
-      ],
-      "color": "#f59e0b"
-    },
-    {
       "id": "c02",
-      "name": "Kimi / Claude / Qwen 圈",
-      "node_count": 85,
-      "link_count": 291,
+      "name": "Kimi / MiniMax / 智谱AI 圈",
+      "node_count": 88,
+      "link_count": 192,
       "top_nodes": [
         {
           "id": "kimi",
           "name": "Kimi",
           "type": "product",
           "degree": 88,
-          "composite_weight": 0.8848
+          "composite_weight": 0.8794
         },
+        {
+          "id": "minimax",
+          "name": "MiniMax",
+          "type": "company",
+          "degree": 67,
+          "composite_weight": 0.7748
+        },
+        {
+          "id": "智谱ai",
+          "name": "智谱AI",
+          "type": "company",
+          "degree": 70,
+          "composite_weight": 0.5687
+        },
+        {
+          "id": "tripo",
+          "name": "Tripo",
+          "type": "company",
+          "degree": 25,
+          "composite_weight": 0.2971
+        },
+        {
+          "id": "月之暗面",
+          "name": "月之暗面",
+          "type": "company",
+          "degree": 31,
+          "composite_weight": 0.236
+        }
+      ],
+      "color": "#14c8a8"
+    },
+    {
+      "id": "c03",
+      "name": "Claude / Qwen / ChatGPT 圈",
+      "node_count": 85,
+      "link_count": 259,
+      "top_nodes": [
         {
           "id": "claude",
           "name": "Claude",
           "type": "product",
           "degree": 97,
-          "composite_weight": 0.8196
+          "composite_weight": 0.8151
         },
         {
           "id": "qwen",
           "name": "Qwen",
           "type": "product",
           "degree": 63,
-          "composite_weight": 0.5851
+          "composite_weight": 0.5817
         },
         {
           "id": "chatgpt",
           "name": "ChatGPT",
           "type": "product",
           "degree": 59,
-          "composite_weight": 0.5787
+          "composite_weight": 0.575
         },
         {
           "id": "deepseek",
           "name": "DeepSeek",
           "type": "company",
           "degree": 56,
-          "composite_weight": 0.5233
+          "composite_weight": 0.5194
+        },
+        {
+          "id": "anthropic",
+          "name": "Anthropic",
+          "type": "company",
+          "degree": 41,
+          "composite_weight": 0.4463
         }
       ],
-      "color": "#14c8a8"
+      "color": "#f59e0b"
+    },
+    {
+      "id": "c06",
+      "name": "阶跃星辰 / 美团 / Today AI 圈",
+      "node_count": 81,
+      "link_count": 139,
+      "top_nodes": [
+        {
+          "id": "阶跃星辰",
+          "name": "阶跃星辰",
+          "type": "company",
+          "degree": 62,
+          "composite_weight": 0.4928
+        },
+        {
+          "id": "美团",
+          "name": "美团",
+          "type": "company",
+          "degree": 18,
+          "composite_weight": 0.2259
+        },
+        {
+          "id": "today-ai",
+          "name": "Today AI",
+          "type": "product",
+          "degree": 21,
+          "composite_weight": 0.1542
+        },
+        {
+          "id": "小米",
+          "name": "小米",
+          "type": "company",
+          "degree": 18,
+          "composite_weight": 0.1504
+        },
+        {
+          "id": "光帆耳机",
+          "name": "光帆耳机",
+          "type": "product",
+          "degree": 17,
+          "composite_weight": 0.1215
+        }
+      ],
+      "color": "#a855f7"
+    },
+    {
+      "id": "c13",
+      "name": "马斯克 / a16z / 刘宇 圈",
+      "node_count": 69,
+      "link_count": 114,
+      "top_nodes": [
+        {
+          "id": "马斯克",
+          "name": "马斯克",
+          "type": "person",
+          "degree": 20,
+          "composite_weight": 0.1667
+        },
+        {
+          "id": "a16z",
+          "name": "a16z",
+          "type": "vc_firm",
+          "degree": 17,
+          "composite_weight": 0.1164
+        },
+        {
+          "id": "刘宇",
+          "name": "刘宇",
+          "type": "person",
+          "degree": 14,
+          "composite_weight": 0.1138
+        },
+        {
+          "id": "vivix",
+          "name": "Vivix",
+          "type": "company",
+          "degree": 15,
+          "composite_weight": 0.1093
+        },
+        {
+          "id": "田柯宇",
+          "name": "田柯宇",
+          "type": "person",
+          "degree": 10,
+          "composite_weight": 0.0966
+        }
+      ],
+      "color": "#f59e0b"
     },
     {
       "id": "c04",
       "name": "阿里巴巴 / 腾讯 / MuleRun 圈",
-      "node_count": 61,
-      "link_count": 119,
+      "node_count": 66,
+      "link_count": 124,
       "top_nodes": [
         {
           "id": "阿里巴巴",
           "name": "阿里巴巴",
           "type": "company",
-          "degree": 56,
-          "composite_weight": 0.5792
+          "degree": 58,
+          "composite_weight": 0.6031
         },
         {
           "id": "腾讯",
           "name": "腾讯",
           "type": "company",
           "degree": 41,
-          "composite_weight": 0.3764
+          "composite_weight": 0.3741
         },
         {
           "id": "mulerun",
           "name": "MuleRun",
           "type": "product",
           "degree": 33,
-          "composite_weight": 0.2419
+          "composite_weight": 0.2411
         },
         {
           "id": "workbuddy",
           "name": "WorkBuddy",
           "type": "product",
           "degree": 27,
-          "composite_weight": 0.2175
+          "composite_weight": 0.2162
         },
         {
           "id": "千问办公",
           "name": "千问办公",
           "type": "product",
           "degree": 15,
-          "composite_weight": 0.1442
+          "composite_weight": 0.1431
         }
       ],
       "color": "#ef476f"
@@ -186,181 +274,93 @@
     {
       "id": "c05",
       "name": "Manus / GenSpark / Agnes 圈",
-      "node_count": 51,
-      "link_count": 106,
+      "node_count": 50,
+      "link_count": 107,
       "top_nodes": [
         {
           "id": "manus",
           "name": "Manus",
           "type": "product",
           "degree": 71,
-          "composite_weight": 0.5308
+          "composite_weight": 0.5282
         },
         {
           "id": "genspark",
           "name": "GenSpark",
           "type": "product",
           "degree": 36,
-          "composite_weight": 0.2209
+          "composite_weight": 0.2204
         },
         {
           "id": "agnes",
           "name": "Agnes",
           "type": "product",
           "degree": 25,
-          "composite_weight": 0.1504
+          "composite_weight": 0.1502
         },
         {
           "id": "flowith-os",
           "name": "Flowith OS",
           "type": "product",
           "degree": 20,
-          "composite_weight": 0.115
+          "composite_weight": 0.1148
         },
         {
           "id": "youmind",
           "name": "YouMind",
           "type": "product",
           "degree": 10,
-          "composite_weight": 0.0583
+          "composite_weight": 0.0582
         }
       ],
       "color": "#4cc9f0"
     },
     {
       "id": "c09",
-      "name": "沐秋 / MiniMax H3 / 葬爱咸鱼 圈",
-      "node_count": 48,
-      "link_count": 93,
+      "name": "沐秋 / 钉钉 / 葬爱咸鱼 圈",
+      "node_count": 44,
+      "link_count": 85,
       "top_nodes": [
         {
           "id": "沐秋",
           "name": "沐秋",
           "type": "person",
-          "degree": 22,
-          "composite_weight": 0.2227
+          "degree": 23,
+          "composite_weight": 0.2328
         },
         {
-          "id": "minimax-h3",
-          "name": "MiniMax H3",
+          "id": "钉钉",
+          "name": "钉钉",
           "type": "product",
-          "degree": 23,
-          "composite_weight": 0.2102
+          "degree": 27,
+          "composite_weight": 0.1996
         },
         {
           "id": "葬爱咸鱼",
           "name": "葬爱咸鱼",
           "type": "person",
           "degree": 22,
-          "composite_weight": 0.1832
-        },
-        {
-          "id": "seedance-2-5",
-          "name": "Seedance 2.5",
-          "type": "product",
-          "degree": 14,
-          "composite_weight": 0.1654
+          "composite_weight": 0.1819
         },
         {
           "id": "looki",
           "name": "Looki",
           "type": "product",
           "degree": 21,
-          "composite_weight": 0.1635
+          "composite_weight": 0.1628
+        },
+        {
+          "id": "plaud",
+          "name": "Plaud",
+          "type": "product",
+          "degree": 21,
+          "composite_weight": 0.1539
         }
       ],
       "color": "#06b6d4"
     },
     {
-      "id": "c18",
-      "name": "Aippy / 锦秋基金 / 田柯宇 圈",
-      "node_count": 48,
-      "link_count": 83,
-      "top_nodes": [
-        {
-          "id": "aippy",
-          "name": "Aippy",
-          "type": "product",
-          "degree": 19,
-          "composite_weight": 0.12
-        },
-        {
-          "id": "锦秋基金",
-          "name": "锦秋基金",
-          "type": "vc_firm",
-          "degree": 17,
-          "composite_weight": 0.1096
-        },
-        {
-          "id": "田柯宇",
-          "name": "田柯宇",
-          "type": "person",
-          "degree": 10,
-          "composite_weight": 0.097
-        },
-        {
-          "id": "红杉资本",
-          "name": "红杉资本",
-          "type": "vc_firm",
-          "degree": 14,
-          "composite_weight": 0.0887
-        },
-        {
-          "id": "idg",
-          "name": "IDG",
-          "type": "vc_firm",
-          "degree": 13,
-          "composite_weight": 0.087
-        }
-      ],
-      "color": "#f97316"
-    },
-    {
-      "id": "c14",
-      "name": "马斯克 / a16z / 刘宇 圈",
-      "node_count": 47,
-      "link_count": 75,
-      "top_nodes": [
-        {
-          "id": "马斯克",
-          "name": "马斯克",
-          "type": "person",
-          "degree": 20,
-          "composite_weight": 0.1679
-        },
-        {
-          "id": "a16z",
-          "name": "a16z",
-          "type": "vc_firm",
-          "degree": 17,
-          "composite_weight": 0.1168
-        },
-        {
-          "id": "刘宇",
-          "name": "刘宇",
-          "type": "person",
-          "degree": 14,
-          "composite_weight": 0.1146
-        },
-        {
-          "id": "vivix",
-          "name": "Vivix",
-          "type": "company",
-          "degree": 15,
-          "composite_weight": 0.1098
-        },
-        {
-          "id": "grok",
-          "name": "Grok",
-          "type": "product",
-          "degree": 12,
-          "composite_weight": 0.0794
-        }
-      ],
-      "color": "#ef476f"
-    },
-    {
-      "id": "c06",
+      "id": "c07",
       "name": "百度 / 文心一言 / 百度搭子 圈",
       "node_count": 40,
       "link_count": 73,
@@ -370,38 +370,38 @@
           "name": "百度",
           "type": "company",
           "degree": 41,
-          "composite_weight": 0.415
+          "composite_weight": 0.4126
         },
         {
           "id": "文心一言",
           "name": "文心一言",
           "type": "product",
           "degree": 14,
-          "composite_weight": 0.1459
+          "composite_weight": 0.145
         },
         {
           "id": "百度搭子",
           "name": "百度搭子",
           "type": "product",
           "degree": 15,
-          "composite_weight": 0.1172
+          "composite_weight": 0.1169
         },
         {
           "id": "张月光",
           "name": "张月光",
           "type": "person",
           "degree": 12,
-          "composite_weight": 0.0896
+          "composite_weight": 0.0891
         },
         {
           "id": "listenhub",
           "name": "ListenHub",
           "type": "product",
           "degree": 13,
-          "composite_weight": 0.0752
+          "composite_weight": 0.0751
         }
       ],
-      "color": "#a855f7"
+      "color": "#22c55e"
     },
     {
       "id": "c08",
@@ -414,41 +414,41 @@
           "name": "马卡龙",
           "type": "product",
           "degree": 30,
-          "composite_weight": 0.2421
+          "composite_weight": 0.241
         },
         {
           "id": "蚂蚁集团",
           "name": "蚂蚁集团",
           "type": "company",
           "degree": 34,
-          "composite_weight": 0.2297
+          "composite_weight": 0.2287
         },
         {
           "id": "灵光",
           "name": "灵光",
           "type": "product",
           "degree": 18,
-          "composite_weight": 0.1292
+          "composite_weight": 0.1287
         },
         {
           "id": "秒哒",
           "name": "秒哒",
           "type": "product",
           "degree": 8,
-          "composite_weight": 0.0529
+          "composite_weight": 0.0526
         },
         {
           "id": "蚂蚁灵光",
           "name": "蚂蚁灵光",
           "type": "product",
           "degree": 7,
-          "composite_weight": 0.0524
+          "composite_weight": 0.052
         }
       ],
       "color": "#f97316"
     },
     {
-      "id": "c11",
+      "id": "c10",
       "name": "黄仁勋 / 英伟达 / Minimax M4 圈",
       "node_count": 30,
       "link_count": 47,
@@ -458,85 +458,85 @@
           "name": "黄仁勋",
           "type": "person",
           "degree": 10,
-          "composite_weight": 0.1985
+          "composite_weight": 0.1967
         },
         {
           "id": "英伟达",
           "name": "英伟达",
           "type": "company",
           "degree": 15,
-          "composite_weight": 0.1685
+          "composite_weight": 0.167
         },
         {
           "id": "minimax-m4",
           "name": "Minimax M4",
           "type": "product",
           "degree": 9,
-          "composite_weight": 0.1019
+          "composite_weight": 0.1014
         },
         {
           "id": "凯一",
           "name": "凯一",
           "type": "person",
           "degree": 9,
-          "composite_weight": 0.0819
+          "composite_weight": 0.0813
         },
         {
           "id": "李飞飞",
           "name": "李飞飞",
           "type": "person",
           "degree": 9,
-          "composite_weight": 0.0667
+          "composite_weight": 0.0662
         }
       ],
-      "color": "#7351cf"
+      "color": "#e879f9"
     },
     {
-      "id": "c07",
-      "name": "Tripo / 美团 / Today AI 圈",
-      "node_count": 29,
-      "link_count": 48,
+      "id": "c16",
+      "name": "锦秋基金 / 红杉资本 / 小红书 圈",
+      "node_count": 28,
+      "link_count": 44,
       "top_nodes": [
         {
-          "id": "tripo",
-          "name": "Tripo",
+          "id": "锦秋基金",
+          "name": "锦秋基金",
+          "type": "vc_firm",
+          "degree": 17,
+          "composite_weight": 0.1091
+        },
+        {
+          "id": "红杉资本",
+          "name": "红杉资本",
+          "type": "vc_firm",
+          "degree": 14,
+          "composite_weight": 0.0884
+        },
+        {
+          "id": "小红书",
+          "name": "小红书",
           "type": "company",
-          "degree": 25,
-          "composite_weight": 0.2991
-        },
-        {
-          "id": "美团",
-          "name": "美团",
-          "type": "company",
-          "degree": 18,
-          "composite_weight": 0.2276
-        },
-        {
-          "id": "today-ai",
-          "name": "Today AI",
-          "type": "product",
-          "degree": 21,
-          "composite_weight": 0.155
-        },
-        {
-          "id": "meshy",
-          "name": "Meshy",
-          "type": "company",
-          "degree": 8,
-          "composite_weight": 0.0943
-        },
-        {
-          "id": "amoo",
-          "name": "Amoo",
-          "type": "product",
           "degree": 10,
-          "composite_weight": 0.0809
+          "composite_weight": 0.0869
+        },
+        {
+          "id": "杨洁",
+          "name": "杨洁",
+          "type": "person",
+          "degree": 10,
+          "composite_weight": 0.0655
+        },
+        {
+          "id": "yc",
+          "name": "YC",
+          "type": "vc_firm",
+          "degree": 9,
+          "composite_weight": 0.0571
         }
       ],
-      "color": "#22c55e"
+      "color": "#a855f7"
     },
     {
-      "id": "c15",
+      "id": "c14",
       "name": "Bloome / 明超平 / YouWare 圈",
       "node_count": 27,
       "link_count": 54,
@@ -546,85 +546,41 @@
           "name": "Bloome",
           "type": "product",
           "degree": 24,
-          "composite_weight": 0.1617
+          "composite_weight": 0.1613
         },
         {
           "id": "明超平",
           "name": "明超平",
           "type": "person",
           "degree": 18,
-          "composite_weight": 0.1354
+          "composite_weight": 0.1347
         },
         {
           "id": "youware",
           "name": "YouWare",
           "type": "product",
           "degree": 16,
-          "composite_weight": 0.1297
+          "composite_weight": 0.1289
         },
         {
           "id": "slock",
           "name": "Slock",
           "type": "product",
           "degree": 10,
-          "composite_weight": 0.0832
+          "composite_weight": 0.0829
         },
         {
           "id": "lovable",
           "name": "Lovable",
           "type": "product",
           "degree": 9,
-          "composite_weight": 0.0668
+          "composite_weight": 0.0666
         }
       ],
-      "color": "#4cc9f0"
+      "color": "#ef476f"
     },
     {
-      "id": "c10",
-      "name": "钉钉 / Plaud / Raft 圈",
-      "node_count": 25,
-      "link_count": 46,
-      "top_nodes": [
-        {
-          "id": "钉钉",
-          "name": "钉钉",
-          "type": "product",
-          "degree": 27,
-          "composite_weight": 0.2005
-        },
-        {
-          "id": "plaud",
-          "name": "Plaud",
-          "type": "product",
-          "degree": 21,
-          "composite_weight": 0.1546
-        },
-        {
-          "id": "raft",
-          "name": "Raft",
-          "type": "product",
-          "degree": 15,
-          "composite_weight": 0.1104
-        },
-        {
-          "id": "tutti",
-          "name": "Tutti",
-          "type": "product",
-          "degree": 7,
-          "composite_weight": 0.0494
-        },
-        {
-          "id": "note",
-          "name": "Note",
-          "type": "product",
-          "degree": 6,
-          "composite_weight": 0.0338
-        }
-      ],
-      "color": "#e879f9"
-    },
-    {
-      "id": "c12",
+      "id": "c11",
       "name": "Tipsy / OOC / Zeta 圈",
       "node_count": 22,
       "link_count": 38,
@@ -634,41 +590,41 @@
           "name": "Tipsy",
           "type": "product",
           "degree": 22,
-          "composite_weight": 0.189
+          "composite_weight": 0.1883
         },
         {
           "id": "ooc",
           "name": "OOC",
           "type": "product",
           "degree": 5,
-          "composite_weight": 0.0711
+          "composite_weight": 0.0707
         },
         {
           "id": "zeta",
           "name": "Zeta",
           "type": "product",
           "degree": 7,
-          "composite_weight": 0.0611
+          "composite_weight": 0.0609
         },
         {
           "id": "emochi",
           "name": "Emochi",
           "type": "product",
           "degree": 4,
-          "composite_weight": 0.0518
+          "composite_weight": 0.0513
         },
         {
           "id": "作业帮",
           "name": "作业帮",
           "type": "company",
           "degree": 5,
-          "composite_weight": 0.0407
+          "composite_weight": 0.0405
         }
       ],
-      "color": "#14c8a8"
+      "color": "#7351cf"
     },
     {
-      "id": "c13",
+      "id": "c12",
       "name": "Elys / EVE / 良配 圈",
       "node_count": 22,
       "link_count": 45,
@@ -678,85 +634,41 @@
           "name": "Elys",
           "type": "product",
           "degree": 25,
-          "composite_weight": 0.1778
+          "composite_weight": 0.1773
         },
         {
           "id": "eve",
           "name": "EVE",
           "type": "product",
           "degree": 12,
-          "composite_weight": 0.0907
+          "composite_weight": 0.0904
         },
         {
           "id": "良配",
           "name": "良配",
           "type": "product",
           "degree": 8,
-          "composite_weight": 0.0746
+          "composite_weight": 0.0743
         },
         {
           "id": "自然选择",
           "name": "自然选择",
           "type": "company",
           "degree": 8,
-          "composite_weight": 0.0543
+          "composite_weight": 0.0541
         },
         {
           "id": "tinder",
           "name": "Tinder",
           "type": "product",
           "degree": 8,
-          "composite_weight": 0.0525
+          "composite_weight": 0.0523
         }
       ],
-      "color": "#f59e0b"
+      "color": "#14c8a8"
     },
     {
-      "id": "c16",
-      "name": "PixVerse / 谷歌 / MaineCoon 圈",
-      "node_count": 21,
-      "link_count": 39,
-      "top_nodes": [
-        {
-          "id": "pixverse",
-          "name": "PixVerse",
-          "type": "product",
-          "degree": 22,
-          "composite_weight": 0.1568
-        },
-        {
-          "id": "谷歌",
-          "name": "谷歌",
-          "type": "company",
-          "degree": 18,
-          "composite_weight": 0.1289
-        },
-        {
-          "id": "mainecoon",
-          "name": "MaineCoon",
-          "type": "product",
-          "degree": 11,
-          "composite_weight": 0.0738
-        },
-        {
-          "id": "crepal",
-          "name": "CrePal",
-          "type": "product",
-          "degree": 12,
-          "composite_weight": 0.0718
-        },
-        {
-          "id": "happy-oyster",
-          "name": "Happy Oyster",
-          "type": "product",
-          "degree": 7,
-          "composite_weight": 0.057
-        }
-      ],
-      "color": "#a855f7"
-    },
-    {
-      "id": "c17",
+      "id": "c15",
       "name": "小智AI / 拓竹 / 芙崽 圈",
       "node_count": 19,
       "link_count": 28,
@@ -766,85 +678,85 @@
           "name": "小智AI",
           "type": "product",
           "degree": 19,
-          "composite_weight": 0.1316
+          "composite_weight": 0.1311
         },
         {
           "id": "拓竹",
           "name": "拓竹",
           "type": "company",
           "degree": 10,
-          "composite_weight": 0.0966
+          "composite_weight": 0.096
         },
         {
           "id": "芙崽",
           "name": "芙崽",
           "type": "product",
           "degree": 3,
-          "composite_weight": 0.0234
+          "composite_weight": 0.0232
         },
         {
           "id": "虾哥",
           "name": "虾哥",
           "type": "person",
           "degree": 1,
-          "composite_weight": 0.0229
+          "composite_weight": 0.0226
         },
         {
           "id": "esp32",
           "name": "ESP32",
           "type": "product",
           "degree": 3,
-          "composite_weight": 0.0223
+          "composite_weight": 0.0221
         }
       ],
-      "color": "#22c55e"
+      "color": "#4cc9f0"
     },
     {
-      "id": "c21",
-      "name": "Austin / Taku / Neo lab 圈",
-      "node_count": 9,
-      "link_count": 12,
+      "id": "c17",
+      "name": "Austin / Taku OS / Taku 圈",
+      "node_count": 12,
+      "link_count": 17,
       "top_nodes": [
         {
           "id": "austin",
           "name": "Austin",
           "type": "person",
-          "degree": 10,
-          "composite_weight": 0.0614
+          "degree": 14,
+          "composite_weight": 0.091
+        },
+        {
+          "id": "taku-os",
+          "name": "Taku OS",
+          "type": "product",
+          "degree": 6,
+          "composite_weight": 0.055
         },
         {
           "id": "taku",
           "name": "Taku",
           "type": "product",
           "degree": 5,
-          "composite_weight": 0.0469
+          "composite_weight": 0.0466
+        },
+        {
+          "id": "skydive",
+          "name": "SkyDive",
+          "type": "product",
+          "degree": 3,
+          "composite_weight": 0.0374
         },
         {
           "id": "neo-lab",
           "name": "Neo lab",
           "type": "company",
           "degree": 5,
-          "composite_weight": 0.0331
-        },
-        {
-          "id": "mind-lab",
-          "name": "Mind lab",
-          "type": "company",
-          "degree": 3,
-          "composite_weight": 0.02
-        },
-        {
-          "id": "陈锴杰",
-          "name": "陈锴杰",
-          "type": "person",
-          "degree": 2,
-          "composite_weight": 0.0149
+          "composite_weight": 0.0329
         }
       ],
-      "color": "#7351cf"
+      "color": "#22c55e"
     },
     {
-      "id": "c22",
+      "id": "c19",
       "name": "五星好市民 / GTA / 吴萌 圈",
       "node_count": 9,
       "link_count": 13,
@@ -854,28 +766,28 @@
           "name": "五星好市民",
           "type": "product",
           "degree": 9,
-          "composite_weight": 0.0577
+          "composite_weight": 0.0576
         },
         {
           "id": "gta",
           "name": "GTA",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0234
+          "composite_weight": 0.0232
         },
         {
           "id": "吴萌",
           "name": "吴萌",
           "type": "person",
           "degree": 3,
-          "composite_weight": 0.0192
+          "composite_weight": 0.0191
         },
         {
           "id": "miao",
           "name": "MiAO",
           "type": "company",
           "degree": 2,
-          "composite_weight": 0.014
+          "composite_weight": 0.0139
         },
         {
           "id": "三角洲",
@@ -885,10 +797,10 @@
           "composite_weight": 0.0131
         }
       ],
-      "color": "#14c8a8"
+      "color": "#06b6d4"
     },
     {
-      "id": "c19",
+      "id": "c18",
       "name": "Yinsen / OpenRouter / Hermes Agent 圈",
       "node_count": 8,
       "link_count": 10,
@@ -898,21 +810,21 @@
           "name": "Yinsen",
           "type": "person",
           "degree": 13,
-          "composite_weight": 0.0903
+          "composite_weight": 0.09
         },
         {
           "id": "openrouter",
           "name": "OpenRouter",
           "type": "company",
           "degree": 4,
-          "composite_weight": 0.0436
+          "composite_weight": 0.0432
         },
         {
           "id": "hermes-agent",
           "name": "Hermes Agent",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0272
+          "composite_weight": 0.027
         },
         {
           "id": "高利明",
@@ -929,142 +841,10 @@
           "composite_weight": 0.0127
         }
       ],
-      "color": "#06b6d4"
-    },
-    {
-      "id": "c23",
-      "name": "Ego Lite / 懂模帝 / 钟十六 圈",
-      "node_count": 6,
-      "link_count": 6,
-      "top_nodes": [
-        {
-          "id": "ego-lite",
-          "name": "Ego Lite",
-          "type": "product",
-          "degree": 4,
-          "composite_weight": 0.0533
-        },
-        {
-          "id": "懂模帝",
-          "name": "懂模帝",
-          "type": "product",
-          "degree": 5,
-          "composite_weight": 0.0488
-        },
-        {
-          "id": "钟十六",
-          "name": "钟十六",
-          "type": "person",
-          "degree": 5,
-          "composite_weight": 0.0444
-        },
-        {
-          "id": "正阳",
-          "name": "正阳",
-          "type": "person",
-          "degree": 2,
-          "composite_weight": 0.0191
-        },
-        {
-          "id": "aute",
-          "name": "Aute",
-          "type": "company",
-          "degree": 1,
-          "composite_weight": 0.0134
-        }
-      ],
-      "color": "#f59e0b"
-    },
-    {
-      "id": "c20",
-      "name": "峰哥 / 论论创始人 / 论论 圈",
-      "node_count": 5,
-      "link_count": 9,
-      "top_nodes": [
-        {
-          "id": "峰哥",
-          "name": "峰哥",
-          "type": "person",
-          "degree": 9,
-          "composite_weight": 0.0747
-        },
-        {
-          "id": "论论创始人",
-          "name": "论论创始人",
-          "type": "person",
-          "degree": 5,
-          "composite_weight": 0.027
-        },
-        {
-          "id": "论论",
-          "name": "论论",
-          "type": "product",
-          "degree": 3,
-          "composite_weight": 0.0258
-        },
-        {
-          "id": "闹闹",
-          "name": "闹闹",
-          "type": "person",
-          "degree": 4,
-          "composite_weight": 0.025
-        },
-        {
-          "id": "牟其中",
-          "name": "牟其中",
-          "type": "person",
-          "degree": 2,
-          "composite_weight": 0.0116
-        }
-      ],
-      "color": "#e879f9"
+      "color": "#f97316"
     },
     {
       "id": "c24",
-      "name": "Artificial Analysis / Benchmarks' Last Exam / Terminal-Bench 4.0 圈",
-      "node_count": 5,
-      "link_count": 5,
-      "top_nodes": [
-        {
-          "id": "artificial-analysis",
-          "name": "Artificial Analysis",
-          "type": "company",
-          "degree": 3,
-          "composite_weight": 0.0439
-        },
-        {
-          "id": "benchmarks-last-exam",
-          "name": "Benchmarks' Last Exam",
-          "type": "product",
-          "degree": 4,
-          "composite_weight": 0.0382
-        },
-        {
-          "id": "terminal-bench-4-0",
-          "name": "Terminal-Bench 4.0",
-          "type": "product",
-          "degree": 1,
-          "composite_weight": 0.0228
-        },
-        {
-          "id": "james",
-          "name": "James",
-          "type": "person",
-          "degree": 2,
-          "composite_weight": 0.0216
-        },
-        {
-          "id": "automationbench",
-          "name": "AutomationBench",
-          "type": "product",
-          "degree": 1,
-          "composite_weight": 0.0122
-        }
-      ],
-      "color": "#ef476f"
-    },
-    {
-      "id": "c29",
       "name": "躺在废墟里 / Chinese Writing Naturalness Benchmark / 特德·姜 圈",
       "node_count": 4,
       "link_count": 4,
@@ -1074,34 +854,34 @@
           "name": "躺在废墟里",
           "type": "person",
           "degree": 3,
-          "composite_weight": 0.0224
+          "composite_weight": 0.0222
         },
         {
           "id": "chinese-writing-naturalness-benchmark",
           "name": "Chinese Writing Naturalness Benchmark",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0193
+          "composite_weight": 0.0191
         },
         {
           "id": "特德-姜",
           "name": "特德·姜",
           "type": "person",
           "degree": 2,
-          "composite_weight": 0.0172
+          "composite_weight": 0.017
         },
         {
           "id": "jev",
           "name": "Jev",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.0141
+          "composite_weight": 0.0139
         }
       ],
-      "color": "#06b6d4"
+      "color": "#ef476f"
     },
     {
-      "id": "c32",
+      "id": "c27",
       "name": "网易 / 丁磊 / 有道龙虾 圈",
       "node_count": 3,
       "link_count": 2,
@@ -1111,27 +891,27 @@
           "name": "网易",
           "type": "company",
           "degree": 2,
-          "composite_weight": 0.0201
+          "composite_weight": 0.0199
         },
         {
           "id": "丁磊",
           "name": "丁磊",
           "type": "person",
           "degree": 1,
-          "composite_weight": 0.0168
+          "composite_weight": 0.0165
         },
         {
           "id": "有道龙虾",
           "name": "有道龙虾",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.009
+          "composite_weight": 0.0089
         }
       ],
-      "color": "#14c8a8"
+      "color": "#22c55e"
     },
     {
-      "id": "c33",
+      "id": "c28",
       "name": "真格基金 / BodyPark / 云望创新 圈",
       "node_count": 3,
       "link_count": 2,
@@ -1141,27 +921,27 @@
           "name": "真格基金",
           "type": "vc_firm",
           "degree": 2,
-          "composite_weight": 0.0198
+          "composite_weight": 0.0196
         },
         {
           "id": "bodypark",
           "name": "BodyPark",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.0089
+          "composite_weight": 0.0088
         },
         {
           "id": "云望创新",
           "name": "云望创新",
           "type": "company",
           "degree": 1,
-          "composite_weight": 0.0089
+          "composite_weight": 0.0088
         }
       ],
-      "color": "#f59e0b"
+      "color": "#f97316"
     },
     {
-      "id": "c35",
+      "id": "c30",
       "name": "淘天集团 / 张迪 / 郑波 圈",
       "node_count": 3,
       "link_count": 3,
@@ -1171,27 +951,27 @@
           "name": "淘天集团",
           "type": "company",
           "degree": 2,
-          "composite_weight": 0.0193
+          "composite_weight": 0.0191
         },
         {
           "id": "张迪",
           "name": "张迪",
           "type": "person",
           "degree": 2,
-          "composite_weight": 0.0172
+          "composite_weight": 0.0171
         },
         {
           "id": "郑波",
           "name": "郑波",
           "type": "person",
           "degree": 2,
-          "composite_weight": 0.0172
+          "composite_weight": 0.0171
         }
       ],
-      "color": "#4cc9f0"
+      "color": "#e879f9"
     },
     {
-      "id": "c39",
+      "id": "c34",
       "name": "Pardazeshgaran Zaban-e Vira / Viravirast / Viratype 圈",
       "node_count": 3,
       "link_count": 2,
@@ -1201,27 +981,27 @@
           "name": "Pardazeshgaran Zaban-e Vira",
           "type": "company",
           "degree": 2,
-          "composite_weight": 0.0162
+          "composite_weight": 0.016
         },
         {
           "id": "viravirast",
           "name": "Viravirast",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.0128
+          "composite_weight": 0.0126
         },
         {
           "id": "viratype",
           "name": "Viratype",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.011
+          "composite_weight": 0.0109
         }
       ],
-      "color": "#06b6d4"
+      "color": "#ef476f"
     },
     {
-      "id": "c25",
+      "id": "c20",
       "name": "Moya / 郑潜 圈",
       "node_count": 2,
       "link_count": 2,
@@ -1231,20 +1011,20 @@
           "name": "Moya",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0335
+          "composite_weight": 0.0332
         },
         {
           "id": "郑潜",
           "name": "郑潜",
           "type": "person",
           "degree": 2,
-          "composite_weight": 0.0188
+          "composite_weight": 0.0186
         }
       ],
-      "color": "#4cc9f0"
+      "color": "#e879f9"
     },
     {
-      "id": "c26",
+      "id": "c21",
       "name": "Claude Fable 5.2 / GLM-5.4 圈",
       "node_count": 2,
       "link_count": 2,
@@ -1254,20 +1034,20 @@
           "name": "Claude Fable 5.2",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0306
+          "composite_weight": 0.0303
         },
         {
           "id": "glm-5-4",
           "name": "GLM-5.4",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0208
+          "composite_weight": 0.0206
         }
       ],
-      "color": "#a855f7"
+      "color": "#7351cf"
     },
     {
-      "id": "c28",
+      "id": "c23",
       "name": "看准 / Boss直聘 圈",
       "node_count": 2,
       "link_count": 3,
@@ -1277,20 +1057,20 @@
           "name": "看准",
           "type": "product",
           "degree": 3,
-          "composite_weight": 0.0249
+          "composite_weight": 0.0248
         },
         {
           "id": "boss直聘",
           "name": "Boss直聘",
           "type": "company",
           "degree": 3,
-          "composite_weight": 0.0219
+          "composite_weight": 0.0218
         }
       ],
-      "color": "#f97316"
+      "color": "#f59e0b"
     },
     {
-      "id": "c30",
+      "id": "c25",
       "name": "Claude Opus / Fable 5.2 圈",
       "node_count": 2,
       "link_count": 2,
@@ -1300,20 +1080,20 @@
           "name": "Claude Opus",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0213
+          "composite_weight": 0.0211
         },
         {
           "id": "fable-5-2",
           "name": "Fable 5.2",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0213
+          "composite_weight": 0.0211
         }
       ],
-      "color": "#e879f9"
+      "color": "#4cc9f0"
     },
     {
-      "id": "c31",
+      "id": "c26",
       "name": "葬AI基准测试 / SWE-bench 圈",
       "node_count": 2,
       "link_count": 2,
@@ -1323,20 +1103,20 @@
           "name": "葬AI基准测试",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0212
+          "composite_weight": 0.0211
         },
         {
           "id": "swe-bench",
           "name": "SWE-bench",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0149
+          "composite_weight": 0.0148
         }
       ],
-      "color": "#7351cf"
+      "color": "#a855f7"
     },
     {
-      "id": "c36",
+      "id": "c31",
       "name": "Nuna / Whoop手环 圈",
       "node_count": 2,
       "link_count": 2,
@@ -1346,20 +1126,20 @@
           "name": "Nuna",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.0172
+          "composite_weight": 0.017
         },
         {
           "id": "whoop手环",
           "name": "Whoop手环",
           "type": "product",
           "degree": 2,
-          "composite_weight": 0.015
+          "composite_weight": 0.0149
         }
       ],
-      "color": "#a855f7"
+      "color": "#7351cf"
     },
     {
-      "id": "c40",
+      "id": "c35",
       "name": "Theseus Labs / 元环智能 圈",
       "node_count": 2,
       "link_count": 2,
@@ -1369,20 +1149,20 @@
           "name": "Theseus Labs",
           "type": "company",
           "degree": 2,
-          "composite_weight": 0.0158
+          "composite_weight": 0.0157
         },
         {
           "id": "元环智能",
           "name": "元环智能",
           "type": "company",
           "degree": 2,
-          "composite_weight": 0.0158
+          "composite_weight": 0.0157
         }
       ],
-      "color": "#e879f9"
+      "color": "#4cc9f0"
     },
     {
-      "id": "c42",
+      "id": "c37",
       "name": "Mimo V2.6 Pro / Xiaomi 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1392,20 +1172,20 @@
           "name": "Mimo V2.6 Pro",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.0143
+          "composite_weight": 0.0141
         },
         {
           "id": "xiaomi",
           "name": "Xiaomi",
           "type": "company",
           "degree": 1,
-          "composite_weight": 0.0122
+          "composite_weight": 0.012
         }
       ],
-      "color": "#14c8a8"
+      "color": "#22c55e"
     },
     {
-      "id": "c43",
+      "id": "c38",
       "name": "Fizzz / Vivix宇神 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1415,43 +1195,20 @@
           "name": "Fizzz",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.014
+          "composite_weight": 0.0138
         },
         {
           "id": "vivix宇神",
           "name": "Vivix宇神",
           "type": "person",
           "degree": 1,
-          "composite_weight": 0.0119
+          "composite_weight": 0.0118
         }
       ],
-      "color": "#f59e0b"
+      "color": "#f97316"
     },
     {
-      "id": "c45",
-      "name": "Hi3D / 卷卷 圈",
-      "node_count": 2,
-      "link_count": 1,
-      "top_nodes": [
-        {
-          "id": "hi3d",
-          "name": "Hi3D",
-          "type": "product",
-          "degree": 1,
-          "composite_weight": 0.0129
-        },
-        {
-          "id": "卷卷",
-          "name": "卷卷",
-          "type": "person",
-          "degree": 1,
-          "composite_weight": 0.0129
-        }
-      ],
-      "color": "#4cc9f0"
-    },
-    {
-      "id": "c46",
+      "id": "c40",
       "name": "柯洁 / 阿尔法狗 圈",
       "node_count": 2,
       "link_count": 2,
@@ -1471,10 +1228,33 @@
           "composite_weight": 0.0129
         }
       ],
-      "color": "#a855f7"
+      "color": "#e879f9"
     },
     {
-      "id": "c47",
+      "id": "c41",
+      "name": "Hi3D / 卷卷 圈",
+      "node_count": 2,
+      "link_count": 1,
+      "top_nodes": [
+        {
+          "id": "hi3d",
+          "name": "Hi3D",
+          "type": "product",
+          "degree": 1,
+          "composite_weight": 0.0128
+        },
+        {
+          "id": "卷卷",
+          "name": "卷卷",
+          "type": "person",
+          "degree": 1,
+          "composite_weight": 0.0128
+        }
+      ],
+      "color": "#7351cf"
+    },
+    {
+      "id": "c42",
       "name": "小鹏 / 理想 圈",
       "node_count": 2,
       "link_count": 2,
@@ -1494,10 +1274,10 @@
           "composite_weight": 0.0123
         }
       ],
-      "color": "#22c55e"
+      "color": "#14c8a8"
     },
     {
-      "id": "c48",
+      "id": "c43",
       "name": "Seele / 王诗沐 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1507,20 +1287,20 @@
           "name": "Seele",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.0112
+          "composite_weight": 0.011
         },
         {
           "id": "王诗沐",
           "name": "王诗沐",
           "type": "person",
           "degree": 1,
-          "composite_weight": 0.0112
+          "composite_weight": 0.011
         }
       ],
-      "color": "#f97316"
+      "color": "#f59e0b"
     },
     {
-      "id": "c49",
+      "id": "c44",
       "name": "Odyss / Chris 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1530,20 +1310,20 @@
           "name": "Odyss",
           "type": "company",
           "degree": 1,
-          "composite_weight": 0.0109
+          "composite_weight": 0.0108
         },
         {
           "id": "chris",
           "name": "Chris",
           "type": "person",
           "degree": 1,
-          "composite_weight": 0.0088
+          "composite_weight": 0.0087
         }
       ],
-      "color": "#06b6d4"
+      "color": "#ef476f"
     },
     {
-      "id": "c51",
+      "id": "c46",
       "name": "葬AI Web4 / Justin 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1553,7 +1333,7 @@
           "name": "葬AI Web4",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.01
+          "composite_weight": 0.0099
         },
         {
           "id": "justin",
@@ -1563,10 +1343,10 @@
           "composite_weight": 0.0077
         }
       ],
-      "color": "#7351cf"
+      "color": "#a855f7"
     },
     {
-      "id": "c52",
+      "id": "c47",
       "name": "LPM 1.0 / 蔡浩宇 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1576,20 +1356,20 @@
           "name": "LPM 1.0",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.0089
+          "composite_weight": 0.0088
         },
         {
           "id": "蔡浩宇",
           "name": "蔡浩宇",
           "type": "person",
           "degree": 1,
-          "composite_weight": 0.0089
+          "composite_weight": 0.0088
         }
       ],
-      "color": "#14c8a8"
+      "color": "#22c55e"
     },
     {
-      "id": "c53",
+      "id": "c48",
       "name": "VAM 1.0 / 虎牙 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1599,20 +1379,20 @@
           "name": "VAM 1.0",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.0089
+          "composite_weight": 0.0088
         },
         {
           "id": "虎牙",
           "name": "虎牙",
           "type": "company",
           "degree": 1,
-          "composite_weight": 0.0089
+          "composite_weight": 0.0088
         }
       ],
-      "color": "#f59e0b"
+      "color": "#f97316"
     },
     {
-      "id": "c54",
+      "id": "c49",
       "name": "罗子马 / 豆包耳机 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1622,20 +1402,20 @@
           "name": "罗子马",
           "type": "person",
           "degree": 1,
-          "composite_weight": 0.0089
+          "composite_weight": 0.0088
         },
         {
           "id": "豆包耳机",
           "name": "豆包耳机",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.0089
+          "composite_weight": 0.0088
         }
       ],
-      "color": "#ef476f"
+      "color": "#06b6d4"
     },
     {
-      "id": "c56",
+      "id": "c51",
       "name": "俞浩 / 宇树 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1645,20 +1425,20 @@
           "name": "俞浩",
           "type": "person",
           "degree": 1,
-          "composite_weight": 0.008
+          "composite_weight": 0.0079
         },
         {
           "id": "宇树",
           "name": "宇树",
           "type": "company",
           "degree": 1,
-          "composite_weight": 0.008
+          "composite_weight": 0.0079
         }
       ],
-      "color": "#a855f7"
+      "color": "#7351cf"
     },
     {
-      "id": "c58",
+      "id": "c52",
       "name": "黄女士 / 黄姐传媒 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1678,10 +1458,10 @@
           "composite_weight": 0.0079
         }
       ],
-      "color": "#f97316"
+      "color": "#14c8a8"
     },
     {
-      "id": "c59",
+      "id": "c54",
       "name": "神奇百货 / 王凯歆 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1698,13 +1478,13 @@
           "name": "王凯歆",
           "type": "person",
           "degree": 1,
-          "composite_weight": 0.0067
+          "composite_weight": 0.0066
         }
       ],
-      "color": "#06b6d4"
+      "color": "#ef476f"
     },
     {
-      "id": "c60",
+      "id": "c55",
       "name": "MOVA / Pilot 70 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1714,43 +1494,20 @@
           "name": "MOVA",
           "type": "company",
           "degree": 1,
-          "composite_weight": 0.0073
+          "composite_weight": 0.0072
         },
         {
           "id": "pilot-70",
           "name": "Pilot 70",
           "type": "product",
           "degree": 1,
-          "composite_weight": 0.0073
+          "composite_weight": 0.0072
         }
       ],
-      "color": "#e879f9"
+      "color": "#4cc9f0"
     },
     {
-      "id": "c63",
-      "name": "IMX681 / 索尼 圈",
-      "node_count": 2,
-      "link_count": 1,
-      "top_nodes": [
-        {
-          "id": "imx681",
-          "name": "IMX681",
-          "type": "product",
-          "degree": 1,
-          "composite_weight": 0.0071
-        },
-        {
-          "id": "索尼",
-          "name": "索尼",
-          "type": "company",
-          "degree": 1,
-          "composite_weight": 0.0071
-        }
-      ],
-      "color": "#f59e0b"
-    },
-    {
-      "id": "c64",
+      "id": "c58",
       "name": "ServiceNow / Element AI 圈",
       "node_count": 2,
       "link_count": 1,
@@ -1770,10 +1527,33 @@
           "composite_weight": 0.0066
         }
       ],
-      "color": "#ef476f"
+      "color": "#f97316"
     },
     {
-      "id": "c27",
+      "id": "c59",
+      "name": "IMX681 / 索尼 圈",
+      "node_count": 2,
+      "link_count": 1,
+      "top_nodes": [
+        {
+          "id": "imx681",
+          "name": "IMX681",
+          "type": "product",
+          "degree": 1,
+          "composite_weight": 0.007
+        },
+        {
+          "id": "索尼",
+          "name": "索尼",
+          "type": "company",
+          "degree": 1,
+          "composite_weight": 0.007
+        }
+      ],
+      "color": "#06b6d4"
+    },
+    {
+      "id": "c22",
       "name": "Snapp 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1783,13 +1563,13 @@
           "name": "Snapp",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0252
+          "composite_weight": 0.0249
         }
       ],
-      "color": "#22c55e"
+      "color": "#14c8a8"
     },
     {
-      "id": "c34",
+      "id": "c29",
       "name": "Kimi K3.1 Pro 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1799,13 +1579,13 @@
           "name": "Kimi K3.1 Pro",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0196
+          "composite_weight": 0.0192
         }
       ],
-      "color": "#ef476f"
+      "color": "#06b6d4"
     },
     {
-      "id": "c37",
+      "id": "c32",
       "name": "Bale 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1815,13 +1595,13 @@
           "name": "Bale",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0164
+          "composite_weight": 0.0162
         }
       ],
-      "color": "#22c55e"
+      "color": "#14c8a8"
     },
     {
-      "id": "c38",
+      "id": "c33",
       "name": "Digikala 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1831,13 +1611,13 @@
           "name": "Digikala",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0164
+          "composite_weight": 0.0162
         }
       ],
-      "color": "#f97316"
+      "color": "#f59e0b"
     },
     {
-      "id": "c41",
+      "id": "c36",
       "name": "meme bench 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1847,13 +1627,13 @@
           "name": "meme bench",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0158
+          "composite_weight": 0.0157
         }
       ],
-      "color": "#7351cf"
+      "color": "#a855f7"
     },
     {
-      "id": "c44",
+      "id": "c39",
       "name": "良子 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1863,13 +1643,13 @@
           "name": "良子",
           "type": "person",
           "degree": 0,
-          "composite_weight": 0.0132
+          "composite_weight": 0.013
         }
       ],
-      "color": "#ef476f"
+      "color": "#06b6d4"
     },
     {
-      "id": "c50",
+      "id": "c45",
       "name": "Lumencia Academy 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1879,13 +1659,13 @@
           "name": "Lumencia Academy",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0108
+          "composite_weight": 0.0107
         }
       ],
-      "color": "#e879f9"
+      "color": "#4cc9f0"
     },
     {
-      "id": "c55",
+      "id": "c50",
       "name": "豆包 2.1 Lite 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1895,13 +1675,13 @@
           "name": "豆包 2.1 Lite",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0089
+          "composite_weight": 0.0088
         }
       ],
-      "color": "#4cc9f0"
+      "color": "#e879f9"
     },
     {
-      "id": "c57",
+      "id": "c53",
       "name": "孙笑川 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1911,13 +1691,13 @@
           "name": "孙笑川",
           "type": "person",
           "degree": 0,
-          "composite_weight": 0.008
+          "composite_weight": 0.0079
         }
       ],
-      "color": "#22c55e"
+      "color": "#f59e0b"
     },
     {
-      "id": "c61",
+      "id": "c56",
       "name": "B站直播 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1927,13 +1707,13 @@
           "name": "B站直播",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0073
+          "composite_weight": 0.0071
         }
       ],
-      "color": "#7351cf"
+      "color": "#a855f7"
     },
     {
-      "id": "c62",
+      "id": "c57",
       "name": "宰治 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1943,13 +1723,13 @@
           "name": "宰治",
           "type": "person",
           "degree": 0,
-          "composite_weight": 0.0073
+          "composite_weight": 0.0071
         }
       ],
-      "color": "#14c8a8"
+      "color": "#22c55e"
     },
     {
-      "id": "c65",
+      "id": "c60",
       "name": "Seulgi 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1959,13 +1739,13 @@
           "name": "Seulgi",
           "type": "person",
           "degree": 0,
-          "composite_weight": 0.0065
+          "composite_weight": 0.0064
         }
       ],
-      "color": "#4cc9f0"
+      "color": "#e879f9"
     },
     {
-      "id": "c66",
+      "id": "c61",
       "name": "九号 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1975,13 +1755,13 @@
           "name": "九号",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0065
+          "composite_weight": 0.0064
         }
       ],
-      "color": "#a855f7"
+      "color": "#7351cf"
     },
     {
-      "id": "c67",
+      "id": "c62",
       "name": "二金 圈",
       "node_count": 1,
       "link_count": 0,
@@ -1991,13 +1771,13 @@
           "name": "二金",
           "type": "person",
           "degree": 0,
-          "composite_weight": 0.0065
+          "composite_weight": 0.0064
         }
       ],
-      "color": "#22c55e"
+      "color": "#14c8a8"
     },
     {
-      "id": "c68",
+      "id": "c63",
       "name": "仙五 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2007,13 +1787,13 @@
           "name": "仙五",
           "type": "person",
           "degree": 0,
-          "composite_weight": 0.0061
+          "composite_weight": 0.006
         }
       ],
-      "color": "#f97316"
+      "color": "#f59e0b"
     },
     {
-      "id": "c69",
+      "id": "c64",
       "name": "NemoVideo 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2023,13 +1803,13 @@
           "name": "NemoVideo",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.006
+          "composite_weight": 0.0059
         }
       ],
-      "color": "#06b6d4"
+      "color": "#ef476f"
     },
     {
-      "id": "c70",
+      "id": "c65",
       "name": "Somnia Lab 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2039,13 +1819,13 @@
           "name": "Somnia Lab",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.006
+          "composite_weight": 0.0059
         }
       ],
-      "color": "#e879f9"
+      "color": "#4cc9f0"
     },
     {
-      "id": "c71",
+      "id": "c66",
       "name": "自变量 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2055,13 +1835,13 @@
           "name": "自变量",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.006
+          "composite_weight": 0.0059
         }
       ],
-      "color": "#7351cf"
+      "color": "#a855f7"
     },
     {
-      "id": "c72",
+      "id": "c67",
       "name": "Looki L1 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2071,13 +1851,13 @@
           "name": "Looki L1",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0059
+          "composite_weight": 0.0058
         }
       ],
-      "color": "#14c8a8"
+      "color": "#22c55e"
     },
     {
-      "id": "c73",
+      "id": "c68",
       "name": "Viktor 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2087,13 +1867,13 @@
           "name": "Viktor",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0059
+          "composite_weight": 0.0058
         }
       ],
-      "color": "#f59e0b"
+      "color": "#f97316"
     },
     {
-      "id": "c74",
+      "id": "c69",
       "name": "六小虎 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2106,10 +1886,10 @@
           "composite_weight": 0.0058
         }
       ],
-      "color": "#ef476f"
+      "color": "#06b6d4"
     },
     {
-      "id": "c75",
+      "id": "c70",
       "name": "Evolvent AI 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2119,13 +1899,13 @@
           "name": "Evolvent AI",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0057
+          "composite_weight": 0.0056
         }
       ],
-      "color": "#4cc9f0"
+      "color": "#e879f9"
     },
     {
-      "id": "c76",
+      "id": "c71",
       "name": "Seed Evolving 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2135,13 +1915,13 @@
           "name": "Seed Evolving",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0055
+          "composite_weight": 0.0054
         }
       ],
-      "color": "#a855f7"
+      "color": "#7351cf"
     },
     {
-      "id": "c77",
+      "id": "c72",
       "name": "405游局 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2151,13 +1931,13 @@
           "name": "405游局",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0047
+          "composite_weight": 0.0046
         }
       ],
-      "color": "#22c55e"
+      "color": "#14c8a8"
     },
     {
-      "id": "c78",
+      "id": "c73",
       "name": "微博 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2170,10 +1950,10 @@
           "composite_weight": 0.0041
         }
       ],
-      "color": "#f97316"
+      "color": "#f59e0b"
     },
     {
-      "id": "c79",
+      "id": "c74",
       "name": "范志毅 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2183,13 +1963,13 @@
           "name": "范志毅",
           "type": "person",
           "degree": 0,
-          "composite_weight": 0.0041
+          "composite_weight": 0.004
         }
       ],
-      "color": "#06b6d4"
+      "color": "#ef476f"
     },
     {
-      "id": "c80",
+      "id": "c75",
       "name": "唐圣 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2199,13 +1979,13 @@
           "name": "唐圣",
           "type": "person",
           "degree": 0,
-          "composite_weight": 0.004
+          "composite_weight": 0.0039
         }
       ],
-      "color": "#e879f9"
+      "color": "#4cc9f0"
     },
     {
-      "id": "c81",
+      "id": "c76",
       "name": "It's Time to Build 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2218,10 +1998,10 @@
           "composite_weight": 0.0038
         }
       ],
-      "color": "#7351cf"
+      "color": "#a855f7"
     },
     {
-      "id": "c82",
+      "id": "c77",
       "name": "Moltbook 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2234,10 +2014,10 @@
           "composite_weight": 0.0037
         }
       ],
-      "color": "#14c8a8"
+      "color": "#22c55e"
     },
     {
-      "id": "c83",
+      "id": "c78",
       "name": "Wild Hornets 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2247,13 +2027,13 @@
           "name": "Wild Hornets",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.003
+          "composite_weight": 0.0029
         }
       ],
-      "color": "#f59e0b"
+      "color": "#f97316"
     },
     {
-      "id": "c84",
+      "id": "c79",
       "name": "王慧文 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2266,10 +2046,10 @@
           "composite_weight": 0.0028
         }
       ],
-      "color": "#ef476f"
+      "color": "#06b6d4"
     },
     {
-      "id": "c85",
+      "id": "c80",
       "name": "The Little Tech Agenda 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2282,10 +2062,10 @@
           "composite_weight": 0.0026
         }
       ],
-      "color": "#4cc9f0"
+      "color": "#e879f9"
     },
     {
-      "id": "c86",
+      "id": "c81",
       "name": "华强北录音卡 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2295,13 +2075,13 @@
           "name": "华强北录音卡",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0025
+          "composite_weight": 0.0024
         }
       ],
-      "color": "#a855f7"
+      "color": "#7351cf"
     },
     {
-      "id": "c87",
+      "id": "c82",
       "name": "影目 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2311,13 +2091,13 @@
           "name": "影目",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0025
+          "composite_weight": 0.0024
         }
       ],
-      "color": "#22c55e"
+      "color": "#14c8a8"
     },
     {
-      "id": "c88",
+      "id": "c83",
       "name": "蜜雪冰城 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2330,10 +2110,10 @@
           "composite_weight": 0.0022
         }
       ],
-      "color": "#f97316"
+      "color": "#f59e0b"
     },
     {
-      "id": "c89",
+      "id": "c84",
       "name": "大华 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2343,13 +2123,13 @@
           "name": "大华",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0019
+          "composite_weight": 0.0018
         }
       ],
-      "color": "#06b6d4"
+      "color": "#ef476f"
     },
     {
-      "id": "c90",
+      "id": "c85",
       "name": "海康威视 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2359,13 +2139,13 @@
           "name": "海康威视",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0019
+          "composite_weight": 0.0018
         }
       ],
-      "color": "#e879f9"
+      "color": "#4cc9f0"
     },
     {
-      "id": "c91",
+      "id": "c86",
       "name": "联影 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2375,13 +2155,13 @@
           "name": "联影",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0019
+          "composite_weight": 0.0018
         }
       ],
-      "color": "#7351cf"
+      "color": "#a855f7"
     },
     {
-      "id": "c92",
+      "id": "c87",
       "name": "The Techno-Optimist Manifesto 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2391,13 +2171,13 @@
           "name": "The Techno-Optimist Manifesto",
           "type": "product",
           "degree": 0,
-          "composite_weight": 0.0018
+          "composite_weight": 0.0017
         }
       ],
-      "color": "#14c8a8"
+      "color": "#22c55e"
     },
     {
-      "id": "c93",
+      "id": "c88",
       "name": "GreenWave 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2410,10 +2190,10 @@
           "composite_weight": 0.0014
         }
       ],
-      "color": "#f59e0b"
+      "color": "#f97316"
     },
     {
-      "id": "c94",
+      "id": "c89",
       "name": "Spotify 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2423,29 +2203,13 @@
           "name": "Spotify",
           "type": "company",
           "degree": 0,
-          "composite_weight": 0.0014
+          "composite_weight": 0.0013
         }
       ],
-      "color": "#ef476f"
+      "color": "#06b6d4"
     },
     {
-      "id": "c95",
-      "name": "阿里通义 圈",
-      "node_count": 1,
-      "link_count": 0,
-      "top_nodes": [
-        {
-          "id": "阿里通义",
-          "name": "阿里通义",
-          "type": "company",
-          "degree": 0,
-          "composite_weight": 0.0012
-        }
-      ],
-      "color": "#4cc9f0"
-    },
-    {
-      "id": "c96",
+      "id": "c90",
       "name": "马佳佳 圈",
       "node_count": 1,
       "link_count": 0,
@@ -2458,7 +2222,23 @@
           "composite_weight": 0.0012
         }
       ],
-      "color": "#a855f7"
+      "color": "#e879f9"
+    },
+    {
+      "id": "c91",
+      "name": "阿里通义 圈",
+      "node_count": 1,
+      "link_count": 0,
+      "top_nodes": [
+        {
+          "id": "阿里通义",
+          "name": "阿里通义",
+          "type": "company",
+          "degree": 0,
+          "composite_weight": 0.0011
+        }
+      ],
+      "color": "#7351cf"
     }
   ],
   "node_communities": {
@@ -2468,21 +2248,31 @@
     "aix-studio": "c01",
     "canva": "c01",
     "coze-studio": "c01",
+    "crepal": "c01",
     "dify": "c01",
     "doubao-seed": "c01",
-    "faceu": "c01",
     "flova": "c01",
+    "google-imagen": "c01",
+    "gpt-image": "c01",
+    "happy-oyster": "c01",
+    "jiaming": "c01",
     "kling": "c01",
     "kling-avatar": "c01",
     "liblib": "c01",
     "libtv": "c01",
     "lovart": "c01",
+    "mainecoon": "c01",
     "medeo": "c01",
+    "midjourney": "c01",
+    "motubrain": "c01",
     "mureka": "c01",
     "n8n": "c01",
     "nano-banana": "c01",
+    "odyssey": "c01",
     "oiioii": "c01",
+    "omnihuman": "c01",
     "photoshop": "c01",
+    "pixverse": "c01",
     "pr": "c01",
     "renoise": "c01",
     "seed": "c01",
@@ -2491,13 +2281,17 @@
     "siri": "c01",
     "sora": "c01",
     "step": "c01",
+    "suno": "c01",
     "tapnow": "c01",
     "taptv": "c01",
     "tibo": "c01",
     "trae": "c01",
     "tv-show": "c01",
+    "veo": "c01",
     "video-rebirth": "c01",
     "vidu": "c01",
+    "vidu-s1": "c01",
+    "viduclaw": "c01",
     "今日头条": "c01",
     "冕神": "c01",
     "刘作涛": "c01",
@@ -2515,6 +2309,7 @@
     "字节跳动": "c01",
     "小乔": "c01",
     "小云雀": "c01",
+    "小艺": "c01",
     "小鹏机器人": "c01",
     "张一鸣": "c01",
     "张利东": "c01",
@@ -2539,16 +2334,17 @@
     "海螺ai": "c01",
     "演语科技": "c01",
     "火山引擎": "c01",
+    "爱诗科技": "c01",
+    "猫薄荷": "c01",
     "王学智": "c01",
     "王家卫": "c01",
     "王赢磊": "c01",
     "王雨轩": "c01",
+    "生数": "c01",
+    "生数科技": "c01",
     "石扬": "c01",
     "秦禹嘉": "c01",
     "红果短剧": "c01",
-    "脸萌": "c01",
-    "脸萌科技": "c01",
-    "船岛": "c01",
     "谭待": "c01",
     "谷歌云": "c01",
     "豆包": "c01",
@@ -2556,197 +2352,193 @@
     "赵祺": "c01",
     "转转": "c01",
     "造次": "c01",
-    "郭列": "c01",
-    "醒图": "c01",
     "闲鱼": "c01",
     "陈冕": "c01",
     "韩尚佑": "c01",
     "项亮": "c01",
     "飞书": "c01",
     "龙哥": "c01",
-    "anthropic": "c02",
-    "astra": "c02",
-    "blender": "c02",
-    "chatbox": "c02",
-    "chatgpt": "c02",
-    "chatgpt-deep-research": "c02",
-    "chatgpt-work": "c02",
-    "cherry-studio": "c02",
-    "claude": "c02",
+    "016": "c02",
+    "aippy": "c02",
+    "autoclaw": "c02",
+    "autoglm": "c02",
+    "autoglm沉思": "c02",
     "claude-fable-5": "c02",
-    "claude客户端": "c02",
-    "codex": "c02",
-    "cowork": "c02",
-    "creative-os": "c02",
-    "cursor": "c02",
-    "dario": "c02",
-    "dario-amodei": "c02",
-    "dax": "c02",
-    "deepseek": "c02",
-    "deepseek-gui": "c02",
-    "deepseek-r1": "c02",
-    "deepseek-tui": "c02",
-    "deepseek-v4-1-flash": "c02",
-    "discord": "c02",
-    "dots": "c02",
-    "duet": "c02",
-    "erlich": "c02",
+    "deepseek-v4": "c02",
+    "deepseek-v4-pro": "c02",
+    "edenlive": "c02",
+    "fable": "c02",
     "fable-5": "c02",
-    "frame-io": "c02",
-    "gemini": "c02",
-    "gemini-cli": "c02",
-    "glm": "c02",
+    "glm-5": "c02",
+    "glm-5-1": "c02",
     "glm-5-2": "c02",
-    "glm-code": "c02",
-    "gpt-astra": "c02",
+    "glm-5-3": "c02",
     "grok-4-6": "c02",
-    "grok-bot": "c02",
-    "holden-karnofsky": "c02",
-    "hy4-flash": "c02",
-    "ilya-sutskever": "c02",
+    "grok-imagine-1-5": "c02",
+    "happy-horse-1-1": "c02",
     "kimi": "c02",
-    "kimi-code": "c02",
-    "kimi-work": "c02",
-    "longcat": "c02",
-    "mimiclaw": "c02",
-    "open-code": "c02",
-    "open-philanthropy": "c02",
-    "openai": "c02",
-    "openai-five": "c02",
-    "openclaw": "c02",
-    "opencode": "c02",
-    "part-ai-research-center": "c02",
-    "pi-coding-agent": "c02",
-    "proma": "c02",
-    "qwen": "c02",
-    "qwen-code": "c02",
-    "sam-altman": "c02",
-    "sbf": "c02",
-    "seedream-5-0": "c02",
-    "startlux": "c02",
-    "telegram": "c02",
-    "vira": "c02",
-    "wps": "c02",
-    "zigap": "c02",
-    "临汾市人民医院": "c02",
-    "乐享科技": "c02",
+    "kimi-agent": "c02",
+    "kimi-api": "c02",
+    "kimi-webbridge": "c02",
+    "kling-4-0": "c02",
+    "loopit": "c02",
+    "m2": "c02",
+    "magi-2": "c02",
+    "manner": "c02",
+    "maxclaw": "c02",
+    "maxhermes": "c02",
+    "meshy": "c02",
+    "minimax": "c02",
+    "minimax-3-1-flash": "c02",
+    "minimax-h3": "c02",
+    "minimax-hub": "c02",
+    "minimax-m3": "c02",
+    "monolith": "c02",
+    "music-2-6": "c02",
+    "pony-alpha": "c02",
+    "project-eden": "c02",
+    "qq农场": "c02",
+    "rezona": "c02",
+    "rodin": "c02",
+    "sand-ai": "c02",
+    "seedance-2-0": "c02",
+    "seedance-2-5": "c02",
+    "tripo": "c02",
+    "vast": "c02",
+    "vivix宇哥": "c02",
+    "wan": "c02",
+    "wan系列": "c02",
+    "worldgen": "c02",
+    "z-code": "c02",
+    "zcode": "c02",
+    "东南大学": "c02",
+    "中关村科学城": "c02",
+    "中金": "c02",
+    "予彤": "c02",
+    "写作蛙": "c02",
+    "可灵ai": "c02",
     "咸鱼之王": "c02",
-    "奥特曼": "c02",
-    "安卓": "c02",
-    "小米mimo": "c02",
-    "懂模帝bench": "c02",
-    "梁圣": "c02",
-    "混元3": "c02",
+    "唐杰": "c02",
+    "张予彤": "c02",
+    "张迎亚": "c02",
+    "影眸": "c02",
+    "影眸科技": "c02",
+    "循环智能": "c02",
+    "星野": "c02",
+    "智谱ai": "c02",
+    "智谱清影": "c02",
+    "暴打老板": "c02",
+    "曹越": "c02",
+    "月之暗面": "c02",
+    "朱亦辉": "c02",
+    "杨植麟": "c02",
+    "梁琛奇": "c02",
+    "泡泡玛特": "c02",
+    "灵波科技": "c02",
+    "燕云十六声": "c02",
+    "牛来大模型": "c02",
+    "猫箱": "c02",
     "砸盘两兄弟": "c02",
-    "硅基流动": "c02",
-    "葬cli": "c02",
-    "虎哥": "c02",
-    "虾评": "c02",
-    "谷歌翻译": "c02",
-    "豆包app": "c02",
-    "贾维斯": "c02",
-    "邪恶意大利人": "c02",
-    "阶跃桌面伙伴": "c02",
-    "飞猪": "c02",
-    "高德": "c02",
-    "016": "c03",
-    "ai-2-0数字人": "c03",
-    "autoclaw": "c03",
-    "autoglm": "c03",
-    "autoglm沉思": "c03",
-    "deepseek-v4": "c03",
-    "deepseek-v4-pro": "c03",
-    "fable": "c03",
-    "glm-5": "c03",
-    "glm-5-1": "c03",
-    "glm-5-3": "c03",
-    "hunter-alpha": "c03",
-    "kimi-agent": "c03",
-    "kimi-api": "c03",
-    "kimi-webbridge": "c03",
-    "kk": "c03",
-    "m2": "c03",
-    "manner": "c03",
-    "maxclaw": "c03",
-    "maxhermes": "c03",
-    "mimo": "c03",
-    "minimax": "c03",
-    "minimax-3-1-flash": "c03",
-    "minimax-hub": "c03",
-    "minimax-m3": "c03",
-    "mistral-ai": "c03",
-    "music-2-6": "c03",
-    "pony-alpha": "c03",
-    "project-eden": "c03",
-    "step-5-preview": "c03",
-    "stepx": "c03",
-    "vast": "c03",
-    "wan": "c03",
-    "z-code": "c03",
-    "zcode": "c03",
-    "东南大学": "c03",
-    "中关村科学城": "c03",
-    "中金": "c03",
-    "予彤": "c03",
-    "云从科技": "c03",
-    "五源": "c03",
-    "冒泡鸭": "c03",
-    "写作蛙": "c03",
-    "刀哥": "c03",
-    "刘芹": "c03",
-    "北京儿童医院": "c03",
-    "千里智驾": "c03",
-    "千里科技": "c03",
-    "印奇": "c03",
-    "原力灵机": "c03",
-    "吉利": "c03",
-    "唐杰": "c03",
-    "好果汁店": "c03",
-    "孩子王": "c03",
-    "小米": "c03",
-    "小米澎程": "c03",
-    "张予彤": "c03",
-    "循环智能": "c03",
-    "微医集团": "c03",
-    "微软": "c03",
-    "戴宗宏": "c03",
-    "旷视": "c03",
-    "星野": "c03",
-    "智谱ai": "c03",
-    "智谱清影": "c03",
-    "月之暗面": "c03",
-    "朱亦辉": "c03",
-    "李开复": "c03",
-    "杨植麟": "c03",
-    "梁琛奇": "c03",
-    "泡泡玛特": "c03",
-    "牛来大模型": "c03",
-    "狸谱": "c03",
-    "猫箱": "c03",
-    "王小川": "c03",
-    "百川智能": "c03",
-    "百胜中国": "c03",
-    "福棠-百川": "c03",
-    "科比-布莱恩特": "c03",
-    "罗福莉": "c03",
-    "胖猫": "c03",
-    "胖虎ai": "c03",
-    "荣耀": "c03",
-    "谷雪梅": "c03",
-    "贠烨祎": "c03",
-    "超级eva": "c03",
-    "闫俊杰": "c03",
-    "阶跃ai桌面伙伴": "c03",
-    "阶跃星辰": "c03",
-    "零一万物": "c03",
-    "雷军": "c03",
-    "面壁智能": "c03",
+    "科比-布莱恩特": "c02",
+    "美团龙珠": "c02",
+    "群核科技": "c02",
+    "胖猫": "c02",
+    "蛋仔派对": "c02",
+    "赤子城": "c02",
+    "闫俊杰": "c02",
+    "ai-studio": "c03",
+    "anthropic": "c03",
+    "antigravity": "c03",
+    "astra": "c03",
+    "blender": "c03",
+    "chatbox": "c03",
+    "chatgpt": "c03",
+    "chatgpt-deep-research": "c03",
+    "chatgpt-work": "c03",
+    "cherry-studio": "c03",
+    "claude": "c03",
+    "claude客户端": "c03",
+    "codex": "c03",
+    "cowork": "c03",
+    "creative-os": "c03",
+    "cursor": "c03",
+    "dario": "c03",
+    "dario-amodei": "c03",
+    "dax": "c03",
+    "deepseek": "c03",
+    "deepseek-gui": "c03",
+    "deepseek-r1": "c03",
+    "deepseek-tui": "c03",
+    "deepseek-v4-1-flash": "c03",
+    "discord": "c03",
+    "dots": "c03",
+    "duet": "c03",
+    "erlich": "c03",
+    "frame-io": "c03",
+    "gemini": "c03",
+    "gemini-cli": "c03",
+    "genie": "c03",
+    "glm": "c03",
+    "glm-code": "c03",
+    "google-deepmind": "c03",
+    "gpt-astra": "c03",
+    "grok-bot": "c03",
+    "holden-karnofsky": "c03",
+    "hy4-flash": "c03",
+    "hyperframes": "c03",
+    "ilya-sutskever": "c03",
+    "kimi-code": "c03",
+    "kimi-work": "c03",
+    "marble": "c03",
+    "mimiclaw": "c03",
+    "open-code": "c03",
+    "open-philanthropy": "c03",
+    "openai": "c03",
+    "openai-five": "c03",
+    "openclaw": "c03",
+    "opencode": "c03",
+    "part-ai-research-center": "c03",
+    "pi-coding-agent": "c03",
+    "proma": "c03",
+    "qwen": "c03",
+    "qwen-code": "c03",
+    "remotion": "c03",
+    "sam-altman": "c03",
+    "sbf": "c03",
+    "seedream-5-0": "c03",
+    "startlux": "c03",
+    "telegram": "c03",
+    "vira": "c03",
+    "wps": "c03",
+    "zigap": "c03",
+    "临汾市人民医院": "c03",
+    "乐享科技": "c03",
+    "奥特曼": "c03",
+    "安卓": "c03",
+    "小米mimo": "c03",
+    "懂模帝bench": "c03",
+    "梁圣": "c03",
+    "沃尔玛": "c03",
+    "硅基流动": "c03",
+    "葬cli": "c03",
+    "虎哥": "c03",
+    "虾评": "c03",
+    "谷歌": "c03",
+    "谷歌翻译": "c03",
+    "豆包app": "c03",
+    "贾维斯": "c03",
+    "邪恶意大利人": "c03",
+    "阶跃桌面伙伴": "c03",
+    "飞猪": "c03",
+    "高德": "c03",
     "appagent": "c04",
     "ath": "c04",
+    "aute": "c04",
     "aws": "c04",
     "catpaw": "c04",
     "computer-agent": "c04",
     "ebay": "c04",
+    "ego-lite": "c04",
     "happy-horse": "c04",
     "happyhorse": "c04",
     "happywan": "c04",
@@ -2770,17 +2562,19 @@
     "吴妈": "c04",
     "吴泳铭": "c04",
     "天美工作室": "c04",
-    "夸克": "c04",
     "夸克s1": "c04",
     "姚顺雨": "c04",
     "应用宝": "c04",
     "张小龙": "c04",
     "微信": "c04",
+    "懂模帝": "c04",
     "拼多多": "c04",
+    "敖特": "c04",
     "无影agentbay": "c04",
     "无影云电脑": "c04",
     "星穹铁道代肝": "c04",
     "林俊旸": "c04",
+    "正阳": "c04",
     "浙大一院": "c04",
     "淘宝": "c04",
     "混元": "c04",
@@ -2797,6 +2591,7 @@
     "腾讯混元": "c04",
     "豆包工作": "c04",
     "金山办公": "c04",
+    "钟十六": "c04",
     "长亭科技": "c04",
     "阿里云": "c04",
     "阿里巴巴": "c04",
@@ -2817,7 +2612,6 @@
     "head-ai": "c05",
     "heygen": "c05",
     "higgsfield": "c05",
-    "hyperframes": "c05",
     "instagram": "c05",
     "kaiyi": "c05",
     "manus": "c05",
@@ -2828,7 +2622,6 @@
     "opusclip": "c05",
     "peak": "c05",
     "pollo-ai": "c05",
-    "remotion": "c05",
     "roles": "c05",
     "sapiens-ai": "c05",
     "seaart": "c05",
@@ -2839,6 +2632,7 @@
     "youmind": "c05",
     "刘元": "c05",
     "大冰": "c05",
+    "夸克": "c05",
     "小泽": "c05",
     "小红": "c05",
     "开为科技": "c05",
@@ -2853,75 +2647,127 @@
     "闪电说": "c05",
     "骆轶航": "c05",
     "龚震": "c05",
-    "baidu": "c06",
-    "chatpods": "c06",
-    "coladapic": "c06",
-    "dokie": "c06",
-    "ernie-5-1": "c06",
-    "icon": "c06",
-    "listenhub": "c06",
-    "oppo": "c06",
-    "oreate-ai": "c06",
-    "robin": "c06",
-    "seed-2-1-pro": "c06",
-    "vivo": "c06",
-    "喜马拉雅": "c06",
-    "妙鸭相机": "c06",
-    "姚圣顺雨": "c06",
-    "孙圣": "c06",
-    "孙天祥": "c06",
-    "小宇宙": "c06",
-    "库库ai": "c06",
-    "度小满": "c06",
-    "张月光": "c06",
-    "微信读书": "c06",
-    "文心5-1": "c06",
-    "文心一言": "c06",
-    "文心大模型": "c06",
-    "文心快码": "c06",
-    "星眠": "c06",
-    "景鲲": "c06",
-    "李彦宏": "c06",
-    "来福电台": "c06",
-    "橘子": "c06",
-    "橙光游戏": "c06",
-    "猿辅导": "c06",
-    "王者荣耀灵宝": "c06",
-    "百度": "c06",
-    "百度地图": "c06",
-    "百度搭子": "c06",
-    "纳米work": "c06",
-    "萝卜快跑": "c06",
-    "陆奇": "c06",
-    "amoo": "c07",
-    "edenlive": "c07",
-    "longcat-2-0": "c07",
-    "longcat-2-5": "c07",
-    "meshy": "c07",
-    "monolith": "c07",
-    "muse": "c07",
-    "rodin": "c07",
-    "today-ai": "c07",
-    "tripo": "c07",
-    "vivian": "c07",
-    "vivix宇哥": "c07",
-    "worldgen": "c07",
-    "千问go": "c07",
-    "小蓝": "c07",
-    "影眸": "c07",
-    "影眸科技": "c07",
-    "携程": "c07",
-    "滴滴出行": "c07",
-    "燕云十六声": "c07",
-    "王兴": "c07",
-    "美团": "c07",
-    "美团小美": "c07",
-    "群核科技": "c07",
-    "蛋仔派对": "c07",
-    "觅游": "c07",
-    "阶跃手机": "c07",
-    "齐俊元": "c07",
-    "龙虾": "c07",
+    "ai-2-0数字人": "c06",
+    "airpods": "c06",
+    "amoo": "c06",
+    "artificial-analysis": "c06",
+    "automationbench": "c06",
+    "benchmarks-last-exam": "c06",
+    "hunter-alpha": "c06",
+    "ipod": "c06",
+    "james": "c06",
+    "kk": "c06",
+    "longcat": "c06",
+    "longcat-2-0": "c06",
+    "longcat-2-5": "c06",
+    "mimo": "c06",
+    "mistral-ai": "c06",
+    "muse": "c06",
+    "robot-phone": "c06",
+    "step-5-preview": "c06",
+    "step-aos": "c06",
+    "stepx": "c06",
+    "stepx-neo": "c06",
+    "terminal-bench-4-0": "c06",
+    "today-ai": "c06",
+    "vivian": "c06",
+    "乔布斯": "c06",
+    "云从科技": "c06",
+    "五源": "c06",
+    "光帆耳机": "c06",
+    "冒泡鸭": "c06",
+    "刀哥": "c06",
+    "刘芹": "c06",
+    "北京儿童医院": "c06",
+    "千里智驾": "c06",
+    "千里科技": "c06",
+    "千问go": "c06",
+    "印奇": "c06",
+    "原力灵机": "c06",
+    "吉利": "c06",
+    "好果汁店": "c06",
+    "孩子王": "c06",
+    "小爱同学": "c06",
+    "小米": "c06",
+    "小米澎程": "c06",
+    "小蓝": "c06",
+    "峰哥": "c06",
+    "微医集团": "c06",
+    "微软": "c06",
+    "戴宗宏": "c06",
+    "携程": "c06",
+    "旷视": "c06",
+    "李开复": "c06",
+    "混元3": "c06",
+    "滴滴出行": "c06",
+    "滴滴打车": "c06",
+    "牟其中": "c06",
+    "狸谱": "c06",
+    "王兴": "c06",
+    "王小川": "c06",
+    "百川智能": "c06",
+    "百胜中国": "c06",
+    "福棠-百川": "c06",
+    "罗福莉": "c06",
+    "美团": "c06",
+    "美团小美": "c06",
+    "胖虎ai": "c06",
+    "苹果": "c06",
+    "荣耀": "c06",
+    "觅游": "c06",
+    "论论": "c06",
+    "论论创始人": "c06",
+    "谷雪梅": "c06",
+    "贠烨祎": "c06",
+    "超级eva": "c06",
+    "闹闹": "c06",
+    "阶跃ai手机": "c06",
+    "阶跃ai桌面伙伴": "c06",
+    "阶跃星辰": "c06",
+    "零一万物": "c06",
+    "雷军": "c06",
+    "面壁智能": "c06",
+    "龙虾": "c06",
+    "baidu": "c07",
+    "chatpods": "c07",
+    "coladapic": "c07",
+    "dokie": "c07",
+    "ernie-5-1": "c07",
+    "icon": "c07",
+    "listenhub": "c07",
+    "oppo": "c07",
+    "oreate-ai": "c07",
+    "robin": "c07",
+    "seed-2-1-pro": "c07",
+    "vivo": "c07",
+    "喜马拉雅": "c07",
+    "妙鸭相机": "c07",
+    "姚圣顺雨": "c07",
+    "孙圣": "c07",
+    "孙天祥": "c07",
+    "小宇宙": "c07",
+    "库库ai": "c07",
+    "度小满": "c07",
+    "张月光": "c07",
+    "微信读书": "c07",
+    "文心5-1": "c07",
+    "文心一言": "c07",
+    "文心大模型": "c07",
+    "文心快码": "c07",
+    "星眠": "c07",
+    "景鲲": "c07",
+    "李彦宏": "c07",
+    "来福电台": "c07",
+    "橘子": "c07",
+    "橙光游戏": "c07",
+    "猿辅导": "c07",
+    "王者荣耀灵宝": "c07",
+    "百度": "c07",
+    "百度地图": "c07",
+    "百度搭子": "c07",
+    "纳米work": "c07",
+    "萝卜快跑": "c07",
+    "陆奇": "c07",
     "atmos": "c08",
     "doordash": "c08",
     "evomap": "c08",
@@ -2961,464 +2807,403 @@
     "锴杰": "c08",
     "陪我": "c08",
     "马卡龙": "c08",
-    "airpods": "c09",
+    "ai作业批改仪": "c09",
+    "ai印": "c09",
+    "ai数字前台": "c09",
+    "ai防录音魔盒": "c09",
+    "dingtalk-real": "c09",
     "genie-3": "c09",
-    "grok-imagine-1-5": "c09",
-    "happy-horse-1-1": "c09",
     "insta360": "c09",
-    "ipod": "c09",
-    "kling-4-0": "c09",
     "lingbot-world-2-0": "c09",
     "looki": "c09",
-    "magi-2": "c09",
-    "minimax-h3": "c09",
-    "motubrain": "c09",
     "nixon": "c09",
-    "robot-phone": "c09",
+    "note": "c09",
+    "note-pro": "c09",
+    "pin": "c09",
+    "plaud": "c09",
+    "raft": "c09",
     "rokid": "c09",
     "rokid创始人": "c09",
-    "sand-ai": "c09",
-    "seedance-2-0": "c09",
-    "seedance-2-5": "c09",
-    "step-aos": "c09",
-    "stepx-neo": "c09",
+    "ticnote": "c09",
     "toki": "c09",
-    "viduclaw": "c09",
-    "wan系列": "c09",
+    "tutti": "c09",
     "乐奇": "c09",
-    "乔布斯": "c09",
-    "光帆耳机": "c09",
-    "可灵ai": "c09",
+    "出门问问": "c09",
     "大疆": "c09",
     "孙洋": "c09",
-    "小爱同学": "c09",
-    "张迎亚": "c09",
     "影石": "c09",
     "快乐生蚝": "c09",
+    "悟空": "c09",
     "扫描全能王": "c09",
-    "曹越": "c09",
+    "数美万物": "c09",
+    "无招": "c09",
+    "曾哥": "c09",
     "沐秋": "c09",
-    "滴滴打车": "c09",
-    "灵波科技": "c09",
-    "爱诗科技": "c09",
-    "生数": "c09",
-    "生数科技": "c09",
     "脑放电波": "c09",
-    "苹果": "c09",
+    "腾讯文档": "c09",
     "葬ai": "c09",
     "葬爱咸鱼": "c09",
-    "阶跃ai手机": "c09",
+    "讯飞": "c09",
+    "讯飞录音笔": "c09",
+    "许高": "c09",
+    "钉钉": "c09",
+    "钉钉a1": "c09",
+    "钉钉agent-os": "c09",
+    "钉钉one": "c09",
     "骡子马": "c09",
-    "ai作业批改仪": "c10",
-    "ai印": "c10",
-    "ai数字前台": "c10",
-    "ai防录音魔盒": "c10",
-    "dingtalk-real": "c10",
-    "note": "c10",
-    "note-pro": "c10",
-    "pin": "c10",
-    "plaud": "c10",
-    "raft": "c10",
-    "ticnote": "c10",
-    "tutti": "c10",
-    "出门问问": "c10",
-    "悟空": "c10",
-    "数美万物": "c10",
-    "无招": "c10",
-    "曾哥": "c10",
-    "腾讯文档": "c10",
-    "讯飞": "c10",
-    "讯飞录音笔": "c10",
-    "许高": "c10",
-    "钉钉": "c10",
-    "钉钉a1": "c10",
-    "钉钉agent-os": "c10",
-    "钉钉one": "c10",
-    "a100": "c11",
-    "a800": "c11",
-    "bis": "c11",
-    "david-sacks": "c11",
-    "h100": "c11",
-    "h20": "c11",
-    "h200": "c11",
-    "h800": "c11",
-    "kimi-k3-1": "c11",
-    "minimax-m4": "c11",
-    "miulifebench": "c11",
-    "offloop": "c11",
-    "persom": "c11",
-    "readever": "c11",
-    "stephen-witt": "c11",
-    "tabbit-browser": "c11",
-    "tosi": "c11",
-    "中芯国际": "c11",
-    "凯一": "c11",
-    "华为": "c11",
-    "卢比奥": "c11",
-    "台积电": "c11",
-    "尚晋": "c11",
-    "平头哥": "c11",
-    "昇腾950": "c11",
-    "李飞飞": "c11",
-    "杨立昆": "c11",
-    "纽约时报": "c11",
-    "英伟达": "c11",
-    "黄仁勋": "c11",
-    "c-ai": "c12",
-    "chai": "c12",
-    "crushie-ai": "c12",
-    "crushon": "c12",
-    "emochi": "c12",
-    "ming": "c12",
-    "ooc": "c12",
-    "patrick": "c12",
-    "polybuzz": "c12",
-    "seahaze": "c12",
-    "talkie": "c12",
-    "tipsy": "c12",
-    "tizzchat": "c12",
-    "whispy-ai": "c12",
-    "wrtn": "c12",
-    "zeta": "c12",
-    "作业帮": "c12",
-    "叠纸": "c12",
-    "恋与深空": "c12",
-    "海艺": "c12",
-    "迪士尼": "c12",
-    "黄果": "c12",
-    "clear": "c13",
-    "clubhouse": "c13",
-    "elys": "c13",
-    "eve": "c13",
-    "julian": "c13",
-    "kimi-claw": "c13",
-    "second-me": "c13",
-    "sekai": "c13",
-    "tinder": "c13",
-    "tristan": "c13",
-    "三文盐": "c13",
-    "世纪佳缘": "c13",
-    "元宝": "c13",
-    "内涵段子": "c13",
-    "即刻": "c13",
-    "她说": "c13",
-    "恺英网络": "c13",
-    "时光校园": "c13",
-    "瓦总": "c13",
-    "百合网": "c13",
-    "自然选择": "c13",
-    "良配": "c13",
-    "7verse": "c14",
-    "a16z": "c14",
-    "benchmark": "c14",
-    "character-ai": "c14",
-    "chris-dixon": "c14",
-    "cluely": "c14",
-    "connie-chan": "c14",
-    "dapper-labs": "c14",
-    "grok": "c14",
-    "instinct": "c14",
-    "jd万斯": "c14",
-    "katherine-boyle": "c14",
-    "lineargame": "c14",
-    "meta": "c14",
-    "momenta": "c14",
-    "onlyfans": "c14",
-    "opensea": "c14",
-    "palantir": "c14",
-    "paypal": "c14",
-    "spacex": "c14",
-    "sriram-krishnan": "c14",
-    "vivix": "c14",
-    "why-ai-will-save-the-world": "c14",
-    "xai": "c14",
-    "京东": "c14",
-    "京东到家": "c14",
-    "刘宇": "c14",
-    "包凡": "c14",
-    "吴碧薇": "c14",
-    "商汤3d数字人": "c14",
-    "商汤科技": "c14",
-    "川普": "c14",
-    "彼得-蒂尔": "c14",
-    "扎克伯格": "c14",
-    "拍拍二手": "c14",
-    "推特": "c14",
-    "曹旭东": "c14",
-    "海康": "c14",
-    "爱回收": "c14",
-    "特斯拉": "c14",
-    "科比": "c14",
-    "红果": "c14",
-    "肖灏东": "c14",
-    "达达": "c14",
-    "远识资本": "c14",
-    "阿里战投": "c14",
-    "马斯克": "c14",
-    "4399": "c15",
-    "atoms": "c15",
-    "bloome": "c15",
-    "deepwisdom": "c15",
-    "hadi-farnoud": "c15",
-    "kamva": "c15",
-    "lovable": "c15",
-    "metagpt": "c15",
-    "mgx": "c15",
-    "minimax-agent": "c15",
-    "moxt": "c15",
-    "myshell": "c15",
-    "openmanus": "c15",
-    "qq小冰": "c15",
-    "replit": "c15",
-    "shellagent": "c15",
-    "slack": "c15",
-    "slock": "c15",
-    "vm0": "c15",
-    "youware": "c15",
-    "元宝派": "c15",
-    "圆脸眼镜哥": "c15",
-    "小龙虾": "c15",
-    "明超平": "c15",
-    "派宝": "c15",
-    "知识星球": "c15",
-    "阿彪老哥": "c15",
-    "ai-studio": "c16",
-    "antigravity": "c16",
-    "crepal": "c16",
-    "genie": "c16",
-    "google-deepmind": "c16",
-    "google-imagen": "c16",
-    "gpt-image": "c16",
-    "happy-oyster": "c16",
-    "jiaming": "c16",
-    "mainecoon": "c16",
-    "marble": "c16",
-    "midjourney": "c16",
-    "odyssey": "c16",
-    "omnihuman": "c16",
-    "pixverse": "c16",
-    "suno": "c16",
-    "veo": "c16",
-    "vidu-s1": "c16",
-    "沃尔玛": "c16",
-    "猫薄荷": "c16",
-    "谷歌": "c16",
-    "bambu-studio": "c17",
-    "cyberbrick": "c17",
-    "esp32": "c17",
-    "fuzzo": "c17",
-    "looi": "c17",
-    "m5stack": "c17",
-    "m5stack桌面机器人": "c17",
-    "makerworld": "c17",
-    "乐鑫": "c17",
-    "创想三维": "c17",
-    "天猫精灵": "c17",
-    "小度": "c17",
-    "小智ai": "c17",
-    "小爱": "c17",
-    "拓竹": "c17",
-    "智能派": "c17",
-    "纵维立方": "c17",
-    "芙崽": "c17",
-    "虾哥": "c17",
-    "agent-tank": "c18",
-    "aippy": "c18",
-    "conductor": "c18",
-    "dora-ai": "c18",
-    "fellou": "c18",
-    "gambo": "c18",
-    "garry-tan": "c18",
-    "godot": "c18",
-    "gstack": "c18",
-    "idg": "c18",
-    "karpo": "c18",
-    "loopit": "c18",
-    "phaser": "c18",
-    "qq农场": "c18",
-    "rezona": "c18",
-    "roelof-botha": "c18",
-    "rosebud": "c18",
-    "skyris": "c18",
-    "typeless": "c18",
-    "yc": "c18",
-    "仲泰": "c18",
-    "伊唯舒": "c18",
-    "周卓泉": "c18",
-    "大众点评": "c18",
-    "天宇": "c18",
-    "孙宇晨": "c18",
-    "宇树科技": "c18",
-    "小红书": "c18",
-    "张宇诺": "c18",
-    "施凯文": "c18",
-    "晓超": "c18",
-    "暴打老板": "c18",
-    "杨洁": "c18",
-    "沈南鹏": "c18",
-    "独响": "c18",
-    "王登科": "c18",
-    "田柯宇": "c18",
-    "真格": "c18",
-    "红杉中国": "c18",
-    "红杉资本": "c18",
-    "美团龙珠": "c18",
-    "观猹": "c18",
-    "赤子城": "c18",
-    "造梦次元": "c18",
-    "钟鼎资本": "c18",
-    "锦秋基金": "c18",
-    "高瓴": "c18",
-    "高瓴创投": "c18",
-    "hermes-agent": "c19",
-    "openrouter": "c19",
-    "yinsen": "c19",
-    "依图科技": "c19",
-    "姚明": "c19",
-    "王谦": "c19",
-    "高利明": "c19",
-    "黑鲨": "c19",
-    "峰哥": "c20",
-    "牟其中": "c20",
-    "论论": "c20",
-    "论论创始人": "c20",
-    "闹闹": "c20",
-    "austin": "c21",
-    "mind-lab": "c21",
-    "neo-lab": "c21",
-    "qwen-work": "c21",
-    "sapient": "c21",
-    "taku": "c21",
-    "trae-work": "c21",
-    "豆包企业版": "c21",
-    "陈锴杰": "c21",
-    "gta": "c22",
-    "miao": "c22",
-    "三角洲": "c22",
-    "五星好市民": "c22",
-    "吴萌": "c22",
-    "奇迹暖暖": "c22",
-    "巨人": "c22",
-    "我的世界": "c22",
-    "球球大作战": "c22",
-    "aute": "c23",
-    "ego-lite": "c23",
-    "懂模帝": "c23",
-    "敖特": "c23",
-    "正阳": "c23",
-    "钟十六": "c23",
-    "artificial-analysis": "c24",
-    "automationbench": "c24",
-    "benchmarks-last-exam": "c24",
-    "james": "c24",
-    "terminal-bench-4-0": "c24",
-    "moya": "c25",
-    "郑潜": "c25",
-    "claude-fable-5-2": "c26",
-    "glm-5-4": "c26",
-    "snapp": "c27",
-    "boss直聘": "c28",
-    "看准": "c28",
-    "chinese-writing-naturalness-benchmark": "c29",
-    "jev": "c29",
-    "特德-姜": "c29",
-    "躺在废墟里": "c29",
-    "claude-opus": "c30",
-    "fable-5-2": "c30",
-    "swe-bench": "c31",
-    "葬ai基准测试": "c31",
-    "丁磊": "c32",
-    "有道龙虾": "c32",
-    "网易": "c32",
-    "bodypark": "c33",
-    "云望创新": "c33",
-    "真格基金": "c33",
-    "kimi-k3-1-pro": "c34",
-    "张迪": "c35",
-    "淘天集团": "c35",
-    "郑波": "c35",
-    "nuna": "c36",
-    "whoop手环": "c36",
-    "bale": "c37",
-    "digikala": "c38",
-    "pardazeshgaran-zaban-e-vira": "c39",
-    "viratype": "c39",
-    "viravirast": "c39",
-    "theseus-labs": "c40",
-    "元环智能": "c40",
-    "meme-bench": "c41",
-    "mimo-v2-6-pro": "c42",
-    "xiaomi": "c42",
-    "fizzz": "c43",
-    "vivix宇神": "c43",
-    "良子": "c44",
-    "hi3d": "c45",
-    "卷卷": "c45",
-    "柯洁": "c46",
-    "阿尔法狗": "c46",
-    "小鹏": "c47",
-    "理想": "c47",
-    "seele": "c48",
-    "王诗沐": "c48",
-    "chris": "c49",
-    "odyss": "c49",
-    "lumencia-academy": "c50",
-    "justin": "c51",
-    "葬ai-web4": "c51",
-    "lpm-1-0": "c52",
-    "蔡浩宇": "c52",
-    "vam-1-0": "c53",
-    "虎牙": "c53",
-    "罗子马": "c54",
-    "豆包耳机": "c54",
-    "豆包-2-1-lite": "c55",
-    "俞浩": "c56",
-    "宇树": "c56",
-    "孙笑川": "c57",
-    "黄女士": "c58",
-    "黄姐传媒": "c58",
-    "王凯歆": "c59",
-    "神奇百货": "c59",
-    "mova": "c60",
-    "pilot-70": "c60",
-    "b站直播": "c61",
-    "宰治": "c62",
-    "imx681": "c63",
-    "索尼": "c63",
-    "element-ai": "c64",
-    "servicenow": "c64",
-    "seulgi": "c65",
-    "九号": "c66",
-    "二金": "c67",
-    "仙五": "c68",
-    "nemovideo": "c69",
-    "somnia-lab": "c70",
-    "自变量": "c71",
-    "looki-l1": "c72",
-    "viktor": "c73",
-    "六小虎": "c74",
-    "evolvent-ai": "c75",
-    "seed-evolving": "c76",
-    "405游局": "c77",
-    "微博": "c78",
-    "范志毅": "c79",
-    "唐圣": "c80",
-    "it-s-time-to-build": "c81",
-    "moltbook": "c82",
-    "wild-hornets": "c83",
-    "王慧文": "c84",
-    "the-little-tech-agenda": "c85",
-    "华强北录音卡": "c86",
-    "影目": "c87",
-    "蜜雪冰城": "c88",
-    "大华": "c89",
-    "海康威视": "c90",
-    "联影": "c91",
-    "the-techno-optimist-manifesto": "c92",
-    "greenwave": "c93",
-    "spotify": "c94",
-    "阿里通义": "c95",
-    "马佳佳": "c96"
+    "a100": "c10",
+    "a800": "c10",
+    "bis": "c10",
+    "david-sacks": "c10",
+    "h100": "c10",
+    "h20": "c10",
+    "h200": "c10",
+    "h800": "c10",
+    "kimi-k3-1": "c10",
+    "minimax-m4": "c10",
+    "miulifebench": "c10",
+    "offloop": "c10",
+    "persom": "c10",
+    "readever": "c10",
+    "stephen-witt": "c10",
+    "tabbit-browser": "c10",
+    "tosi": "c10",
+    "中芯国际": "c10",
+    "凯一": "c10",
+    "华为": "c10",
+    "卢比奥": "c10",
+    "台积电": "c10",
+    "尚晋": "c10",
+    "平头哥": "c10",
+    "昇腾950": "c10",
+    "李飞飞": "c10",
+    "杨立昆": "c10",
+    "纽约时报": "c10",
+    "英伟达": "c10",
+    "黄仁勋": "c10",
+    "c-ai": "c11",
+    "chai": "c11",
+    "crushie-ai": "c11",
+    "crushon": "c11",
+    "emochi": "c11",
+    "ming": "c11",
+    "ooc": "c11",
+    "patrick": "c11",
+    "polybuzz": "c11",
+    "seahaze": "c11",
+    "talkie": "c11",
+    "tipsy": "c11",
+    "tizzchat": "c11",
+    "whispy-ai": "c11",
+    "wrtn": "c11",
+    "zeta": "c11",
+    "作业帮": "c11",
+    "叠纸": "c11",
+    "恋与深空": "c11",
+    "海艺": "c11",
+    "迪士尼": "c11",
+    "黄果": "c11",
+    "clear": "c12",
+    "clubhouse": "c12",
+    "elys": "c12",
+    "eve": "c12",
+    "julian": "c12",
+    "kimi-claw": "c12",
+    "second-me": "c12",
+    "sekai": "c12",
+    "tinder": "c12",
+    "tristan": "c12",
+    "三文盐": "c12",
+    "世纪佳缘": "c12",
+    "元宝": "c12",
+    "内涵段子": "c12",
+    "即刻": "c12",
+    "她说": "c12",
+    "恺英网络": "c12",
+    "时光校园": "c12",
+    "瓦总": "c12",
+    "百合网": "c12",
+    "自然选择": "c12",
+    "良配": "c12",
+    "7verse": "c13",
+    "a16z": "c13",
+    "benchmark": "c13",
+    "character-ai": "c13",
+    "chris-dixon": "c13",
+    "cluely": "c13",
+    "connie-chan": "c13",
+    "dapper-labs": "c13",
+    "dora-ai": "c13",
+    "faceu": "c13",
+    "gambo": "c13",
+    "godot": "c13",
+    "grok": "c13",
+    "idg": "c13",
+    "instinct": "c13",
+    "jd万斯": "c13",
+    "katherine-boyle": "c13",
+    "lineargame": "c13",
+    "meta": "c13",
+    "momenta": "c13",
+    "onlyfans": "c13",
+    "opensea": "c13",
+    "palantir": "c13",
+    "paypal": "c13",
+    "phaser": "c13",
+    "rosebud": "c13",
+    "spacex": "c13",
+    "sriram-krishnan": "c13",
+    "today-app": "c13",
+    "vivix": "c13",
+    "why-ai-will-save-the-world": "c13",
+    "xai": "c13",
+    "京东": "c13",
+    "京东到家": "c13",
+    "伊唯舒": "c13",
+    "刘宇": "c13",
+    "包凡": "c13",
+    "吴碧薇": "c13",
+    "周卓泉": "c13",
+    "商汤3d数字人": "c13",
+    "商汤科技": "c13",
+    "孙宇晨": "c13",
+    "川普": "c13",
+    "彼得-蒂尔": "c13",
+    "扎克伯格": "c13",
+    "拍拍二手": "c13",
+    "推特": "c13",
+    "曹旭东": "c13",
+    "海康": "c13",
+    "爱回收": "c13",
+    "特斯拉": "c13",
+    "田柯宇": "c13",
+    "科比": "c13",
+    "红杉中国": "c13",
+    "红果": "c13",
+    "肖灏东": "c13",
+    "脸萌": "c13",
+    "脸萌科技": "c13",
+    "船岛": "c13",
+    "达达": "c13",
+    "远识资本": "c13",
+    "郭列": "c13",
+    "醒图": "c13",
+    "钟鼎资本": "c13",
+    "阶跃手机": "c13",
+    "阿里战投": "c13",
+    "马斯克": "c13",
+    "高瓴创投": "c13",
+    "齐俊元": "c13",
+    "4399": "c14",
+    "atoms": "c14",
+    "bloome": "c14",
+    "deepwisdom": "c14",
+    "hadi-farnoud": "c14",
+    "kamva": "c14",
+    "lovable": "c14",
+    "metagpt": "c14",
+    "mgx": "c14",
+    "minimax-agent": "c14",
+    "moxt": "c14",
+    "myshell": "c14",
+    "openmanus": "c14",
+    "qq小冰": "c14",
+    "replit": "c14",
+    "shellagent": "c14",
+    "slack": "c14",
+    "slock": "c14",
+    "vm0": "c14",
+    "youware": "c14",
+    "元宝派": "c14",
+    "圆脸眼镜哥": "c14",
+    "小龙虾": "c14",
+    "明超平": "c14",
+    "派宝": "c14",
+    "知识星球": "c14",
+    "阿彪老哥": "c14",
+    "bambu-studio": "c15",
+    "cyberbrick": "c15",
+    "esp32": "c15",
+    "fuzzo": "c15",
+    "looi": "c15",
+    "m5stack": "c15",
+    "m5stack桌面机器人": "c15",
+    "makerworld": "c15",
+    "乐鑫": "c15",
+    "创想三维": "c15",
+    "天猫精灵": "c15",
+    "小度": "c15",
+    "小智ai": "c15",
+    "小爱": "c15",
+    "拓竹": "c15",
+    "智能派": "c15",
+    "纵维立方": "c15",
+    "芙崽": "c15",
+    "虾哥": "c15",
+    "agent-tank": "c16",
+    "conductor": "c16",
+    "fellou": "c16",
+    "garry-tan": "c16",
+    "gstack": "c16",
+    "karpo": "c16",
+    "roelof-botha": "c16",
+    "skyris": "c16",
+    "typeless": "c16",
+    "yc": "c16",
+    "仲泰": "c16",
+    "大众点评": "c16",
+    "天宇": "c16",
+    "宇树科技": "c16",
+    "小红书": "c16",
+    "张宇诺": "c16",
+    "施凯文": "c16",
+    "晓超": "c16",
+    "杨洁": "c16",
+    "沈南鹏": "c16",
+    "独响": "c16",
+    "王登科": "c16",
+    "真格": "c16",
+    "红杉资本": "c16",
+    "观猹": "c16",
+    "造梦次元": "c16",
+    "锦秋基金": "c16",
+    "高瓴": "c16",
+    "austin": "c17",
+    "mind-lab": "c17",
+    "mindlab": "c17",
+    "neo-lab": "c17",
+    "qwen-work": "c17",
+    "sapient": "c17",
+    "skydive": "c17",
+    "taku": "c17",
+    "taku-os": "c17",
+    "trae-work": "c17",
+    "豆包企业版": "c17",
+    "陈锴杰": "c17",
+    "hermes-agent": "c18",
+    "openrouter": "c18",
+    "yinsen": "c18",
+    "依图科技": "c18",
+    "姚明": "c18",
+    "王谦": "c18",
+    "高利明": "c18",
+    "黑鲨": "c18",
+    "gta": "c19",
+    "miao": "c19",
+    "三角洲": "c19",
+    "五星好市民": "c19",
+    "吴萌": "c19",
+    "奇迹暖暖": "c19",
+    "巨人": "c19",
+    "我的世界": "c19",
+    "球球大作战": "c19",
+    "moya": "c20",
+    "郑潜": "c20",
+    "claude-fable-5-2": "c21",
+    "glm-5-4": "c21",
+    "snapp": "c22",
+    "boss直聘": "c23",
+    "看准": "c23",
+    "chinese-writing-naturalness-benchmark": "c24",
+    "jev": "c24",
+    "特德-姜": "c24",
+    "躺在废墟里": "c24",
+    "claude-opus": "c25",
+    "fable-5-2": "c25",
+    "swe-bench": "c26",
+    "葬ai基准测试": "c26",
+    "丁磊": "c27",
+    "有道龙虾": "c27",
+    "网易": "c27",
+    "bodypark": "c28",
+    "云望创新": "c28",
+    "真格基金": "c28",
+    "kimi-k3-1-pro": "c29",
+    "张迪": "c30",
+    "淘天集团": "c30",
+    "郑波": "c30",
+    "nuna": "c31",
+    "whoop手环": "c31",
+    "bale": "c32",
+    "digikala": "c33",
+    "pardazeshgaran-zaban-e-vira": "c34",
+    "viratype": "c34",
+    "viravirast": "c34",
+    "theseus-labs": "c35",
+    "元环智能": "c35",
+    "meme-bench": "c36",
+    "mimo-v2-6-pro": "c37",
+    "xiaomi": "c37",
+    "fizzz": "c38",
+    "vivix宇神": "c38",
+    "良子": "c39",
+    "柯洁": "c40",
+    "阿尔法狗": "c40",
+    "hi3d": "c41",
+    "卷卷": "c41",
+    "小鹏": "c42",
+    "理想": "c42",
+    "seele": "c43",
+    "王诗沐": "c43",
+    "chris": "c44",
+    "odyss": "c44",
+    "lumencia-academy": "c45",
+    "justin": "c46",
+    "葬ai-web4": "c46",
+    "lpm-1-0": "c47",
+    "蔡浩宇": "c47",
+    "vam-1-0": "c48",
+    "虎牙": "c48",
+    "罗子马": "c49",
+    "豆包耳机": "c49",
+    "豆包-2-1-lite": "c50",
+    "俞浩": "c51",
+    "宇树": "c51",
+    "黄女士": "c52",
+    "黄姐传媒": "c52",
+    "孙笑川": "c53",
+    "王凯歆": "c54",
+    "神奇百货": "c54",
+    "mova": "c55",
+    "pilot-70": "c55",
+    "b站直播": "c56",
+    "宰治": "c57",
+    "element-ai": "c58",
+    "servicenow": "c58",
+    "imx681": "c59",
+    "索尼": "c59",
+    "seulgi": "c60",
+    "九号": "c61",
+    "二金": "c62",
+    "仙五": "c63",
+    "nemovideo": "c64",
+    "somnia-lab": "c65",
+    "自变量": "c66",
+    "looki-l1": "c67",
+    "viktor": "c68",
+    "六小虎": "c69",
+    "evolvent-ai": "c70",
+    "seed-evolving": "c71",
+    "405游局": "c72",
+    "微博": "c73",
+    "范志毅": "c74",
+    "唐圣": "c75",
+    "it-s-time-to-build": "c76",
+    "moltbook": "c77",
+    "wild-hornets": "c78",
+    "王慧文": "c79",
+    "the-little-tech-agenda": "c80",
+    "华强北录音卡": "c81",
+    "影目": "c82",
+    "蜜雪冰城": "c83",
+    "大华": "c84",
+    "海康威视": "c85",
+    "联影": "c86",
+    "the-techno-optimist-manifesto": "c87",
+    "greenwave": "c88",
+    "spotify": "c89",
+    "马佳佳": "c90",
+    "阿里通义": "c91"
   },
   "suggested_edges": [
     {
@@ -3452,6 +3237,21 @@
       "status": "suggested"
     },
     {
+      "source": "豆包",
+      "target": "阿里巴巴",
+      "score": 0.8383,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 10 篇文章；共享 6 个邻居",
+      "evidence_article_ids": [
+        "034",
+        "065",
+        "071",
+        "086",
+        "112"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "manus",
       "target": "字节跳动",
       "score": 0.8142,
@@ -3469,7 +3269,7 @@
     {
       "source": "kimi",
       "target": "字节跳动",
-      "score": 0.7974,
+      "score": 0.7972,
       "suggested_relation_type": "related",
       "reason": "共同出现于 11 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -3499,7 +3299,7 @@
     {
       "source": "qwen",
       "target": "智谱ai",
-      "score": 0.7829,
+      "score": 0.7827,
       "suggested_relation_type": "related",
       "reason": "共同出现于 9 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -3587,24 +3387,9 @@
       "status": "suggested"
     },
     {
-      "source": "豆包",
-      "target": "阿里巴巴",
-      "score": 0.7483,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 10 篇文章；共享 5 个邻居",
-      "evidence_article_ids": [
-        "034",
-        "065",
-        "071",
-        "086",
-        "112"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "anthropic",
       "target": "chatgpt",
-      "score": 0.7471,
+      "score": 0.7461,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -3648,7 +3433,7 @@
     {
       "source": "codex",
       "target": "deepseek",
-      "score": 0.7397,
+      "score": 0.7387,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -3692,7 +3477,7 @@
     {
       "source": "anthropic",
       "target": "codex",
-      "score": 0.7295,
+      "score": 0.7284,
       "suggested_relation_type": "related",
       "reason": "共同出现于 6 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -3720,23 +3505,8 @@
     },
     {
       "source": "kimi",
-      "target": "openai",
-      "score": 0.7218,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 5 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "005",
-        "048",
-        "099",
-        "109",
-        "138"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "kimi",
       "target": "美团",
-      "score": 0.7161,
+      "score": 0.7159,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -3766,7 +3536,7 @@
     {
       "source": "kimi",
       "target": "蚂蚁集团",
-      "score": 0.7097,
+      "score": 0.7095,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -3839,7 +3609,7 @@
     {
       "source": "智谱ai",
       "target": "杨植麟",
-      "score": 0.705,
+      "score": 0.7048,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -3898,7 +3668,7 @@
     {
       "source": "腾讯",
       "target": "蚂蚁集团",
-      "score": 0.674,
+      "score": 0.6738,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -3910,9 +3680,24 @@
       "status": "suggested"
     },
     {
+      "source": "kimi",
+      "target": "openai",
+      "score": 0.6718,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 9 篇文章；共享 5 个邻居",
+      "evidence_article_ids": [
+        "005",
+        "048",
+        "099",
+        "109",
+        "138"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "qwen",
       "target": "字节跳动",
-      "score": 0.6738,
+      "score": 0.6701,
       "suggested_relation_type": "related",
       "reason": "共同出现于 8 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -3936,21 +3721,6 @@
         "060",
         "068",
         "089"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "minimax",
-      "target": "小米",
-      "score": 0.6688,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "057",
-        "109",
-        "128",
-        "131",
-        "162"
       ],
       "status": "suggested"
     },
@@ -4162,6 +3932,21 @@
       "status": "suggested"
     },
     {
+      "source": "美团",
+      "target": "阶跃星辰",
+      "score": 0.6395,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "116",
+        "137",
+        "155",
+        "159",
+        "175"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "oiioii",
       "target": "即梦",
       "score": 0.6394,
@@ -4177,6 +3962,20 @@
       "status": "suggested"
     },
     {
+      "source": "manus",
+      "target": "夸克",
+      "score": 0.6378,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "018",
+        "022",
+        "039",
+        "040"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "anthropic",
       "target": "阿里巴巴",
       "score": 0.6373,
@@ -4188,6 +3987,33 @@
         "122",
         "138",
         "166"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "claude",
+      "target": "谷歌",
+      "score": 0.6336,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "060",
+        "071"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "字节跳动",
+      "target": "沐秋",
+      "score": 0.6331,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
+      "evidence_article_ids": [
+        "155",
+        "160",
+        "182",
+        "186",
+        "191"
       ],
       "status": "suggested"
     },
@@ -4217,6 +4043,20 @@
         "111",
         "125",
         "153"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "minimax",
+      "target": "tripo",
+      "score": 0.6252,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "100",
+        "152",
+        "163",
+        "164"
       ],
       "status": "suggested"
     },
@@ -4251,15 +4091,17 @@
       "status": "suggested"
     },
     {
-      "source": "cursor",
-      "target": "kimi",
-      "score": 0.6216,
+      "source": "minimax",
+      "target": "小米",
+      "score": 0.6188,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
-        "004",
-        "030",
-        "138"
+        "057",
+        "109",
+        "128",
+        "131",
+        "162"
       ],
       "status": "suggested"
     },
@@ -4296,7 +4138,7 @@
     {
       "source": "chatgpt",
       "target": "智谱ai",
-      "score": 0.6163,
+      "score": 0.6153,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -4364,7 +4206,7 @@
     {
       "source": "百度",
       "target": "蚂蚁集团",
-      "score": 0.6111,
+      "score": 0.6109,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -4395,7 +4237,7 @@
       "target": "字节跳动",
       "score": 0.6026,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "088",
         "102",
@@ -4407,8 +4249,23 @@
     },
     {
       "source": "kimi",
+      "target": "闫俊杰",
+      "score": 0.5997,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "049",
+        "085",
+        "141",
+        "152",
+        "163"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "kimi",
       "target": "腾讯",
-      "score": 0.5984,
+      "score": 0.5982,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -4463,7 +4320,7 @@
     {
       "source": "minimax",
       "target": "杨植麟",
-      "score": 0.5896,
+      "score": 0.5894,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -4472,21 +4329,6 @@
         "085",
         "103",
         "109"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "美团",
-      "target": "阶跃星辰",
-      "score": 0.5895,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "116",
-        "137",
-        "155",
-        "159",
-        "175"
       ],
       "status": "suggested"
     },
@@ -4505,28 +4347,17 @@
       "status": "suggested"
     },
     {
-      "source": "manus",
-      "target": "夸克",
-      "score": 0.5878,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "018",
-        "022",
-        "039",
-        "040"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "claude",
-      "target": "谷歌",
-      "score": 0.5836,
+      "source": "codex",
+      "target": "阿里巴巴",
+      "score": 0.5862,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
-        "060",
-        "071"
+        "102",
+        "103",
+        "105",
+        "145",
+        "191"
       ],
       "status": "suggested"
     },
@@ -4587,35 +4418,6 @@
       "status": "suggested"
     },
     {
-      "source": "deepseek",
-      "target": "libtv",
-      "score": 0.5771,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "099",
-        "109",
-        "117",
-        "125",
-        "136"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "minimax",
-      "target": "tripo",
-      "score": 0.5752,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "100",
-        "152",
-        "163",
-        "164"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "libtv",
       "target": "manus",
       "score": 0.5725,
@@ -4669,6 +4471,19 @@
       "status": "suggested"
     },
     {
+      "source": "cursor",
+      "target": "kimi",
+      "score": 0.5716,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
+      "evidence_article_ids": [
+        "004",
+        "030",
+        "138"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "字节跳动",
       "target": "阶跃星辰",
       "score": 0.5712,
@@ -4679,6 +4494,21 @@
         "155",
         "159",
         "175"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "deepseek",
+      "target": "libtv",
+      "score": 0.5703,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "099",
+        "109",
+        "117",
+        "125",
+        "136"
       ],
       "status": "suggested"
     },
@@ -4698,9 +4528,23 @@
       "status": "suggested"
     },
     {
+      "source": "沐秋",
+      "target": "阿里巴巴",
+      "score": 0.569,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
+      "evidence_article_ids": [
+        "122",
+        "137",
+        "186",
+        "191"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "kimi",
       "target": "qoder",
-      "score": 0.5667,
+      "score": 0.5665,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -4709,21 +4553,6 @@
         "100",
         "129",
         "133"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "codex",
-      "target": "智谱ai",
-      "score": 0.5651,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "089",
-        "100",
-        "103",
-        "105",
-        "109"
       ],
       "status": "suggested"
     },
@@ -4745,7 +4574,7 @@
     {
       "source": "字节跳动",
       "target": "美团",
-      "score": 0.5649,
+      "score": 0.5647,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -4754,6 +4583,21 @@
         "155",
         "159",
         "175"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "codex",
+      "target": "智谱ai",
+      "score": 0.5641,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "089",
+        "100",
+        "103",
+        "105",
+        "109"
       ],
       "status": "suggested"
     },
@@ -4772,23 +4616,9 @@
       "status": "suggested"
     },
     {
-      "source": "字节跳动",
-      "target": "沐秋",
-      "score": 0.5631,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "155",
-        "160",
-        "182",
-        "186"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "kimi",
       "target": "百度",
-      "score": 0.5606,
+      "score": 0.5599,
       "suggested_relation_type": "related",
       "reason": "共同出现于 6 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -4801,6 +4631,20 @@
       "status": "suggested"
     },
     {
+      "source": "kimi",
+      "target": "minimax-m3",
+      "score": 0.5588,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "116",
+        "117",
+        "122",
+        "141"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "豆包",
       "target": "豆包手机",
       "score": 0.5561,
@@ -4808,6 +4652,20 @@
       "reason": "共同出现于 1 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "038"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "微信",
+      "target": "豆包",
+      "score": 0.556,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "064",
+        "097",
+        "154",
+        "175"
       ],
       "status": "suggested"
     },
@@ -4848,21 +4706,6 @@
       "reason": "共同出现于 1 篇文章；共享 7 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "105"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "kimi",
-      "target": "闫俊杰",
-      "score": 0.5497,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "049",
-        "085",
-        "141",
-        "152",
-        "163"
       ],
       "status": "suggested"
     },
@@ -4947,20 +4790,6 @@
         "111",
         "125",
         "145"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "kimi",
-      "target": "阶跃桌面伙伴",
-      "score": 0.5433,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "027",
-        "029",
-        "030",
-        "057"
       ],
       "status": "suggested"
     },
@@ -5107,19 +4936,6 @@
       "status": "suggested"
     },
     {
-      "source": "葬爱咸鱼",
-      "target": "阶跃星辰",
-      "score": 0.529,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "053",
-        "116",
-        "153"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "minimax-m3",
       "target": "智谱ai",
       "score": 0.5288,
@@ -5136,7 +4952,7 @@
     {
       "source": "kimi",
       "target": "阿里云",
-      "score": 0.5287,
+      "score": 0.5285,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -5144,6 +4960,19 @@
         "055",
         "057",
         "065"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "葬爱咸鱼",
+      "target": "阶跃星辰",
+      "score": 0.5285,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "053",
+        "116",
+        "153"
       ],
       "status": "suggested"
     },
@@ -5227,7 +5056,7 @@
     {
       "source": "deepseek",
       "target": "百度",
-      "score": 0.5188,
+      "score": 0.5173,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 6 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -5242,26 +5071,12 @@
     {
       "source": "mulerun",
       "target": "腾讯",
-      "score": 0.5165,
+      "score": 0.5163,
       "suggested_relation_type": "related",
       "reason": "共同出现于 3 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "018",
         "071",
-        "145"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "codex",
-      "target": "阿里巴巴",
-      "score": 0.5162,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "102",
-        "103",
-        "105",
         "145"
       ],
       "status": "suggested"
@@ -5318,20 +5133,6 @@
         "065",
         "113",
         "189"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "kimi",
-      "target": "minimax-m3",
-      "score": 0.5088,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
-      "evidence_article_ids": [
-        "116",
-        "117",
-        "122",
-        "141"
       ],
       "status": "suggested"
     },
@@ -5395,11 +5196,23 @@
       "status": "suggested"
     },
     {
+      "source": "qwen",
+      "target": "谷歌",
+      "score": 0.5056,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "051",
+        "060"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "openai",
       "target": "字节跳动",
       "score": 0.5052,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 7 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 8 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
         "037",
         "103",
@@ -5414,13 +5227,24 @@
       "target": "阿里巴巴",
       "score": 0.5052,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 6 篇文章；共享 2 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
         "005",
         "103",
         "125",
         "138",
         "166"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "pixverse",
+      "target": "seedance",
+      "score": 0.5049,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 1 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "113"
       ],
       "status": "suggested"
     },
@@ -5471,7 +5295,7 @@
     {
       "source": "qoder",
       "target": "qwen",
-      "score": 0.5014,
+      "score": 0.5012,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -5507,20 +5331,6 @@
       "status": "suggested"
     },
     {
-      "source": "deepseek",
-      "target": "小米",
-      "score": 0.5001,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "109",
-        "131",
-        "137",
-        "162"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "阶跃星辰",
       "target": "阿里巴巴",
       "score": 0.5001,
@@ -5547,15 +5357,16 @@
       "status": "suggested"
     },
     {
-      "source": "沐秋",
-      "target": "阿里巴巴",
-      "score": 0.499,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
+      "source": "deepseek",
+      "target": "小米",
+      "score": 0.4996,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
-        "122",
+        "109",
+        "131",
         "137",
-        "186"
+        "162"
       ],
       "status": "suggested"
     },
@@ -5573,9 +5384,21 @@
       "status": "suggested"
     },
     {
+      "source": "月之暗面",
+      "target": "阿里巴巴",
+      "score": 0.4948,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 2 篇文章；共享 5 个邻居",
+      "evidence_article_ids": [
+        "103",
+        "168"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "智谱ai",
       "target": "阿里云",
-      "score": 0.4949,
+      "score": 0.4947,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -5587,14 +5410,16 @@
       "status": "suggested"
     },
     {
-      "source": "月之暗面",
-      "target": "阿里巴巴",
-      "score": 0.4948,
+      "source": "kimi",
+      "target": "阶跃桌面伙伴",
+      "score": 0.4933,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
-        "103",
-        "168"
+        "027",
+        "029",
+        "030",
+        "057"
       ],
       "status": "suggested"
     },
@@ -5655,6 +5480,21 @@
       "status": "suggested"
     },
     {
+      "source": "字节跳动",
+      "target": "微信",
+      "score": 0.489,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "062",
+        "064",
+        "102",
+        "175",
+        "191"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "flova",
       "target": "即梦",
       "score": 0.4882,
@@ -5670,7 +5510,7 @@
     {
       "source": "字节跳动",
       "target": "谷歌",
-      "score": 0.4867,
+      "score": 0.4865,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -5707,6 +5547,18 @@
       "status": "suggested"
     },
     {
+      "source": "光帆耳机",
+      "target": "阶跃星辰",
+      "score": 0.4839,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "123",
+        "159"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "glm",
       "target": "豆包",
       "score": 0.4834,
@@ -5719,15 +5571,16 @@
       "status": "suggested"
     },
     {
-      "source": "抖音",
-      "target": "飞书",
-      "score": 0.4833,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "source": "微信",
+      "target": "阿里巴巴",
+      "score": 0.4829,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "070",
-        "088",
-        "160"
+        "055",
+        "102",
+        "175",
+        "191"
       ],
       "status": "suggested"
     },
@@ -5771,18 +5624,6 @@
       "status": "suggested"
     },
     {
-      "source": "腾讯",
-      "target": "钉钉",
-      "score": 0.4806,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "102",
-        "145"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "seedance",
       "target": "智谱ai",
       "score": 0.4805,
@@ -5794,6 +5635,43 @@
         "113",
         "116",
         "117"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "腾讯",
+      "target": "钉钉",
+      "score": 0.4804,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
+      "evidence_article_ids": [
+        "102",
+        "145"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "抖音",
+      "target": "飞书",
+      "score": 0.4798,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "070",
+        "088",
+        "160"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "美团小美",
+      "target": "阶跃星辰",
+      "score": 0.4796,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "155",
+        "159"
       ],
       "status": "suggested"
     },
@@ -5856,7 +5734,7 @@
     {
       "source": "mulerun",
       "target": "qwen",
-      "score": 0.478,
+      "score": 0.4778,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 2 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -5866,15 +5744,15 @@
       "status": "suggested"
     },
     {
-      "source": "剪映",
-      "target": "郭列",
-      "score": 0.4765,
+      "source": "glm-5-2",
+      "target": "minimax",
+      "score": 0.4776,
       "suggested_relation_type": "related",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "037",
-        "052",
-        "078"
+        "116",
+        "117",
+        "122"
       ],
       "status": "suggested"
     },
@@ -5909,28 +5787,13 @@
     {
       "source": "kimi",
       "target": "葬爱咸鱼",
-      "score": 0.4744,
+      "score": 0.4739,
       "suggested_relation_type": "related",
       "reason": "共同出现于 3 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "068",
         "100",
         "116"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "扣子",
-      "target": "百度",
-      "score": 0.474,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
-      "evidence_article_ids": [
-        "017",
-        "022",
-        "102",
-        "144",
-        "145"
       ],
       "status": "suggested"
     },
@@ -5943,6 +5806,21 @@
       "evidence_article_ids": [
         "062",
         "181"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "扣子",
+      "target": "百度",
+      "score": 0.4735,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "017",
+        "022",
+        "102",
+        "144",
+        "145"
       ],
       "status": "suggested"
     },
@@ -5987,7 +5865,7 @@
     {
       "source": "qwen",
       "target": "杨植麟",
-      "score": 0.4717,
+      "score": 0.4715,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -6011,9 +5889,18 @@
       "status": "suggested"
     },
     {
+      "source": "crepal",
+      "target": "flova",
+      "score": 0.4704,
+      "suggested_relation_type": "compares_to",
+      "reason": "共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [],
+      "status": "suggested"
+    },
+    {
       "source": "kimi",
       "target": "小米",
-      "score": 0.4701,
+      "score": 0.4696,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -6090,19 +5977,6 @@
       "status": "suggested"
     },
     {
-      "source": "腾讯",
-      "target": "阿里云",
-      "score": 0.4667,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 2 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "018",
-        "055",
-        "071"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "anthropic",
       "target": "沐秋",
       "score": 0.4666,
@@ -6117,6 +5991,19 @@
       "status": "suggested"
     },
     {
+      "source": "腾讯",
+      "target": "阿里云",
+      "score": 0.4665,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "018",
+        "055",
+        "071"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "chatgpt",
       "target": "阶跃星辰",
       "score": 0.4664,
@@ -6127,20 +6014,6 @@
         "009",
         "030",
         "155"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "微信",
-      "target": "豆包",
-      "score": 0.4661,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
-      "evidence_article_ids": [
-        "064",
-        "097",
-        "154",
-        "175"
       ],
       "status": "suggested"
     },
@@ -6208,21 +6081,6 @@
       "status": "suggested"
     },
     {
-      "source": "杨植麟",
-      "target": "阶跃星辰",
-      "score": 0.4604,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 1 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "004",
-        "049",
-        "109",
-        "123",
-        "134"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "dario-amodei",
       "target": "openai",
       "score": 0.4603,
@@ -6270,18 +6128,6 @@
       "reason": "共同出现于 1 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "102"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "looki",
-      "target": "苹果",
-      "score": 0.4592,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 2 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "043",
-        "097"
       ],
       "status": "suggested"
     },
@@ -6352,25 +6198,14 @@
       "status": "suggested"
     },
     {
-      "source": "qwen",
-      "target": "谷歌",
-      "score": 0.4558,
+      "source": "葬爱咸鱼",
+      "target": "钉钉",
+      "score": 0.4562,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 2 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "051",
-        "060"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "pixverse",
-      "target": "seedance",
-      "score": 0.4549,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 1 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "113"
+        "120",
+        "145"
       ],
       "status": "suggested"
     },
@@ -6393,6 +6228,18 @@
         "085",
         "151",
         "181"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "cherry-studio",
+      "target": "谷歌",
+      "score": 0.4537,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "021",
+        "060"
       ],
       "status": "suggested"
     },
@@ -6547,6 +6394,19 @@
       "status": "suggested"
     },
     {
+      "source": "豆包手机",
+      "target": "齐俊元",
+      "score": 0.4424,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "159",
+        "160",
+        "191"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "claude",
       "target": "lovart",
       "score": 0.4422,
@@ -6584,9 +6444,22 @@
       "status": "suggested"
     },
     {
+      "source": "pixverse",
+      "target": "字节跳动",
+      "score": 0.4394,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "086",
+        "104",
+        "113"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "字节跳动",
       "target": "阿里云",
-      "score": 0.4393,
+      "score": 0.4391,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -6610,20 +6483,6 @@
       "status": "suggested"
     },
     {
-      "source": "qoder",
-      "target": "字节跳动",
-      "score": 0.4368,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
-      "evidence_article_ids": [
-        "103",
-        "144",
-        "145",
-        "190"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "anthropic",
       "target": "glm",
       "score": 0.4367,
@@ -6632,6 +6491,20 @@
       "evidence_article_ids": [
         "105",
         "109"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "qoder",
+      "target": "字节跳动",
+      "score": 0.4366,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "103",
+        "144",
+        "145",
+        "190"
       ],
       "status": "suggested"
     },
@@ -6662,7 +6535,7 @@
     {
       "source": "minimax",
       "target": "蚂蚁集团",
-      "score": 0.4351,
+      "score": 0.4349,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -6693,18 +6566,6 @@
       "reason": "共同出现于 1 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "110"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "光帆耳机",
-      "target": "阶跃星辰",
-      "score": 0.4339,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "123",
-        "159"
       ],
       "status": "suggested"
     },
@@ -6772,81 +6633,6 @@
         "141"
       ],
       "status": "suggested"
-    },
-    {
-      "source": "字节跳动",
-      "target": "蚂蚁集团",
-      "score": 0.4328,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "018",
-        "106",
-        "175"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "openai",
-      "target": "月之暗面",
-      "score": 0.432,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "103",
-        "171",
-        "173"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "minimax",
-      "target": "腾讯",
-      "score": 0.431,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "055",
-        "068"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "grok",
-      "target": "qwen",
-      "score": 0.4307,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "110",
-        "155"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "libtv",
-      "target": "seed",
-      "score": 0.4304,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 1 篇文章；共享 4 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "168"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "豆包",
-      "target": "马斯克",
-      "score": 0.4304,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
-      "evidence_article_ids": [
-        "065",
-        "123",
-        "154",
-        "155"
-      ],
-      "status": "suggested"
     }
   ],
   "bridge_nodes": [
@@ -6855,8 +6641,8 @@
       "name": "字节跳动",
       "type": "company",
       "community_id": "c01",
-      "cross_community_count": 13,
-      "betweenness": 0.12369,
+      "cross_community_count": 12,
+      "betweenness": 0.123507,
       "score": 1.0
     },
     {
@@ -6864,27 +6650,9 @@
       "name": "Kimi",
       "type": "product",
       "community_id": "c02",
-      "cross_community_count": 12,
-      "betweenness": 0.091764,
-      "score": 0.8322
-    },
-    {
-      "node_id": "claude",
-      "name": "Claude",
-      "type": "product",
-      "community_id": "c02",
-      "cross_community_count": 11,
-      "betweenness": 0.067416,
-      "score": 0.7043
-    },
-    {
-      "node_id": "豆包",
-      "name": "豆包",
-      "type": "product",
-      "community_id": "c01",
-      "cross_community_count": 11,
-      "betweenness": 0.066507,
-      "score": 0.6995
+      "cross_community_count": 10,
+      "betweenness": 0.090938,
+      "score": 0.8286
     },
     {
       "node_id": "阿里巴巴",
@@ -6892,26 +6660,44 @@
       "type": "company",
       "community_id": "c04",
       "cross_community_count": 9,
-      "betweenness": 0.066029,
-      "score": 0.697
+      "betweenness": 0.068544,
+      "score": 0.7107
+    },
+    {
+      "node_id": "claude",
+      "name": "Claude",
+      "type": "product",
+      "community_id": "c03",
+      "cross_community_count": 10,
+      "betweenness": 0.06641,
+      "score": 0.6995
+    },
+    {
+      "node_id": "豆包",
+      "name": "豆包",
+      "type": "product",
+      "community_id": "c01",
+      "cross_community_count": 9,
+      "betweenness": 0.06293,
+      "score": 0.6812
     },
     {
       "node_id": "minimax",
       "name": "MiniMax",
       "type": "company",
-      "community_id": "c03",
-      "cross_community_count": 9,
-      "betweenness": 0.063184,
-      "score": 0.682
+      "community_id": "c02",
+      "cross_community_count": 8,
+      "betweenness": 0.062718,
+      "score": 0.6801
     },
     {
       "node_id": "智谱ai",
       "name": "智谱AI",
       "type": "company",
-      "community_id": "c03",
-      "cross_community_count": 8,
-      "betweenness": 0.060191,
-      "score": 0.6663
+      "community_id": "c02",
+      "cross_community_count": 6,
+      "betweenness": 0.060133,
+      "score": 0.6665
     },
     {
       "node_id": "manus",
@@ -6919,26 +6705,26 @@
       "type": "product",
       "community_id": "c05",
       "cross_community_count": 8,
-      "betweenness": 0.054799,
-      "score": 0.638
+      "betweenness": 0.054541,
+      "score": 0.637
     },
     {
       "node_id": "阶跃星辰",
       "name": "阶跃星辰",
       "type": "company",
-      "community_id": "c03",
-      "cross_community_count": 9,
-      "betweenness": 0.053033,
-      "score": 0.6287
+      "community_id": "c06",
+      "cross_community_count": 8,
+      "betweenness": 0.052574,
+      "score": 0.6267
     },
     {
       "node_id": "qwen",
       "name": "Qwen",
       "type": "product",
-      "community_id": "c02",
-      "cross_community_count": 7,
-      "betweenness": 0.047578,
-      "score": 0.6
+      "community_id": "c03",
+      "cross_community_count": 6,
+      "betweenness": 0.047876,
+      "score": 0.602
     },
     {
       "node_id": "腾讯",
@@ -6946,62 +6732,71 @@
       "type": "company",
       "community_id": "c04",
       "cross_community_count": 8,
-      "betweenness": 0.046893,
-      "score": 0.5964
+      "betweenness": 0.046496,
+      "score": 0.5947
     },
     {
       "node_id": "蚂蚁集团",
       "name": "蚂蚁集团",
       "type": "company",
       "community_id": "c08",
-      "cross_community_count": 7,
-      "betweenness": 0.045142,
-      "score": 0.5872
+      "cross_community_count": 8,
+      "betweenness": 0.044759,
+      "score": 0.5856
     },
     {
       "node_id": "百度",
       "name": "百度",
       "type": "company",
-      "community_id": "c06",
+      "community_id": "c07",
       "cross_community_count": 6,
-      "betweenness": 0.044291,
-      "score": 0.5828
+      "betweenness": 0.04417,
+      "score": 0.5825
     },
     {
       "node_id": "libtv",
       "name": "LibTV",
       "type": "product",
       "community_id": "c01",
-      "cross_community_count": 9,
-      "betweenness": 0.040604,
-      "score": 0.5634
+      "cross_community_count": 8,
+      "betweenness": 0.039424,
+      "score": 0.5575
     },
     {
       "node_id": "deepseek",
       "name": "DeepSeek",
       "type": "company",
-      "community_id": "c02",
-      "cross_community_count": 8,
-      "betweenness": 0.040494,
-      "score": 0.5628
+      "community_id": "c03",
+      "cross_community_count": 7,
+      "betweenness": 0.03829,
+      "score": 0.5515
     },
     {
       "node_id": "沐秋",
       "name": "沐秋",
       "type": "person",
       "community_id": "c09",
-      "cross_community_count": 8,
-      "betweenness": 0.035024,
-      "score": 0.5341
+      "cross_community_count": 10,
+      "betweenness": 0.038014,
+      "score": 0.5501
     },
     {
       "node_id": "openclaw",
       "name": "OpenClaw",
       "type": "product",
-      "community_id": "c02",
-      "cross_community_count": 7,
-      "betweenness": 0.031549,
-      "score": 0.5158
+      "community_id": "c03",
+      "cross_community_count": 6,
+      "betweenness": 0.031081,
+      "score": 0.5136
+    },
+    {
+      "node_id": "chatgpt",
+      "name": "ChatGPT",
+      "type": "product",
+      "community_id": "c03",
+      "cross_community_count": 4,
+      "betweenness": 0.030997,
+      "score": 0.5131
     },
     {
       "node_id": "lovart",
@@ -7009,26 +6804,17 @@
       "type": "product",
       "community_id": "c01",
       "cross_community_count": 7,
-      "betweenness": 0.031329,
-      "score": 0.5146
-    },
-    {
-      "node_id": "chatgpt",
-      "name": "ChatGPT",
-      "type": "product",
-      "community_id": "c02",
-      "cross_community_count": 6,
-      "betweenness": 0.031149,
-      "score": 0.5137
+      "betweenness": 0.030653,
+      "score": 0.5113
     },
     {
       "node_id": "anthropic",
       "name": "Anthropic",
       "type": "company",
-      "community_id": "c02",
-      "cross_community_count": 5,
-      "betweenness": 0.027818,
-      "score": 0.4962
+      "community_id": "c03",
+      "cross_community_count": 4,
+      "betweenness": 0.027801,
+      "score": 0.4963
     },
     {
       "node_id": "葬爱咸鱼",
@@ -7036,17 +6822,17 @@
       "type": "person",
       "community_id": "c09",
       "cross_community_count": 7,
-      "betweenness": 0.024353,
-      "score": 0.478
+      "betweenness": 0.024306,
+      "score": 0.4779
     },
     {
       "node_id": "月之暗面",
       "name": "月之暗面",
       "type": "company",
-      "community_id": "c03",
+      "community_id": "c02",
       "cross_community_count": 5,
-      "betweenness": 0.022593,
-      "score": 0.4687
+      "betweenness": 0.022397,
+      "score": 0.4679
     },
     {
       "node_id": "looki",
@@ -7054,26 +6840,26 @@
       "type": "product",
       "community_id": "c09",
       "cross_community_count": 4,
-      "betweenness": 0.022018,
-      "score": 0.4657
+      "betweenness": 0.022029,
+      "score": 0.4659
     },
     {
       "node_id": "钉钉",
       "name": "钉钉",
       "type": "product",
-      "community_id": "c10",
+      "community_id": "c09",
       "cross_community_count": 4,
-      "betweenness": 0.021924,
-      "score": 0.4652
+      "betweenness": 0.021901,
+      "score": 0.4653
     },
     {
-      "node_id": "plaud",
-      "name": "Plaud",
-      "type": "product",
-      "community_id": "c10",
+      "node_id": "远识资本",
+      "name": "远识资本",
+      "type": "vc_firm",
+      "community_id": "c13",
       "cross_community_count": 4,
-      "betweenness": 0.020357,
-      "score": 0.457
+      "betweenness": 0.020298,
+      "score": 0.4568
     },
     {
       "node_id": "陈冕",
@@ -7081,35 +6867,44 @@
       "type": "person",
       "community_id": "c01",
       "cross_community_count": 8,
-      "betweenness": 0.018846,
-      "score": 0.449
+      "betweenness": 0.018623,
+      "score": 0.448
     },
     {
       "node_id": "genspark",
       "name": "GenSpark",
       "type": "product",
       "community_id": "c05",
-      "cross_community_count": 6,
-      "betweenness": 0.017165,
+      "cross_community_count": 5,
+      "betweenness": 0.017134,
       "score": 0.4402
     },
     {
-      "node_id": "马卡龙",
-      "name": "马卡龙",
-      "type": "product",
-      "community_id": "c08",
+      "node_id": "马斯克",
+      "name": "马斯克",
+      "type": "person",
+      "community_id": "c13",
       "cross_community_count": 4,
-      "betweenness": 0.016398,
-      "score": 0.4362
+      "betweenness": 0.017052,
+      "score": 0.4397
+    },
+    {
+      "node_id": "openai",
+      "name": "OpenAI",
+      "type": "company",
+      "community_id": "c03",
+      "cross_community_count": 6,
+      "betweenness": 0.016786,
+      "score": 0.4383
     },
     {
       "node_id": "codex",
       "name": "Codex",
       "type": "product",
-      "community_id": "c02",
+      "community_id": "c03",
       "cross_community_count": 7,
-      "betweenness": 0.016088,
-      "score": 0.4345
+      "betweenness": 0.016014,
+      "score": 0.4343
     },
     {
       "node_id": "mulerun",
@@ -7117,26 +6912,26 @@
       "type": "product",
       "community_id": "c04",
       "cross_community_count": 4,
-      "betweenness": 0.015789,
-      "score": 0.433
+      "betweenness": 0.015632,
+      "score": 0.4323
     },
     {
-      "node_id": "openai",
-      "name": "OpenAI",
-      "type": "company",
-      "community_id": "c02",
-      "cross_community_count": 5,
-      "betweenness": 0.015607,
+      "node_id": "豆包手机",
+      "name": "豆包手机",
+      "type": "product",
+      "community_id": "c01",
+      "cross_community_count": 6,
+      "betweenness": 0.015585,
       "score": 0.432
     },
     {
-      "node_id": "idg",
-      "name": "IDG",
-      "type": "vc_firm",
-      "community_id": "c18",
+      "node_id": "austin",
+      "name": "Austin",
+      "type": "person",
+      "community_id": "c17",
       "cross_community_count": 4,
-      "betweenness": 0.01554,
-      "score": 0.4317
+      "betweenness": 0.015339,
+      "score": 0.4307
     },
     {
       "node_id": "seed",
@@ -7144,8 +6939,8 @@
       "type": "product",
       "community_id": "c01",
       "cross_community_count": 4,
-      "betweenness": 0.014947,
-      "score": 0.4285
+      "betweenness": 0.014706,
+      "score": 0.4274
     },
     {
       "node_id": "扣子",
@@ -7153,62 +6948,53 @@
       "type": "product",
       "community_id": "c01",
       "cross_community_count": 4,
-      "betweenness": 0.014689,
-      "score": 0.4272
+      "betweenness": 0.014711,
+      "score": 0.4274
     },
     {
       "node_id": "cherry-studio",
       "name": "Cherry Studio",
       "type": "product",
-      "community_id": "c02",
-      "cross_community_count": 5,
-      "betweenness": 0.013397,
-      "score": 0.4204
-    },
-    {
-      "node_id": "seedance",
-      "name": "Seedance",
-      "type": "product",
-      "community_id": "c01",
+      "community_id": "c03",
       "cross_community_count": 4,
-      "betweenness": 0.013232,
-      "score": 0.4195
-    },
-    {
-      "node_id": "vivix",
-      "name": "Vivix",
-      "type": "company",
-      "community_id": "c14",
-      "cross_community_count": 4,
-      "betweenness": 0.012737,
-      "score": 0.4169
+      "betweenness": 0.013268,
+      "score": 0.4198
     },
     {
       "node_id": "bloome",
       "name": "Bloome",
       "type": "product",
-      "community_id": "c15",
-      "cross_community_count": 7,
-      "betweenness": 0.012704,
-      "score": 0.4168
+      "community_id": "c14",
+      "cross_community_count": 6,
+      "betweenness": 0.012667,
+      "score": 0.4167
     },
     {
       "node_id": "明超平",
       "name": "明超平",
       "type": "person",
-      "community_id": "c15",
-      "cross_community_count": 6,
-      "betweenness": 0.011935,
-      "score": 0.4127
+      "community_id": "c14",
+      "cross_community_count": 5,
+      "betweenness": 0.011795,
+      "score": 0.4121
     },
     {
       "node_id": "骡子马",
       "name": "骡子马",
       "type": "person",
       "community_id": "c09",
-      "cross_community_count": 4,
-      "betweenness": 0.010871,
-      "score": 0.4071
+      "cross_community_count": 5,
+      "betweenness": 0.010829,
+      "score": 0.407
+    },
+    {
+      "node_id": "飞书",
+      "name": "飞书",
+      "type": "product",
+      "community_id": "c01",
+      "cross_community_count": 6,
+      "betweenness": 0.010767,
+      "score": 0.4067
     }
   ]
 }

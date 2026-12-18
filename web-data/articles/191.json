@@ -1,0 +1,412 @@
+{
+  "id": "191",
+  "title": "写在豆包手机被杀后",
+  "date": "2026-12-18",
+  "author": "沐秋",
+  "path": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+  "permalink": "/articles/191",
+  "markdown_link": "articles/191_2026-12-18_沐秋_写在豆包手机被杀后.md",
+  "raw_markdown": "# 写在豆包手机被杀后\n\n2026年12月18日 沐秋 葬AI\n\n[Substack 原文](https://funeralai.substack.com/p/b13)\n\n---\n\n我有个很疯狂的创业朋友叫Austin，去年底他说自己做的Taku是个AI OS，结果在我们的线下炒作大会中被大家投票认定「Taku不是AI OS」。\n\n一年后他又杀回来了，并且说自己在做一个专门给AI手机用的操作系统。\n\n很难不让人想到豆包手机。\n\n看到豆包手机下架GUI服务后（可以想见其他AI手机也会陆续下架），我最大的感想还是惋惜。\n\n一个探索近一年的路线就这样被Ban掉，A2A在可预见的时间里又难有进展。只能说字节硬件命中注定有九九八十一难啊😭\n\n以下是Austin写的：\n\n本来想这周狠狠出来爆破一下豆包手机，结果发现豆包手机突然去世了，GUI功能直接下架。\n\n不过OpenAI冷不丁地放出来了SkyDive，让大家的注意力瞬间又回到了AI硬件，甚至更古早的TNT系统。\n\n其实大家的终局愿景都是对的，只是选择的路径不同，出师未捷了。\n\n回到思考，以下是为什么我觉得豆包手机、甚至目前所有Personal Agent都在屎上雕花，自欺欺人。\n\n完全不够本质！\n\n我旗帜鲜明地认为，国内最早尝试做 Personal Agent（PA）的其实是豆包手机。\n\n豆包的思路是让豆姐接管你手机上的各种 App。只不过做法很力工，跟一家手机厂合作，完全依赖 GUI Agent 操作这些 App，基本没碰系统层。\n\n这么做的好处是很轻，用户手机上现成的 App 和 Context 都能直接用。但没过多久，豆包手机就遭到了国内 100 多家互联网厂商的集体封杀。\n\n原因是谁也不想让豆包抢了自己的入口，而且要封豆包手机的 Agent 功能太简单了，直接把那两台努比亚手机禁掉就完事。\n\n所以豆包手机一直没折腾出多大动静，用起来甚至不如小艺。毕竟有哪个互联网厂商敢按机型封华为呢？\n\n在国内干 PA，是个生态问题。\n\n今年年中，Instinct 刚在海外爆火，国内各行各业的创业者几乎一夜之间集体转型，说自己也要做 Personal Agent。\n\n更典的直接说「自己早在数个月前就是Personal Agent/Super Agent了！」\n\n但Chatbot和APP的形态是很抽象且完全行不通的，最后大概率会变成，「好像还不如Codex」。\n\n大伙乘兴而来，败兴而归，热潮过去得比 OpenClaw 还快。\n\nOpenClaw 好歹还带着不少创业者崩到了大结果，而Personal Agent 这一波，爽的只有融了2亿美金的齐俊元。\n\n可惜Today App国内版被卡审核下架了，国际版从10月开始就没更，国内版视频号的点赞量更不如很多人的朋友圈。\n\n希望这两亿美金不会直接被用来致敬某传奇明星创业者买银行理财去了。\n\n既然这么难，那为什么还有这么多没资源的创业者前赴后继地来做Personal Agent，并且很努力地炒作呢？\n\n01\n\nPersonal Agent 不会以独立原生 App的方式存在\n\n「谁不想要一个贾维斯呢？」 ——某前知名项目Founder，现转型All in Personal Agent。\n\n这是很多人听到 Personal Agent后第一个脑补到的，《钢铁侠》里的贾维斯，能帮你把懒得干的事情干了。\n\n问题是，一千个人眼里有一万个贾维斯。\n\n每个人想要的东西都不一样，你用同一个产品去服务这么多人，怎么保证不同需求都能被你的 Agent 满足？\n\n具体来说，Connector 接好了没有，这个场景有没有 CLI，需不需要云服务，要不要用户的登录信息和支付方式等等。\n\n每一步都可能有好几种选择，每种选择又会带来新的分支，单是一个场景，要考虑的可能性和决策就是指数级增长。\n\nInstinct 离什么都能干还差得远，大部分事情其实做得跟屎一样，但它的 Killer Feature 是能帮你打电话。\n\n在国外，订餐厅、订酒店、叫车、办理各种服务、取消不想用的订阅，甚至申诉、理赔，都可以通过打电话解决。\n\n一个电话打过去，Instinct是真能帮你找到解决问题的印度老哥，然后Instinct会「prompt」这个印度老哥帮你解决问题。\n\nInstinct就是吃透了这一个类别的场景，而且很巧妙地把执行这件事「外包」给了印度老哥。\n\n但在国内，基本上什么事都得通过 App ，很多时候你连客服电话都找不到，或者好不容易打通了，客服很礼貌地告诉你，可以在 App 里操作。\n\n能把事情做成的Personal Agent才是好Agent，但怎么干呢？\n\n这就不得不提到现在的万物Neo Lab 现象了，是的，PA也能干Neo Lab的。\n\n马卡龙秽土转生成 Mindlab有了大结果，从那以后，AI 应用公司一碰到困难，要么光速 Pivot，要么加个 Research Team，摇身一变成Neolab——听说《无限谷》现在也成Neo Lab要训模型了。\n\nNeo lab 化已经成了AI 应用创业者的遮羞布。说到底，Founder 们都在回避同一个本质问题，就是自己的产品没什么用，没增长，也没留存。\n\n所以不止一家Personal Agent公司开始搞Benchmark，说要通过Benchmark带动RSI并且成为真正的超级Personal Agent。\n\n那这就存在三个逻辑悖论：\n\n1，如果你的 Personal Agent 足够好，能把你的这套 Benchmark 刷爆，那你的 Benchmark 没意义。\n\n2，如果你的 Benchmark 很有价值，说明你的 Personal Agent 满足起来很吃力，那你的产品没意义。\n\n3，如果你的产品和 Benchmark 都有价值，说明你同时拥有了无坚不摧的矛和坚不可摧的盾。恭喜你，RSI 了，你的Benchmark本身就是AGI。\n\n所以我的观点是，如果不改变 Personal Agent 的产品形态，唯一的解法只能让模型变得更聪明，而不是刷几百道题。\n\nPersonal Agent形态和用户预期的矛盾还在于，PA占着太监的坑，但要做宰相的事。\n\nInstinct 大多数时候不用自己执行任务，所以活在短信里就行。\n\n其他 Personal Agent 得自己干活，而且大家指望它什么都能干，帮你工作、社交、规划旅行，帮你哄女朋友，甚至帮你在三角洲跑刀。\n\n然后，它是一个 App。\n\n相当于你要求一个 App 把 App Store 里所有 App 的事情全干了，还得加上 AI，还得把活儿干好。\n\n理想中的 Personal Agent 要是真能以独立原生 App 的形态成立，苹果、谷歌和微软就可以直接进垃圾桶了。\n\nApp形态在手机上是纯正的下等人，被手机系统锁的死死的。\n\n于是Context 和Action就存在死亡循环。\n\n一个 Agent 活在独立的 App 里，能拿到的 Context 真的太少了。\n\n你用 Gmail 登录，它顶多能看看你的邮件和谷歌日历，然后根据这些信息，象征性地给你推送几条不痛不痒的消息。\n\n比如你让 Today AI 帮你点杯咖啡，它有时候连你手机的 GPS 定位都拿不到。你得手动打字告诉它你在哪儿，还不如直接打开瑞幸小程序。\n\n当然，GPS 这种基础信息大部分 App 都能拿到，只不过有不少团队忘了Request这个权限，或者系统权限只能Request到单授权。\n\n不光Context少，Personal Agent能做的事情其实也很少。\n\n目前Personal Agent都没办法直接用你手机里的其他App，要么在云端虚拟机上操作，要么通过 Connector 去接。\n\n还有一种做法就是先让手机上的 Agent 连上电脑里的 Codex，再让电脑里的 Codex 通过 Phone Use 操作你的手机。\n\n明明眼前就有能解决问题的工具，可你的Agent就是必须要绕一大圈。手脚被绑成这样，Agent 再聪明也很难发挥出来。\n\n很奇怪的是，为了解决Action的问题，勤奋的创业者们选择的是迎难而上，搞「人海战术」。\n\n导致现在做 Personal Agent 的公司，天天都在手搓各种Connector。用户想用什么 App、什么功能，团队就一个个去接。\n\n但团队人手有限，接不过来，只能缩小范围，于是又有了「垂类个人助理」这种奇葩产品，有的专做旅游规划，有的专做家庭成长，有的专做销售。\n\n接着场景变窄，能拿到的Context更少，最后用户在你个人助理里积累的上下文，大概率还没有Codex 里的多。\n\n于是你的 PA 又没用了。\n\n对于创业者，你需要确保你的产品会随着模型变强而变得更好，但现在大家还在和模型赛跑，甚至路子越跑越窄。\n\n而且还有一点，创业公司想接进来的那些 App，有不少自己也在做 PA。\n\n02\n\n大厂做PA，各有各的死局\n\n微信、抖音、支付宝、小红书这些互联网大厂、中厂的产品，就是国内做 PA 的另一拨玩家。\n\nPA对于中国大厂简直是白月光，只要你能做出来，你就能闭环地从入口到价值获取的全链路。只是以中国的竞争格局，谁想做成这件事都很难。\n\n大厂现有产品可以被分成三类，各有各的PA死局。\n\n1，有超级 Context 的入口级产品，没 Action，比如小红书。\n\n2，有超级 Action的，没 Context，比如支付宝、美团。\n\n3，Context 和 Action 都有的 Super App，内忧外患，比如微信和抖音。\n\n第一种，小红书其实是个很好的起点。它有中国最好的种草数据，真实、实时，对用户消费偏好的建模又很精准。\n\n所以小红书的 PA 一定特别懂你。我身边有很多人一直是小红书 AI 对话的重度用户，就是因为这一点。\n\n但小红书面临的死局是，最后把事情办成的往往是另一个 App。比如它真帮你找到了你最想吃的那家店，接下来，点外卖得去美团外卖，去店里吃得打开高德地图。\n\n所以小红书做 PA，就得和有Action的App和大厂建立一个互相有收益的分成体系。\n\n可惜中国互联网很少有这样的引流分成机制，大家都想吃掉对方的午餐。\n\n小红书需要一个大纵横家，小红书需要鬼谷子。\n\n第二种，阿里系 App先天有很多Action，比如千问和灵光可以从淘宝闪购这些「内部能力」帮你解决问题。\n\n但阿里系完全没有社交和内容入口。没有人会说，哦，我饿了，让我打开灵光。所以阿里只能拼命给大家发奶茶券。\n\n阿里在入口争夺战中算得上屡战屡败，PA 让阿里觉得自己又行了。可惜一个人的 Context 需要长期积累，点几次奶茶是不够的。阿里需要说有就有的耶稣。\n\n第三种，是大家喜闻乐见的Super App，微信和抖音，也是纸面上最适合做PA的。\n\n但恰恰因为他们太成功，反而成了PA的枷锁。\n\n抖音有超级多不同的数据和能力，能从各个维度给一个人的喜好建模。Action 也不缺，有抖音商城，有本地生活，理论上抖音做出来的 PA 会非常强。\n\n问题是抖音能拿出来给 PA 用的每一项能力，背后都是一个庞大的部门，而且这些部门个个都巨赚钱。\n\n现在你要告诉这些4-2，5-1们，PA来了，你要把你的部门能力贡献出来给PA！然后终局的样子是你的部门被PA完全吞噬。\n\n把勋贵们干掉，再「羞辱」一遍，感觉这种事情只有朱元璋能操盘成功。\n\n微信的问题是大部分Action能力都是第三方的，在各式各样的小程序和服务号里。\n\n这些小程序里面有巨量的屎山，每一个都长的不一样，按钮不一样，接口不一样。\n\n真的要让Agent在这些小程序里去把Action做好，会是一个非常重、非常痛苦的迁移过程。\n\n迁移完成以后很可能会发现，好像Action的效果还不如大众点评这样的专业聚合App。\n\n所以微信需要秦始皇，抖音需要朱元璋。\n\n综上，现在市面上所有的Personal Agent都没什么用，也不本质。\n\nContext和Action都必须大，Personal Agent才好用，于是我总结了一个大CAO理论：大Context + 大Action = 大Outcome。\n\n其实很直观，你得给Agent 宰相的坑，它才能干宰相的事儿。\n\n现在最好用的Agent都是Coding和开发者向的，因为他们的Agent可以活在终端里。\n\n在终端里，Agent基本上就是土皇帝，想干嘛就干嘛，而且大部分人还开着Yolo Mode（跳过确认，一口气执行到底）。\n\n那么其实要解决的问题就是怎么把开发者这套权限、Context和Action给到Personal Agent。\n\n所以最后图穷匕见一下讲一下我们的解法。\n\n很简单也很大胆，就是重新去做一个属于AI时代的手机操作系统。\n\n那帮抽象炒作狗做的 xxx OS 就算了（沐秋觉得我也炒作的），我们要做的是安卓、iOS 这种货真价实的手机操作系统，原生就对 AI 开放，让 AI 放开了耍。\n\n所以我给 AI 手机做了 Taku OS。\n\n我们把整部手机底层的控制权限和运行权限都开放给了 Agent。\n\n现在你可以通过 Agent 自定义手机上的全部功能，直接让它原生接管本地 App，跨 App 完成任务。\n\n你甚至可以让 Agent 直接改手机硬件的工作方式。\n\n比如从摄像头接口层给微信视频通话和 Zoom 套滤镜、做 AI 换脸，或者像我们一样，把Skydive这类本来完全不属于手机的能力直接加到手机里。\n\n你今天用 Codex 在电脑上能干的很多事，换到手机上就干不了。\n\n这是手机系统的问题，我们在系统层把它解决了，让你的手机比你的 Mac 还适合跑 AI。\n\nTaku的路径是直接在系统层做工作，让Agent能原生控制系统，所以我们能很轻松地做很多很好玩的事情：\n\n比如有开发者用了一天就让Skydive可以原生跑在手机上了，不需要连接任何一台其他设备。而且在Taku OS上，Skydive能做的比原本在电脑上还多。\n\n1，首先Skydive现在终于能跟你说话，而不只是闷声点点点！\n\n2，在Taku OS里，Skydive能和Agent一样调用工具和思考了，也能指挥别的Agent。\n\n3，Skydive能在Taku OS后台屏里工作，你自己在手机上想干什么可以接着干。\n\n4，Skydive还能从你手机上反向控制你的电脑。\n\n很多时候同样的AI能力，在手机这个形态上就是更好用，更Personal，更有趣，更方便。\n\n我们已经完全开源，地址如下：https://github.com/Taku-OS/taku-os\n\n（本文封面由ChatGPT生成，纯人工写作）\n",
+  "body_markdown": "我有个很疯狂的创业朋友叫Austin，去年底他说自己做的Taku是个AI OS，结果在我们的线下炒作大会中被大家投票认定「Taku不是AI OS」。\n\n一年后他又杀回来了，并且说自己在做一个专门给AI手机用的操作系统。\n\n很难不让人想到豆包手机。\n\n看到豆包手机下架GUI服务后（可以想见其他AI手机也会陆续下架），我最大的感想还是惋惜。\n\n一个探索近一年的路线就这样被Ban掉，A2A在可预见的时间里又难有进展。只能说字节硬件命中注定有九九八十一难啊😭\n\n以下是Austin写的：\n\n本来想这周狠狠出来爆破一下豆包手机，结果发现豆包手机突然去世了，GUI功能直接下架。\n\n不过OpenAI冷不丁地放出来了SkyDive，让大家的注意力瞬间又回到了AI硬件，甚至更古早的TNT系统。\n\n其实大家的终局愿景都是对的，只是选择的路径不同，出师未捷了。\n\n回到思考，以下是为什么我觉得豆包手机、甚至目前所有Personal Agent都在屎上雕花，自欺欺人。\n\n完全不够本质！\n\n我旗帜鲜明地认为，国内最早尝试做 Personal Agent（PA）的其实是豆包手机。\n\n豆包的思路是让豆姐接管你手机上的各种 App。只不过做法很力工，跟一家手机厂合作，完全依赖 GUI Agent 操作这些 App，基本没碰系统层。\n\n这么做的好处是很轻，用户手机上现成的 App 和 Context 都能直接用。但没过多久，豆包手机就遭到了国内 100 多家互联网厂商的集体封杀。\n\n原因是谁也不想让豆包抢了自己的入口，而且要封豆包手机的 Agent 功能太简单了，直接把那两台努比亚手机禁掉就完事。\n\n所以豆包手机一直没折腾出多大动静，用起来甚至不如小艺。毕竟有哪个互联网厂商敢按机型封华为呢？\n\n在国内干 PA，是个生态问题。\n\n今年年中，Instinct 刚在海外爆火，国内各行各业的创业者几乎一夜之间集体转型，说自己也要做 Personal Agent。\n\n更典的直接说「自己早在数个月前就是Personal Agent/Super Agent了！」\n\n但Chatbot和APP的形态是很抽象且完全行不通的，最后大概率会变成，「好像还不如Codex」。\n\n大伙乘兴而来，败兴而归，热潮过去得比 OpenClaw 还快。\n\nOpenClaw 好歹还带着不少创业者崩到了大结果，而Personal Agent 这一波，爽的只有融了2亿美金的齐俊元。\n\n可惜Today App国内版被卡审核下架了，国际版从10月开始就没更，国内版视频号的点赞量更不如很多人的朋友圈。\n\n希望这两亿美金不会直接被用来致敬某传奇明星创业者买银行理财去了。\n\n既然这么难，那为什么还有这么多没资源的创业者前赴后继地来做Personal Agent，并且很努力地炒作呢？\n\n01\n\nPersonal Agent 不会以独立原生 App的方式存在\n\n「谁不想要一个贾维斯呢？」 ——某前知名项目Founder，现转型All in Personal Agent。\n\n这是很多人听到 Personal Agent后第一个脑补到的，《钢铁侠》里的贾维斯，能帮你把懒得干的事情干了。\n\n问题是，一千个人眼里有一万个贾维斯。\n\n每个人想要的东西都不一样，你用同一个产品去服务这么多人，怎么保证不同需求都能被你的 Agent 满足？\n\n具体来说，Connector 接好了没有，这个场景有没有 CLI，需不需要云服务，要不要用户的登录信息和支付方式等等。\n\n每一步都可能有好几种选择，每种选择又会带来新的分支，单是一个场景，要考虑的可能性和决策就是指数级增长。\n\nInstinct 离什么都能干还差得远，大部分事情其实做得跟屎一样，但它的 Killer Feature 是能帮你打电话。\n\n在国外，订餐厅、订酒店、叫车、办理各种服务、取消不想用的订阅，甚至申诉、理赔，都可以通过打电话解决。\n\n一个电话打过去，Instinct是真能帮你找到解决问题的印度老哥，然后Instinct会「prompt」这个印度老哥帮你解决问题。\n\nInstinct就是吃透了这一个类别的场景，而且很巧妙地把执行这件事「外包」给了印度老哥。\n\n但在国内，基本上什么事都得通过 App ，很多时候你连客服电话都找不到，或者好不容易打通了，客服很礼貌地告诉你，可以在 App 里操作。\n\n能把事情做成的Personal Agent才是好Agent，但怎么干呢？\n\n这就不得不提到现在的万物Neo Lab 现象了，是的，PA也能干Neo Lab的。\n\n马卡龙秽土转生成 Mindlab有了大结果，从那以后，AI 应用公司一碰到困难，要么光速 Pivot，要么加个 Research Team，摇身一变成Neolab——听说《无限谷》现在也成Neo Lab要训模型了。\n\nNeo lab 化已经成了AI 应用创业者的遮羞布。说到底，Founder 们都在回避同一个本质问题，就是自己的产品没什么用，没增长，也没留存。\n\n所以不止一家Personal Agent公司开始搞Benchmark，说要通过Benchmark带动RSI并且成为真正的超级Personal Agent。\n\n那这就存在三个逻辑悖论：\n\n1，如果你的 Personal Agent 足够好，能把你的这套 Benchmark 刷爆，那你的 Benchmark 没意义。\n\n2，如果你的 Benchmark 很有价值，说明你的 Personal Agent 满足起来很吃力，那你的产品没意义。\n\n3，如果你的产品和 Benchmark 都有价值，说明你同时拥有了无坚不摧的矛和坚不可摧的盾。恭喜你，RSI 了，你的Benchmark本身就是AGI。\n\n所以我的观点是，如果不改变 Personal Agent 的产品形态，唯一的解法只能让模型变得更聪明，而不是刷几百道题。\n\nPersonal Agent形态和用户预期的矛盾还在于，PA占着太监的坑，但要做宰相的事。\n\nInstinct 大多数时候不用自己执行任务，所以活在短信里就行。\n\n其他 Personal Agent 得自己干活，而且大家指望它什么都能干，帮你工作、社交、规划旅行，帮你哄女朋友，甚至帮你在三角洲跑刀。\n\n然后，它是一个 App。\n\n相当于你要求一个 App 把 App Store 里所有 App 的事情全干了，还得加上 AI，还得把活儿干好。\n\n理想中的 Personal Agent 要是真能以独立原生 App 的形态成立，苹果、谷歌和微软就可以直接进垃圾桶了。\n\nApp形态在手机上是纯正的下等人，被手机系统锁的死死的。\n\n于是Context 和Action就存在死亡循环。\n\n一个 Agent 活在独立的 App 里，能拿到的 Context 真的太少了。\n\n你用 Gmail 登录，它顶多能看看你的邮件和谷歌日历，然后根据这些信息，象征性地给你推送几条不痛不痒的消息。\n\n比如你让 Today AI 帮你点杯咖啡，它有时候连你手机的 GPS 定位都拿不到。你得手动打字告诉它你在哪儿，还不如直接打开瑞幸小程序。\n\n当然，GPS 这种基础信息大部分 App 都能拿到，只不过有不少团队忘了Request这个权限，或者系统权限只能Request到单授权。\n\n不光Context少，Personal Agent能做的事情其实也很少。\n\n目前Personal Agent都没办法直接用你手机里的其他App，要么在云端虚拟机上操作，要么通过 Connector 去接。\n\n还有一种做法就是先让手机上的 Agent 连上电脑里的 Codex，再让电脑里的 Codex 通过 Phone Use 操作你的手机。\n\n明明眼前就有能解决问题的工具，可你的Agent就是必须要绕一大圈。手脚被绑成这样，Agent 再聪明也很难发挥出来。\n\n很奇怪的是，为了解决Action的问题，勤奋的创业者们选择的是迎难而上，搞「人海战术」。\n\n导致现在做 Personal Agent 的公司，天天都在手搓各种Connector。用户想用什么 App、什么功能，团队就一个个去接。\n\n但团队人手有限，接不过来，只能缩小范围，于是又有了「垂类个人助理」这种奇葩产品，有的专做旅游规划，有的专做家庭成长，有的专做销售。\n\n接着场景变窄，能拿到的Context更少，最后用户在你个人助理里积累的上下文，大概率还没有Codex 里的多。\n\n于是你的 PA 又没用了。\n\n对于创业者，你需要确保你的产品会随着模型变强而变得更好，但现在大家还在和模型赛跑，甚至路子越跑越窄。\n\n而且还有一点，创业公司想接进来的那些 App，有不少自己也在做 PA。\n\n02\n\n大厂做PA，各有各的死局\n\n微信、抖音、支付宝、小红书这些互联网大厂、中厂的产品，就是国内做 PA 的另一拨玩家。\n\nPA对于中国大厂简直是白月光，只要你能做出来，你就能闭环地从入口到价值获取的全链路。只是以中国的竞争格局，谁想做成这件事都很难。\n\n大厂现有产品可以被分成三类，各有各的PA死局。\n\n1，有超级 Context 的入口级产品，没 Action，比如小红书。\n\n2，有超级 Action的，没 Context，比如支付宝、美团。\n\n3，Context 和 Action 都有的 Super App，内忧外患，比如微信和抖音。\n\n第一种，小红书其实是个很好的起点。它有中国最好的种草数据，真实、实时，对用户消费偏好的建模又很精准。\n\n所以小红书的 PA 一定特别懂你。我身边有很多人一直是小红书 AI 对话的重度用户，就是因为这一点。\n\n但小红书面临的死局是，最后把事情办成的往往是另一个 App。比如它真帮你找到了你最想吃的那家店，接下来，点外卖得去美团外卖，去店里吃得打开高德地图。\n\n所以小红书做 PA，就得和有Action的App和大厂建立一个互相有收益的分成体系。\n\n可惜中国互联网很少有这样的引流分成机制，大家都想吃掉对方的午餐。\n\n小红书需要一个大纵横家，小红书需要鬼谷子。\n\n第二种，阿里系 App先天有很多Action，比如千问和灵光可以从淘宝闪购这些「内部能力」帮你解决问题。\n\n但阿里系完全没有社交和内容入口。没有人会说，哦，我饿了，让我打开灵光。所以阿里只能拼命给大家发奶茶券。\n\n阿里在入口争夺战中算得上屡战屡败，PA 让阿里觉得自己又行了。可惜一个人的 Context 需要长期积累，点几次奶茶是不够的。阿里需要说有就有的耶稣。\n\n第三种，是大家喜闻乐见的Super App，微信和抖音，也是纸面上最适合做PA的。\n\n但恰恰因为他们太成功，反而成了PA的枷锁。\n\n抖音有超级多不同的数据和能力，能从各个维度给一个人的喜好建模。Action 也不缺，有抖音商城，有本地生活，理论上抖音做出来的 PA 会非常强。\n\n问题是抖音能拿出来给 PA 用的每一项能力，背后都是一个庞大的部门，而且这些部门个个都巨赚钱。\n\n现在你要告诉这些4-2，5-1们，PA来了，你要把你的部门能力贡献出来给PA！然后终局的样子是你的部门被PA完全吞噬。\n\n把勋贵们干掉，再「羞辱」一遍，感觉这种事情只有朱元璋能操盘成功。\n\n微信的问题是大部分Action能力都是第三方的，在各式各样的小程序和服务号里。\n\n这些小程序里面有巨量的屎山，每一个都长的不一样，按钮不一样，接口不一样。\n\n真的要让Agent在这些小程序里去把Action做好，会是一个非常重、非常痛苦的迁移过程。\n\n迁移完成以后很可能会发现，好像Action的效果还不如大众点评这样的专业聚合App。\n\n所以微信需要秦始皇，抖音需要朱元璋。\n\n综上，现在市面上所有的Personal Agent都没什么用，也不本质。\n\nContext和Action都必须大，Personal Agent才好用，于是我总结了一个大CAO理论：大Context + 大Action = 大Outcome。\n\n其实很直观，你得给Agent 宰相的坑，它才能干宰相的事儿。\n\n现在最好用的Agent都是Coding和开发者向的，因为他们的Agent可以活在终端里。\n\n在终端里，Agent基本上就是土皇帝，想干嘛就干嘛，而且大部分人还开着Yolo Mode（跳过确认，一口气执行到底）。\n\n那么其实要解决的问题就是怎么把开发者这套权限、Context和Action给到Personal Agent。\n\n所以最后图穷匕见一下讲一下我们的解法。\n\n很简单也很大胆，就是重新去做一个属于AI时代的手机操作系统。\n\n那帮抽象炒作狗做的 xxx OS 就算了（沐秋觉得我也炒作的），我们要做的是安卓、iOS 这种货真价实的手机操作系统，原生就对 AI 开放，让 AI 放开了耍。\n\n所以我给 AI 手机做了 Taku OS。\n\n我们把整部手机底层的控制权限和运行权限都开放给了 Agent。\n\n现在你可以通过 Agent 自定义手机上的全部功能，直接让它原生接管本地 App，跨 App 完成任务。\n\n你甚至可以让 Agent 直接改手机硬件的工作方式。\n\n比如从摄像头接口层给微信视频通话和 Zoom 套滤镜、做 AI 换脸，或者像我们一样，把Skydive这类本来完全不属于手机的能力直接加到手机里。\n\n你今天用 Codex 在电脑上能干的很多事，换到手机上就干不了。\n\n这是手机系统的问题，我们在系统层把它解决了，让你的手机比你的 Mac 还适合跑 AI。\n\nTaku的路径是直接在系统层做工作，让Agent能原生控制系统，所以我们能很轻松地做很多很好玩的事情：\n\n比如有开发者用了一天就让Skydive可以原生跑在手机上了，不需要连接任何一台其他设备。而且在Taku OS上，Skydive能做的比原本在电脑上还多。\n\n1，首先Skydive现在终于能跟你说话，而不只是闷声点点点！\n\n2，在Taku OS里，Skydive能和Agent一样调用工具和思考了，也能指挥别的Agent。\n\n3，Skydive能在Taku OS后台屏里工作，你自己在手机上想干什么可以接着干。\n\n4，Skydive还能从你手机上反向控制你的电脑。\n\n很多时候同样的AI能力，在手机这个形态上就是更好用，更Personal，更有趣，更方便。\n\n我们已经完全开源，地址如下：https://github.com/Taku-OS/taku-os\n\n[Substack 原文](https://funeralai.substack.com/p/b13)",
+  "excerpt": "我有个很疯狂的创业朋友叫Austin，去年底他说自己做的Taku是个AI OS，结果在我们的线下炒作大会中被大家投票认定「Taku不是AI OS」。 一年后他又杀回来了，并且说自己在做一个专门给AI手机用的操作系统。 很难不让人想到豆包手机。 看到豆包手机下架GUI服务后（可以想见其他AI手机也会陆续下架），我最大的感想还是惋惜。 一个探索近一年的路线就这样被Ban掉，A2A在可预见的时间里又难有进展。只能说字节硬件命中注定有九九...",
+  "entity_count": 17,
+  "relationship_count": 15,
+  "entities": [
+    {
+      "id": "taku-os",
+      "name": "Taku OS",
+      "type": "product",
+      "description": "Austin开发的AI手机操作系统，原生支持Agent控制系统层",
+      "mention_count": 9,
+      "aliases": [
+        "Taku"
+      ],
+      "tags": [
+        "AI OS",
+        "Personal Agent",
+        "开源"
+      ]
+    },
+    {
+      "id": "小红书",
+      "name": "小红书",
+      "type": "company",
+      "description": "社交平台，向涉飞的AI宠物项目投资了1200万人民币",
+      "mention_count": 9,
+      "aliases": [],
+      "tags": [
+        "Super App",
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "豆包手机",
+      "name": "豆包手机",
+      "type": "product",
+      "description": "字节跳动与努比亚联合研发的AI手机，搭载豆包手机助手消费者版",
+      "mention_count": 9,
+      "aliases": [
+        "努比亚NaviX Ultra",
+        "豆二代"
+      ],
+      "tags": [
+        "Personal Agent",
+        "GUI Agent"
+      ]
+    },
+    {
+      "id": "skydive",
+      "name": "SkyDive",
+      "type": "product",
+      "description": "OpenAI发布的AI硬件/能力，被集成到Taku OS中",
+      "mention_count": 8,
+      "aliases": [],
+      "tags": [
+        "AI硬件"
+      ]
+    },
+    {
+      "id": "抖音",
+      "name": "抖音",
+      "type": "product",
+      "description": "短视频内容平台，作者提到用Medeo生成的解说视频适合发布在该平台上做营销号起号。",
+      "mention_count": 8,
+      "aliases": [
+        "TikTok"
+      ],
+      "tags": [
+        "Super App",
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "instinct",
+      "name": "Instinct",
+      "type": "product",
+      "description": "海外爆火的Personal Agent应用，以电话服务为Killer Feature",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "Personal Agent",
+        "语音交互"
+      ]
+    },
+    {
+      "id": "微信",
+      "name": "微信",
+      "type": "product",
+      "description": "腾讯旗下国民社交软件，文中指出其未对Today.ai开放连接权限",
+      "mention_count": 6,
+      "aliases": [
+        "WeChat"
+      ],
+      "tags": [
+        "Super App",
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "阿里巴巴",
+      "name": "阿里巴巴",
+      "type": "company",
+      "description": "中国科技巨头，文中讨论其AI部门ATH及Qwen模型团队的组织变动与战略",
+      "mention_count": 6,
+      "aliases": [
+        "Alibaba",
+        "老辈子阿里",
+        "阿里",
+        "阿里ATH事业群",
+        "阿里系"
+      ],
+      "tags": [
+        "大厂",
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "type": "product",
+      "description": "AI编程/代理工具，文中作为本地Agent的代表被Raft和Tutti集成或模拟",
+      "mention_count": 5,
+      "aliases": [
+        "Codex SDK",
+        "codex",
+        "骡子马"
+      ],
+      "tags": [
+        "Coding Agent",
+        "开发者工具"
+      ]
+    },
+    {
+      "id": "austin",
+      "name": "Austin",
+      "type": "person",
+      "description": "Taku和Neo lab创始人，前Sapient联合创始人",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "Personal Agent",
+        "AI OS"
+      ]
+    },
+    {
+      "id": "today-app",
+      "name": "Today App",
+      "type": "product",
+      "description": "齐俊元开发的Personal Agent应用，国内版已下架",
+      "mention_count": 2,
+      "aliases": [
+        "Today AI"
+      ],
+      "tags": [
+        "Personal Agent"
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "type": "product",
+      "description": "Anthropic 的模型系列，文中评测显示其信息量高于 GPT，且 Fable-5 版本隐喻率最高",
+      "mention_count": 1,
+      "aliases": [
+        "CC",
+        "CC SDK",
+        "Claude 3.5 Sonnet",
+        "Claude Code",
+        "Claude Code Desktop",
+        "Claude Fable-5",
+        "Claude Opus 4.5",
+        "Claude Opus 4.8",
+        "Claude Sonnet 3.5",
+        "Claude Sonnet 4.0",
+        "Claude code",
+        "Claude code SDK",
+        "Fable",
+        "Opus",
+        "Opus 4.6",
+        "Opus 4.8",
+        "Opus 5.0",
+        "Opus-5",
+        "cc",
+        "沐秋"
+      ],
+      "tags": [
+        "行业评论"
+      ]
+    },
+    {
+      "id": "mindlab",
+      "name": "Mindlab",
+      "type": "company",
+      "description": "由马卡龙转型而来的AI公司，被作为Neo Lab现象案例",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI应用",
+        "转型"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "company",
+      "description": "AI 公司，文中提及其 DeepResearch 产品作为行业对标对象",
+      "mention_count": 1,
+      "aliases": [
+        "O社"
+      ],
+      "tags": [
+        "大模型公司",
+        "AI硬件"
+      ]
+    },
+    {
+      "id": "字节跳动",
+      "name": "字节跳动",
+      "type": "company",
+      "description": "中国互联网科技公司，开发了抖音、即梦等产品，文中探讨了其通过AI视频模型实现社交的布局。",
+      "mention_count": 1,
+      "aliases": [
+        "ByteDance",
+        "大厂",
+        "头条",
+        "字节",
+        "字节家族",
+        "字节系",
+        "宇宙厂",
+        "抖音集团",
+        "火山",
+        "老东家",
+        "自绝跳动"
+      ],
+      "tags": [
+        "大厂",
+        "AI硬件"
+      ]
+    },
+    {
+      "id": "小艺",
+      "name": "小艺",
+      "type": "product",
+      "description": "华为手机助手，文中用于对比豆包手机的体验",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "手机助手",
+        "华为"
+      ]
+    },
+    {
+      "id": "齐俊元",
+      "name": "齐俊元",
+      "type": "person",
+      "description": "Today AI创始人，被评价为独立思考但战略缺失，建议其接管豆包手机业务",
+      "mention_count": 1,
+      "aliases": [
+        "俊元同学"
+      ],
+      "tags": [
+        "Personal Agent"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "instinct",
+      "target_id": "today-app",
+      "source": "Instinct",
+      "target": "Today App",
+      "relation_type": "compares_to",
+      "label": "两者均为Personal Agent产品，但Instinct在海外成功而Today App在国内受挫",
+      "weight": 1
+    },
+    {
+      "source_id": "mindlab",
+      "target_id": "taku-os",
+      "source": "Mindlab",
+      "target": "Taku OS",
+      "relation_type": "compares_to",
+      "label": "文中将Mindlab的Neo Lab转型与Taku OS等AI应用公司的困境进行类比",
+      "weight": 1
+    },
+    {
+      "source_id": "taku-os",
+      "target_id": "豆包手机",
+      "source": "Taku OS",
+      "target": "豆包手机",
+      "relation_type": "compares_to",
+      "label": "Taku OS作为AI OS与豆包手机的GUI路线形成路径对比",
+      "weight": 1
+    },
+    {
+      "source_id": "小红书",
+      "target_id": "阿里巴巴",
+      "source": "小红书",
+      "target": "阿里巴巴",
+      "relation_type": "compares_to",
+      "label": "阿里缺Context与小红书缺Action形成互补性对比",
+      "weight": 1
+    },
+    {
+      "source_id": "小艺",
+      "target_id": "豆包手机",
+      "source": "小艺",
+      "target": "豆包手机",
+      "relation_type": "compares_to",
+      "label": "文中提到豆包手机用起来甚至不如小艺",
+      "weight": 1
+    },
+    {
+      "source_id": "小红书",
+      "target_id": "微信",
+      "source": "小红书",
+      "target": "微信",
+      "relation_type": "competes_with",
+      "label": "两者在Personal Agent赛道上分别代表不同的大厂死局类型",
+      "weight": 1
+    },
+    {
+      "source_id": "微信",
+      "target_id": "抖音",
+      "source": "微信",
+      "target": "抖音",
+      "relation_type": "competes_with",
+      "label": "两者同为Super App，在做PA时面临类似的内部阻力问题",
+      "weight": 1
+    },
+    {
+      "source_id": "austin",
+      "target_id": "豆包手机",
+      "source": "Austin",
+      "target": "豆包手机",
+      "relation_type": "criticizes",
+      "label": "Austin认为豆包手机及现有Personal Agent不够本质、自欺欺人",
+      "weight": 1
+    },
+    {
+      "source_id": "claude",
+      "target_id": "austin",
+      "source": "Claude",
+      "target": "Austin",
+      "relation_type": "criticizes",
+      "label": "沐秋认为Austin也在进行抽象炒作",
+      "weight": 1
+    },
+    {
+      "source_id": "openai",
+      "target_id": "skydive",
+      "source": "OpenAI",
+      "target": "SkyDive",
+      "relation_type": "develops",
+      "label": "OpenAI发布了SkyDive产品",
+      "weight": 1
+    },
+    {
+      "source_id": "字节跳动",
+      "target_id": "豆包手机",
+      "source": "字节跳动",
+      "target": "豆包手机",
+      "relation_type": "develops",
+      "label": "字节跳动开发了豆包手机产品",
+      "weight": 1
+    },
+    {
+      "source_id": "austin",
+      "target_id": "taku-os",
+      "source": "Austin",
+      "target": "Taku OS",
+      "relation_type": "founder_of",
+      "label": "Austin创立了Taku OS项目并主导开发",
+      "weight": 1
+    },
+    {
+      "source_id": "齐俊元",
+      "target_id": "today-app",
+      "source": "齐俊元",
+      "target": "Today App",
+      "relation_type": "founder_of",
+      "label": "齐俊元是Today App的创始人，融资2亿美金",
+      "weight": 1
+    },
+    {
+      "source_id": "skydive",
+      "target_id": "taku-os",
+      "source": "SkyDive",
+      "target": "Taku OS",
+      "relation_type": "integrates_with",
+      "label": "Taku OS原生集成了SkyDive并使其能在手机端运行",
+      "weight": 1
+    },
+    {
+      "source_id": "austin",
+      "target_id": "skydive",
+      "source": "Austin",
+      "target": "SkyDive",
+      "relation_type": "works_on",
+      "label": "Austin团队将SkyDive原生集成到Taku OS中并增强其功能",
+      "weight": 1
+    }
+  ]
+}
