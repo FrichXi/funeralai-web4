@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- 更新任务启动后再准备隔离目录，提前读回 iCloud 中的 Git 对象、文章和待发布的测评文件。Substack 归档首屏遇到 HTTP 400 时改用默认参数，首屏为空时报告失败。
+
 - Content update through 191: 190 articles; latest: 写在豆包手机被杀后.
 
 - 修复 Substack 游标翻页，按北京时间导入公开文章，保留未署名状态。补齐 166–190，核对 121 篇 Substack 原文链接并保留早期公众号版本。

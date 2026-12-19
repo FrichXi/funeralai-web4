@@ -5,7 +5,9 @@ canonical 仓库为 `/Users/xixiangyu/Documents/葬AI Web4`。
 
 ## 日常更新
 
-定时任务在与 canonical 共用 Git 的隔离 worktree 执行：
+原工作日任务从本机项目目录执行 `python3 scripts/scheduled_update.py`。任务开始后才准备 Git 工作目录，这样即使创建失败也能报告原因。脚本读回 iCloud 占位的 Git 对象和引用，并快进或创建 `~/.local/share/funeralai-web4/weekday`。这个目录共享原仓库 Git 对象，保留发布回执和未推送的内容进度。启动时若发现未提交改动，先检查来源，不要清理或覆盖。文章源在导入前读回，测评资源只在待发布时读回。
+
+已在受信隔离 worktree 内时，可手动执行同一更新流程。
 
 ```bash
 git fetch origin main

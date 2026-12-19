@@ -205,3 +205,39 @@ def test_unsigned_post_and_shanghai_date(tmp_path, monkeypatch):
     assert [path.name for path in paths] == ["001_2026-11-09_未署名_未署名稿.md"]
     assert url in paths[0].read_text()
     assert importer.parse_existing_articles(tmp_path)[0].author == "未署名"
+
+
+def test_first_page_400_uses_defaults_and_keeps_cursor(monkeypatch):
+    urls = []
+
+    def fetch(url):
+        urls.append(url)
+        if len(urls) == 1:
+            raise HTTPError(url, 400, "invalid query", {}, None)
+        return json.dumps({"posts": [{"title": str(len(urls))}],
+                           "nextCursor": "token+=" if len(urls) == 2 else None})
+
+    monkeypatch.setattr(importer, "fetch_text", fetch)
+    assert len(list(importer.archive_pages("https://example.org/archive?sort=new"))) == 2
+    assert urls[1:] == ["https://example.org/archive", "https://example.org/archive?cursor=token%2B%3D"]
+
+
+def test_page_two_error_never_restarts_page_one(monkeypatch):
+    error = HTTPError("https://example.org/archive", 400, "invalid cursor", {}, None)
+    responses = iter(['{"posts":[{"title":"one"}],"nextCursor":"two"}', error])
+
+    def fetch(url):
+        response = next(responses)
+        if response is error:
+            raise error
+        return response
+
+    monkeypatch.setattr(importer, "fetch_text", fetch)
+    with pytest.raises(HTTPError):
+        list(importer.archive_pages(error.url))
+
+
+def test_empty_archive_is_not_a_successful_noop(monkeypatch):
+    monkeypatch.setattr(importer, "fetch_text", lambda _: '{"posts":[]}')
+    with pytest.raises(ValueError, match="Empty first"):
+        list(importer.archive_pages("https://example.org/archive"))

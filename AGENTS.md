@@ -277,7 +277,8 @@ acquires, co_founded, collaborates_with, compares_to, competes_with, criticizes,
 
 详细命令、故障定位、回滚和维护说明统一放在 `docs/release-operations.md`。
 
-- 日常内容：`git fetch origin main`、`git merge --ff-only origin/main`，然后 `python3 -m scripts.run_pipeline update`。任务使用与 canonical repo 共用 git common dir 的隔离 worktree；不能因“没有新导入”跳过未完成提取/发布/推送。
+- 工作日自动更新从 canonical 执行 `python3 scripts/scheduled_update.py`。它先读回 iCloud 中的 Git 对象，再创建或快进专用的分离 HEAD worktree。所有内容写入、构建和发布仍在隔离目录进行。
+- 在隔离 worktree 手动续跑时，使用 `git fetch origin main`、`git merge --ff-only origin/main`，然后 `python3 -m scripts.run_pipeline update`。任务使用与 canonical repo 共用 git common dir 的隔离 worktree；不能因“没有新导入”跳过未完成提取/发布/推送。
 - 人工正式发布：在 `/Users/xixiangyu/Documents/葬AI Web4/site` 运行 `npm run deploy`。先生成好需要发布的 `web-data/`；发布只构建一次、校验实际产物、上传一次并检查线上结果。不再重复执行 doctor、KG review、readiness、全套测试或 preview 上传。
 - 内容 worktree 发布使用 `WEB4_AUTOMATION_WORKTREE=1` 和 `content` profile；普通副本和 append 目录不能部署 production。共享 git 目录上的进程锁避免两个内容任务同时发布。
 - `TEST_BENCHMARK_DIR` 指向 canonical `site/public/test` 已发布资源，供 worktree 复用；内容更新不依赖旧 benchmark 原始目录和 Chrome。更换 benchmark 时才显式运行 staging。下载图片复用当前榜单 JSON 中绑定的版本化 PNG。

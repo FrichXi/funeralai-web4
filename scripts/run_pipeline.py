@@ -172,6 +172,9 @@ def run_update(args: argparse.Namespace) -> int:
                 import pipeline_state
                 pipeline_state.ARTICLE_SOURCE_DIR = Path(os.environ["ZANGAI_ARTICLES_SOURCE_DIR"]).expanduser()
 
+        from scheduled_update import hydrate
+        if os.environ.get("ZANGAI_ARTICLES_SOURCE_DIR"):
+            hydrate(Path(os.environ["ZANGAI_ARTICLES_SOURCE_DIR"]).expanduser().glob("*.md"))
         subprocess.run([sys.executable, "-m", "scripts.import_substack_articles"], cwd=PROJECT_ROOT, check=True)
         from pipeline_state import load_manifest
         pending = pending_articles()
@@ -196,6 +199,7 @@ def run_update(args: argparse.Namespace) -> int:
         validate_site_data(PROJECT_ROOT / "web-data")
         remote = json.loads(_request_bytes("https://funeralai.cc/release-manifest.json", 3, 2)[0])
         if publication_needed(remote, PROJECT_ROOT / "web-data"):
+            hydrate(Path(os.environ["TEST_BENCHMARK_DIR"]).rglob("*"))
             if not (PROJECT_ROOT / "site/node_modules/.bin/next").exists():
                 subprocess.run(["npm", "ci", "--no-audit", "--no-fund"], cwd=PROJECT_ROOT / "site", check=True, timeout=600)
             subprocess.run(["bash", "scripts/deploy_site.sh", "--profile", "content"], cwd=PROJECT_ROOT, check=True)

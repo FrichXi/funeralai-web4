@@ -315,9 +315,20 @@ def archive_pages(archive_url: str):
     seen = set()
     while True:
         url = urlunsplit((*parts[:3], urlencode(query), parts.fragment))
-        payload = json.loads(fetch_text(url))
+        try:
+            text = fetch_text(url)
+        except urllib.error.HTTPError as exc:
+            # Retry an invalid first-page query with the endpoint defaults.
+            # A later page must keep its cursor to avoid silently losing posts.
+            if exc.code != 400 or seen:
+                raise
+            query.clear()
+            text = fetch_text(urlunsplit((*parts[:3], "", "")))
+        payload = json.loads(text)
         if not isinstance(payload, dict) or not isinstance(payload.get("posts"), list):
             raise ValueError("Invalid Substack archive response: missing posts list")
+        if not seen and not payload["posts"]:
+            raise ValueError("Empty first Substack archive page; cannot confirm freshness")
         yield payload["posts"]
         cursor = payload.get("nextCursor")
         if not cursor:
