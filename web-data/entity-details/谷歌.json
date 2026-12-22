@@ -129,7 +129,7 @@
       }
     ],
     "degree": 18,
-    "composite_weight": 0.1281
+    "composite_weight": 0.1273
   },
   "links": [
     {
@@ -525,9 +525,9 @@
     {
       "source": "claude",
       "target": "谷歌",
-      "score": 0.6336,
+      "score": 0.5836,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "060",
         "071"
@@ -549,18 +549,6 @@
       "status": "suggested"
     },
     {
-      "source": "qwen",
-      "target": "谷歌",
-      "score": 0.5056,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "051",
-        "060"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "字节跳动",
       "target": "谷歌",
       "score": 0.4865,
@@ -575,13 +563,13 @@
       "status": "suggested"
     },
     {
-      "source": "cherry-studio",
+      "source": "qwen",
       "target": "谷歌",
-      "score": 0.4537,
+      "score": 0.4556,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
-        "021",
+        "051",
         "060"
       ],
       "status": "suggested"

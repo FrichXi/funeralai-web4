@@ -4,8 +4,8 @@
     "name": "Anthropic",
     "type": "company",
     "description": "美国AI公司，文中作为对比对象，指中国企业不应将算力租给此类竞争对手",
-    "mention_count": 114,
-    "article_count": 26,
+    "mention_count": 116,
+    "article_count": 27,
     "aliases": [
       "A畜",
       "Claude"
@@ -13,6 +13,7 @@
     "tags": [
       "AI公司",
       "AI安全",
+      "AI独角兽",
       "Agent评测",
       "Anthropic报告",
       "Tokenmaxxing",
@@ -34,8 +35,8 @@
       "闭源AI",
       "闭源模型"
     ],
-    "references": 26,
-    "source_article_count": 26,
+    "references": 27,
+    "source_article_count": 27,
     "source_articles": [
       {
         "article_id": "180",
@@ -117,6 +118,15 @@
         "permalink": "/articles/031",
         "markdown_link": "articles/031_2025-10-27_葬爱咸鱼_追忆AI四小龙，热潮是怎么完蛋的.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "192",
+        "title": "AI创业者的癔症人传人",
+        "date": "2026-12-21",
+        "path": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+        "permalink": "/articles/192",
+        "markdown_link": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+        "mention_count": 2
       },
       {
         "article_id": "171",
@@ -273,7 +283,7 @@
       }
     ],
     "degree": 41,
-    "composite_weight": 0.4463
+    "composite_weight": 0.4509
   },
   "links": [
     {
@@ -857,10 +867,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "Anthropic是Claude Code的服务提供商与开发方",
-      "weight": 16,
+      "weight": 17,
       "strength": 4,
-      "effective_weight": 68,
-      "article_count": 13,
+      "effective_weight": 73,
+      "article_count": 14,
       "evidence_articles": [
         "024",
         "031",
@@ -874,7 +884,8 @@
         "166",
         "174",
         "176",
-        "180"
+        "180",
+        "192"
       ],
       "evidences": [
         {
@@ -906,6 +917,16 @@
           "date": "2025-09-22",
           "label": "Anthropic是Claude Code的服务提供商与开发方",
           "weight": 2
+        },
+        {
+          "article_id": "192",
+          "title": "AI创业者的癔症人传人",
+          "permalink": "/articles/192",
+          "markdown_link": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+          "path": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+          "date": "2026-12-21",
+          "label": "Claude是Anthropic开发的大模型产品",
+          "weight": 1
         },
         {
           "article_id": "180",

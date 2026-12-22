@@ -4,8 +4,8 @@
     "name": "豆包",
     "type": "product",
     "description": "字节跳动旗下的AI聊天机器人，文中被视为国内Personal agent的实际第一名",
-    "mention_count": 298,
-    "article_count": 36,
+    "mention_count": 299,
+    "article_count": 37,
     "aliases": [
       "Doubao",
       "糖包",
@@ -41,6 +41,7 @@
       "大模型",
       "大模型应用",
       "大语言模型",
+      "字节系",
       "竞品",
       "虚拟角色",
       "视频生成",
@@ -49,8 +50,8 @@
       "超级APP",
       "通用Agent"
     ],
-    "references": 36,
-    "source_article_count": 36,
+    "references": 37,
+    "source_article_count": 37,
     "source_articles": [
       {
         "article_id": "065",
@@ -287,6 +288,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "192",
+        "title": "AI创业者的癔症人传人",
+        "date": "2026-12-21",
+        "path": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+        "permalink": "/articles/192",
+        "markdown_link": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "175",
         "title": "百度再不做个人就别活了",
         "date": "2026-11-20",
@@ -378,7 +388,7 @@
       }
     ],
     "degree": 78,
-    "composite_weight": 0.6863
+    "composite_weight": 0.6881
   },
   "links": [
     {
@@ -1844,10 +1854,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发了豆包产品",
-      "weight": 13,
+      "weight": 14,
       "strength": 4,
-      "effective_weight": 65,
-      "article_count": 13,
+      "effective_weight": 70,
+      "article_count": 14,
       "evidence_articles": [
         "065",
         "084",
@@ -1861,9 +1871,20 @@
         "125",
         "155",
         "175",
-        "185"
+        "185",
+        "192"
       ],
       "evidences": [
+        {
+          "article_id": "192",
+          "title": "AI创业者的癔症人传人",
+          "permalink": "/articles/192",
+          "markdown_link": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+          "path": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+          "date": "2026-12-21",
+          "label": "豆包是字节跳动开发的AI产品",
+          "weight": 1
+        },
         {
           "article_id": "185",
           "title": "字节无神论",
@@ -2144,7 +2165,7 @@
       "target": "阿里巴巴",
       "score": 0.8383,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 10 篇文章；共享 6 个邻居",
+      "reason": "共同出现于 11 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
         "034",
         "065",

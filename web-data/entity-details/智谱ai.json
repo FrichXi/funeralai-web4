@@ -318,7 +318,7 @@
       }
     ],
     "degree": 70,
-    "composite_weight": 0.5687
+    "composite_weight": 0.5648
   },
   "links": [
     {
@@ -2061,9 +2061,9 @@
     {
       "source": "claude",
       "target": "智谱ai",
-      "score": 0.8817,
+      "score": 0.9317,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 10 篇文章；共享 6 个邻居",
+      "reason": "共同出现于 10 篇文章；共享 6 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "004",
         "009",
@@ -2076,9 +2076,9 @@
     {
       "source": "qwen",
       "target": "智谱ai",
-      "score": 0.7827,
+      "score": 0.8327,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 7 个邻居",
+      "reason": "共同出现于 9 篇文章；共享 7 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "026",
         "049",
@@ -2104,6 +2104,21 @@
       "status": "suggested"
     },
     {
+      "source": "chatgpt",
+      "target": "智谱ai",
+      "score": 0.6653,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "009",
+        "070",
+        "089",
+        "105",
+        "113"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "智谱ai",
       "target": "豆包",
       "score": 0.6632,
@@ -2115,21 +2130,6 @@
         "065",
         "070",
         "112"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "chatgpt",
-      "target": "智谱ai",
-      "score": 0.6153,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "009",
-        "070",
-        "089",
-        "105",
-        "113"
       ],
       "status": "suggested"
     }

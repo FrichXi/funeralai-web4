@@ -4,8 +4,8 @@
     "name": "字节跳动",
     "type": "company",
     "description": "中国互联网科技公司，开发了抖音、即梦等产品，文中探讨了其通过AI视频模型实现社交的布局。",
-    "mention_count": 283,
-    "article_count": 54,
+    "mention_count": 285,
+    "article_count": 55,
     "aliases": [
       "ByteDance",
       "大厂",
@@ -30,6 +30,7 @@
       "AI硬件",
       "AI社交",
       "AI视频生成",
+      "AI赛马",
       "Agent",
       "GUI路线",
       "LP",
@@ -62,8 +63,8 @@
       "语音模型",
       "闭源模型"
     ],
-    "references": 54,
-    "source_article_count": 54,
+    "references": 55,
+    "source_article_count": 55,
     "source_articles": [
       {
         "article_id": "040",
@@ -289,6 +290,15 @@
         "permalink": "/articles/078",
         "markdown_link": "articles/078_2026-04-07_骡子马_Flova和TapNow背对背拥抱.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "192",
+        "title": "AI创业者的癔症人传人",
+        "date": "2026-12-21",
+        "path": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+        "permalink": "/articles/192",
+        "markdown_link": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+        "mention_count": 2
       },
       {
         "article_id": "182",
@@ -1100,16 +1110,27 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "两家公司被对比谁是中国最伟大的AI公司",
-      "weight": 3,
+      "weight": 4,
       "strength": 3,
-      "effective_weight": 12,
-      "article_count": 3,
+      "effective_weight": 16,
+      "article_count": 4,
       "evidence_articles": [
         "065",
         "086",
-        "144"
+        "144",
+        "192"
       ],
       "evidences": [
+        {
+          "article_id": "192",
+          "title": "AI创业者的癔症人传人",
+          "permalink": "/articles/192",
+          "markdown_link": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+          "path": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+          "date": "2026-12-21",
+          "label": "文中提到字节、阿里等大厂内部都在搞AI赛马，存在竞争关系",
+          "weight": 1
+        },
         {
           "article_id": "144",
           "title": "客观评价字节阿里腾讯之Agent大战",
@@ -2322,10 +2343,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发了豆包产品",
-      "weight": 13,
+      "weight": 14,
       "strength": 4,
-      "effective_weight": 65,
-      "article_count": 13,
+      "effective_weight": 70,
+      "article_count": 14,
       "evidence_articles": [
         "065",
         "084",
@@ -2339,9 +2360,20 @@
         "125",
         "155",
         "175",
-        "185"
+        "185",
+        "192"
       ],
       "evidences": [
+        {
+          "article_id": "192",
+          "title": "AI创业者的癔症人传人",
+          "permalink": "/articles/192",
+          "markdown_link": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+          "path": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
+          "date": "2026-12-21",
+          "label": "豆包是字节跳动开发的AI产品",
+          "weight": 1
+        },
         {
           "article_id": "185",
           "title": "字节无神论",
@@ -3927,7 +3959,7 @@
       "target": "字节跳动",
       "score": 0.7085,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 10 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "017",
         "040",
