@@ -1,0 +1,97 @@
+{
+  "node": {
+    "id": "pixverse-7",
+    "name": "Pixverse 7",
+    "type": "product",
+    "description": "视频生成模型",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "视频模型"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 3,
+    "composite_weight": 0.0218
+  },
+  "links": [
+    {
+      "source": "pixverse-7",
+      "target": "seedance",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "属于同一批近Seedance水平的视频模型",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "属于同一批近Seedance水平的视频模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "seedance",
+      "target": "pixverse-7",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "属于同一批近Seedance水平的视频模型",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "libtv",
+      "target": "pixverse-7",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到“LibTV又全部首发接入”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“LibTV又全部首发接入”",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

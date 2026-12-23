@@ -4,8 +4,8 @@
     "name": "MAGI-2",
     "type": "product",
     "description": "Sand.ai发布的视频生成模型，主打低价和高性价比，支持音画同出",
-    "mention_count": 29,
-    "article_count": 3,
+    "mention_count": 31,
+    "article_count": 4,
     "aliases": [
       "Magi-2"
     ],
@@ -13,11 +13,12 @@
       "AI模型",
       "推理",
       "自回归",
+      "视频模型",
       "视频生成",
       "高性价比"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
       {
         "article_id": "179",
@@ -38,6 +39,15 @@
         "mention_count": 4
       },
       {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "190",
         "title": "阿里AI大运动",
         "date": "2026-12-17",
@@ -47,8 +57,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 12,
-    "composite_weight": 0.1321
+    "degree": 14,
+    "composite_weight": 0.1469
   },
   "links": [
     {
@@ -161,14 +171,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "同为视频模型，MAGI-2展示了推理生成能力",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "190"
+        "190",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到MAGI-2实测接近Seedance水平",
+          "weight": 1
+        },
         {
           "article_id": "190",
           "title": "阿里AI大运动",
@@ -247,6 +268,45 @@
       "evidences": []
     },
     {
+      "source": "magi-2",
+      "target": "seedance",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "同为视频模型，存在直接竞争关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "seedance",
+      "target": "magi-2",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "sand-ai",
       "target": "magi-2",
       "relation_type": "develops",
@@ -289,14 +349,25 @@
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "MAGI-2目前仅在LibTV上提供C端服务，存在依赖关系",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "179"
+        "179",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到LibTV接入MAGI-2",
+          "weight": 1
+        },
         {
           "article_id": "179",
           "title": "Sand ai进冕店",
@@ -310,5 +381,19 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "magi-2",
+      "target": "字节跳动",
+      "score": 0.4727,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "186",
+        "190",
+        "193"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

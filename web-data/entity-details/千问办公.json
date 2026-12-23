@@ -4,13 +4,14 @@
     "name": "千问办公",
     "type": "product",
     "description": "阿里巴巴推出的办公Agent产品，与Qoder存在内部竞争或整合关系",
-    "mention_count": 27,
-    "article_count": 7,
+    "mention_count": 28,
+    "article_count": 8,
     "aliases": [
       "通义千问"
     ],
     "tags": [
       "AI Agent",
+      "AI办公",
       "AI应用",
       "Agent",
       "Personal Agent",
@@ -19,8 +20,8 @@
       "办公工具",
       "国产AI"
     ],
-    "references": 7,
-    "source_article_count": 7,
+    "references": 8,
+    "source_article_count": 8,
     "source_articles": [
       {
         "article_id": "144",
@@ -39,6 +40,15 @@
         "permalink": "/articles/145",
         "markdown_link": "articles/145_2026-09-08_沐秋_主观评价字节阿里腾讯之Agent大战.md",
         "mention_count": 6
+      },
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 1
       },
       {
         "article_id": "190",
@@ -86,8 +96,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 15,
-    "composite_weight": 0.1418
+    "degree": 16,
+    "composite_weight": 0.1496
   },
   "links": [
     {
@@ -352,16 +362,27 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "千问办公是阿里旗下的办公产品",
-      "weight": 3,
+      "weight": 4,
       "strength": 4,
-      "effective_weight": 15,
-      "article_count": 3,
+      "effective_weight": 20,
+      "article_count": 4,
       "evidence_articles": [
         "129",
         "144",
-        "145"
+        "145",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "千问办公是阿里的产品",
+          "weight": 1
+        },
         {
           "article_id": "145",
           "title": "主观评价字节阿里腾讯之Agent大战",
@@ -390,6 +411,32 @@
           "path": "articles/129_2026-08-05_葬爱咸鱼_Qwen 3.8升级纯血力工模型.md",
           "date": "2026-08-05",
           "label": "千问办公是阿里旗下的办公产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "seedance",
+      "target": "千问办公",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到“在千问办公里用Seedance 2.6”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“在千问办公里用Seedance 2.6”",
           "weight": 1
         }
       ]
@@ -447,5 +494,20 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "千问办公",
+      "target": "字节跳动",
+      "score": 0.4921,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "144",
+        "145",
+        "190",
+        "193"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

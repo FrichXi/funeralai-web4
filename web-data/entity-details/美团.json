@@ -4,8 +4,8 @@
     "name": "美团",
     "type": "company",
     "description": "LongCat模型的所属公司，被评价为拥有国内充足资源但模型实力与资源不匹配",
-    "mention_count": 67,
-    "article_count": 11,
+    "mention_count": 71,
+    "article_count": 12,
     "aliases": [
       "Meituan",
       "团子",
@@ -17,6 +17,7 @@
       "AI评测",
       "互联网公司",
       "互联网大厂",
+      "互联网巨头",
       "互联网平台",
       "匿名打榜",
       "团购",
@@ -30,8 +31,8 @@
       "生活方式Agent",
       "算力国产化"
     ],
-    "references": 11,
-    "source_article_count": 11,
+    "references": 12,
+    "source_article_count": 12,
     "source_articles": [
       {
         "article_id": "128",
@@ -59,6 +60,15 @@
         "permalink": "/articles/159",
         "markdown_link": "articles/159_2026-10-21_沐秋_阶跃手机是投降派.md",
         "mention_count": 13
+      },
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 4
       },
       {
         "article_id": "140",
@@ -134,7 +144,7 @@
       }
     ],
     "degree": 18,
-    "composite_weight": 0.2237
+    "composite_weight": 0.2296
   },
   "links": [
     {
@@ -477,15 +487,26 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "王兴作为创始人带领美团在百团大战中胜出。",
-      "weight": 2,
+      "weight": 3,
       "strength": 5,
-      "effective_weight": 12,
-      "article_count": 2,
+      "effective_weight": 18,
+      "article_count": 3,
       "evidence_articles": [
         "018",
-        "155"
+        "155",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "常识及文中语境确认王兴为美团创始人",
+          "weight": 1
+        },
         {
           "article_id": "155",
           "title": "Personal agent把用户当傻子",
@@ -591,7 +612,7 @@
     {
       "source": "kimi",
       "target": "美团",
-      "score": 0.7159,
+      "score": 0.7168,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -606,7 +627,7 @@
     {
       "source": "美团",
       "target": "阶跃星辰",
-      "score": 0.5895,
+      "score": 0.5898,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -621,9 +642,9 @@
     {
       "source": "字节跳动",
       "target": "美团",
-      "score": 0.5647,
+      "score": 0.565,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "018",
         "040",
@@ -636,7 +657,7 @@
     {
       "source": "deepseek",
       "target": "美团",
-      "score": 0.5485,
+      "score": 0.5497,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 2 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -648,7 +669,7 @@
     {
       "source": "美团",
       "target": "豆包",
-      "score": 0.5202,
+      "score": 0.5211,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 2 个邻居",
       "evidence_article_ids": [

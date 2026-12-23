@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Content update through 193: 192 articles; latest: 冕神的百团大战.
+
 - Content update through 192: 191 articles; latest: AI创业者的癔症人传人.
 
 - 更新任务启动后再准备隔离目录，提前读回 iCloud 中的 Git 对象、文章和待发布的测评文件。Substack 归档首屏遇到 HTTP 400 时改用默认参数，首屏为空时报告失败。

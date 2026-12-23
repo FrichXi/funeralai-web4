@@ -4,15 +4,16 @@
     "name": "HappyWan",
     "type": "product",
     "description": "阿里ATH事业群推出的视频生成模型，由HappyHorse和Wan团队合并研发",
-    "mention_count": 25,
-    "article_count": 2,
+    "mention_count": 33,
+    "article_count": 3,
     "aliases": [],
     "tags": [
       "AI模型",
+      "视频模型",
       "视频生成"
     ],
-    "references": 2,
-    "source_article_count": 2,
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
       {
         "article_id": "186",
@@ -24,6 +25,15 @@
         "mention_count": 23
       },
       {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 8
+      },
+      {
         "article_id": "190",
         "title": "阿里AI大运动",
         "date": "2026-12-17",
@@ -33,8 +43,8 @@
         "mention_count": 2
       }
     ],
-    "degree": 8,
-    "composite_weight": 0.1016
+    "degree": 15,
+    "composite_weight": 0.1548
   },
   "links": [
     {
@@ -59,6 +69,32 @@
           "path": "articles/186_2026-12-10_骡子马_Happy和Wan活了一下.md",
           "date": "2026-12-10",
           "label": "对比测试显示HappyWan的语音融入度比MAGI-2更好",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "happywan",
+      "target": "seedance",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到HappyWan接近Seedance水平",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到HappyWan接近Seedance水平",
           "weight": 1
         }
       ]
@@ -95,6 +131,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "对比测试显示HappyWan的语音融入度比MAGI-2更好",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "happywan",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到HappyWan接近Seedance水平",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -142,11 +191,50 @@
       ]
     },
     {
+      "source": "happywan",
+      "target": "seedance",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "同为视频模型，存在直接竞争关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "qwen",
       "target": "happywan",
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "阿里内部争夺AI大一统主导权",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "happywan",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -192,6 +280,84 @@
       ]
     },
     {
+      "source": "happywan",
+      "target": "libtv",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到LibTV接入HappyWan",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到LibTV接入HappyWan",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "happywan",
+      "target": "即梦",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到“字节即梦...转手自己也接入了HappyWan”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“字节即梦...转手自己也接入了HappyWan”",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "happywan",
+      "target": "豆包工作",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "通过即梦间接使用HappyWan",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "通过即梦间接使用HappyWan",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "沐秋",
       "target": "happywan",
       "relation_type": "praises",
@@ -218,5 +384,19 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "happywan",
+      "target": "字节跳动",
+      "score": 0.6423,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 6 个邻居",
+      "evidence_article_ids": [
+        "186",
+        "190",
+        "193"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

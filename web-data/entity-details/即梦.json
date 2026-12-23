@@ -4,8 +4,8 @@
     "name": "即梦",
     "type": "product",
     "description": "字节旗下的AI创作应用，内置了AI形象定制和视频合拍功能。",
-    "mention_count": 104,
-    "article_count": 16,
+    "mention_count": 110,
+    "article_count": 17,
     "aliases": [
       "Jimeng"
     ],
@@ -26,8 +26,8 @@
       "视频生成",
       "音色模拟"
     ],
-    "references": 16,
-    "source_article_count": 16,
+    "references": 17,
+    "source_article_count": 17,
     "source_articles": [
       {
         "article_id": "170",
@@ -64,6 +64,15 @@
         "permalink": "/articles/104",
         "markdown_link": "articles/104_2026-06-15_骡子马_生数鉴定为鸭腿吃多了.md",
         "mention_count": 7
+      },
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 6
       },
       {
         "article_id": "132",
@@ -174,8 +183,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 25,
-    "composite_weight": 0.3143
+    "degree": 28,
+    "composite_weight": 0.3366
   },
   "links": [
     {
@@ -351,19 +360,30 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中对比两者接入Seedance模型的速度与价格，存在直接业务竞争",
-      "weight": 6,
+      "weight": 7,
       "strength": 3,
-      "effective_weight": 24,
-      "article_count": 6,
+      "effective_weight": 28,
+      "article_count": 7,
       "evidence_articles": [
         "119",
         "151",
         "165",
         "168",
         "170",
-        "181"
+        "181",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“顶多算LibTV和即梦美苏争霸”",
+          "weight": 1
+        },
         {
           "article_id": "181",
           "title": "即梦张楠卸任，最伤心的是LibTV",
@@ -614,10 +634,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发并运营了即梦应用。",
-      "weight": 9,
+      "weight": 10,
       "strength": 4,
-      "effective_weight": 45,
-      "article_count": 9,
+      "effective_weight": 50,
+      "article_count": 10,
       "evidence_articles": [
         "062",
         "078",
@@ -627,9 +647,20 @@
         "132",
         "168",
         "181",
-        "186"
+        "186",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "即梦是字节跳动的AI创作平台",
+          "weight": 1
+        },
         {
           "article_id": "186",
           "title": "Happy和Wan活了一下",
@@ -749,6 +780,58 @@
       ]
     },
     {
+      "source": "happywan",
+      "target": "即梦",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到“字节即梦...转手自己也接入了HappyWan”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“字节即梦...转手自己也接入了HappyWan”",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "kling-4-5-preview",
+      "target": "即梦",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到“字节即梦...转手自己也接入了...Kling 4.5 Preview”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“字节即梦...转手自己也接入了...Kling 4.5 Preview”",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "seedance",
       "target": "即梦",
       "relation_type": "integrates_with",
@@ -803,6 +886,32 @@
           "path": "articles/062_2026-02-10_骡子马_Seedance 2.0让字节元神启动.md",
           "date": "2026-02-10",
           "label": "即梦应用底层接入了Seedance模型来提供视频和图片复刻能力。",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "即梦",
+      "target": "豆包工作",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到“在豆包工作里调即梦来用”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“在豆包工作里调即梦来用”",
           "weight": 1
         }
       ]
@@ -927,7 +1036,7 @@
     {
       "source": "剪映",
       "target": "即梦",
-      "score": 0.781,
+      "score": 0.7784,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -942,7 +1051,7 @@
     {
       "source": "即梦",
       "target": "抖音",
-      "score": 0.7124,
+      "score": 0.7097,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -957,9 +1066,9 @@
     {
       "source": "oiioii",
       "target": "即梦",
-      "score": 0.6394,
+      "score": 0.6388,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "078",
@@ -972,7 +1081,7 @@
     {
       "source": "即梦",
       "target": "小云雀",
-      "score": 0.6169,
+      "score": 0.6138,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -985,15 +1094,16 @@
       "status": "suggested"
     },
     {
-      "source": "sora",
+      "source": "flova",
       "target": "即梦",
-      "score": 0.5301,
+      "score": 0.5553,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "062",
-        "063",
-        "104"
+        "078",
+        "119",
+        "165",
+        "193"
       ],
       "status": "suggested"
     }

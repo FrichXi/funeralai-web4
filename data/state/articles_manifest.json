@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T05:58:47Z",
+  "updatedAt": "2026-12-23T06:05:19Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -3841,6 +3841,26 @@
       "artifact_path": "data/extracted/192.json",
       "raw_path": "data/gemini_raw/192.json",
       "extracted_at": "2026-12-22T05:58:47Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "193": {
+      "article_id": "193",
+      "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+      "title": "冕神的百团大战",
+      "date": "2026-12-23",
+      "author": "沐秋",
+      "content_hash": "86bfa3414939c5a20918048a5b35c532bda7e6e2a25c3c18f7d89a7dd6ed7179",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/193.json",
+      "raw_path": "data/gemini_raw/193.json",
+      "extracted_at": "2026-12-23T06:05:19Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",

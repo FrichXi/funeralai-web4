@@ -4,16 +4,16 @@
     "name": "谭待",
     "type": "person",
     "description": "火山引擎相关负责人，负责Seedance模型销售与结算",
-    "mention_count": 5,
-    "article_count": 4,
+    "mention_count": 6,
+    "article_count": 5,
     "aliases": [],
     "tags": [
       "云计算",
       "火山引擎",
       "高管"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
       {
         "article_id": "181",
@@ -23,6 +23,15 @@
         "permalink": "/articles/181",
         "markdown_link": "articles/181_2026-12-02_葬爱咸鱼_即梦张楠卸任，最伤心的是LibTV.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 1
       },
       {
         "article_id": "190",
@@ -53,7 +62,7 @@
       }
     ],
     "degree": 2,
-    "composite_weight": 0.0378
+    "composite_weight": 0.0433
   },
   "links": [
     {
@@ -62,15 +71,26 @@
       "relation_type": "works_at",
       "type": "works_at",
       "label": "谭待负责云计算（创造力服务平台）",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "185",
-        "190"
+        "190",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提及“你们还把谭待放在眼里吗”，暗示其为字节关键负责人",
+          "weight": 1
+        },
         {
           "article_id": "190",
           "title": "阿里AI大运动",
@@ -131,5 +151,20 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "seedance",
+      "target": "谭待",
+      "score": 0.4636,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "165",
+        "181",
+        "190",
+        "193"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

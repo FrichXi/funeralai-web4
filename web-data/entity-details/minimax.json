@@ -4,8 +4,8 @@
     "name": "MiniMax",
     "type": "company",
     "description": "国内头部大模型公司，开发了M3模型、海螺视频模型及Talkie/星野等C端产品",
-    "mention_count": 340,
-    "article_count": 43,
+    "mention_count": 343,
+    "article_count": 44,
     "aliases": [
       "MinMax",
       "Minimax",
@@ -49,8 +49,8 @@
       "视频生成",
       "视频生成模型"
     ],
-    "references": 43,
-    "source_article_count": 43,
+    "references": 44,
+    "source_article_count": 44,
     "source_articles": [
       {
         "article_id": "117",
@@ -231,6 +231,15 @@
         "permalink": "/articles/012",
         "markdown_link": "articles/012_2025-07-25_葬爱咸鱼_CrePal成为首个胖猫视频Agent.md",
         "mention_count": 4
+      },
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 3
       },
       {
         "article_id": "162",
@@ -440,8 +449,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 67,
-    "composite_weight": 0.7673
+    "degree": 68,
+    "composite_weight": 0.76
   },
   "links": [
     {
@@ -1809,6 +1818,32 @@
     },
     {
       "source": "minimax",
+      "target": "minimax-design",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "文中提到“Minimax有Minimax Design”",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“Minimax有Minimax Design”",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "minimax",
       "target": "minimax-h3",
       "relation_type": "develops",
       "type": "develops",
@@ -2392,7 +2427,7 @@
     {
       "source": "minimax",
       "target": "豆包",
-      "score": 0.7664,
+      "score": 0.7675,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -2407,9 +2442,9 @@
     {
       "source": "minimax",
       "target": "seedance",
-      "score": 0.706,
+      "score": 0.7071,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 8 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "099",
         "116",
@@ -2422,7 +2457,7 @@
     {
       "source": "claude",
       "target": "minimax",
-      "score": 0.669,
+      "score": 0.6699,
       "suggested_relation_type": "related",
       "reason": "共同出现于 12 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2437,7 +2472,7 @@
     {
       "source": "minimax",
       "target": "沐秋",
-      "score": 0.6437,
+      "score": 0.6448,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2449,16 +2484,17 @@
       "status": "suggested"
     },
     {
-      "source": "minimax",
-      "target": "tripo",
-      "score": 0.6252,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "source": "libtv",
+      "target": "minimax",
+      "score": 0.6249,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 12 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
-        "100",
-        "152",
-        "163",
-        "164"
+        "099",
+        "109",
+        "116",
+        "117",
+        "119"
       ],
       "status": "suggested"
     }

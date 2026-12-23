@@ -126,12 +126,13 @@
     },
     {
       "id": "sand-ai",
-      "name": "Sand.ai",
+      "name": "Sand AI",
       "type": "company",
       "description": "AI视频模型公司，由曹越创立，开发了Magi系列和Gaga-1模型",
       "mention_count": 4,
       "aliases": [
-        "Sand ai"
+        "Sand ai",
+        "Sand.ai"
       ],
       "tags": [
         "自回归",
@@ -205,7 +206,7 @@
       "source_id": "minimax",
       "target_id": "sand-ai",
       "source": "MiniMax",
-      "target": "Sand.ai",
+      "target": "Sand AI",
       "relation_type": "competes_with",
       "label": "两家公司均为AI视频生成领域的竞争者，且均提及开源计划",
       "weight": 1
@@ -222,7 +223,7 @@
     {
       "source_id": "sand-ai",
       "target_id": "magi-2",
-      "source": "Sand.ai",
+      "source": "Sand AI",
       "target": "MAGI-2",
       "relation_type": "develops",
       "label": "Sand.ai开发并发布了MAGI-2模型",
@@ -232,7 +233,7 @@
       "source_id": "曹越",
       "target_id": "sand-ai",
       "source": "曹越",
-      "target": "Sand.ai",
+      "target": "Sand AI",
       "relation_type": "founder_of",
       "label": "文中明确提到“曹越的Sand.ai”，确认创始关系",
       "weight": 1

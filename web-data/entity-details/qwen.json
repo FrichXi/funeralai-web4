@@ -327,7 +327,7 @@
       }
     ],
     "degree": 63,
-    "composite_weight": 0.5773
+    "composite_weight": 0.561
   },
   "links": [
     {
@@ -1756,9 +1756,9 @@
     {
       "source": "qwen",
       "target": "智谱ai",
-      "score": 0.8327,
+      "score": 0.7839,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 7 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 9 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
         "026",
         "049",
@@ -1771,9 +1771,9 @@
     {
       "source": "codex",
       "target": "qwen",
-      "score": 0.7722,
+      "score": 0.7232,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 7 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "027",
         "029",
@@ -1786,7 +1786,7 @@
     {
       "source": "qwen",
       "target": "阶跃星辰",
-      "score": 0.6744,
+      "score": 0.6751,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -1801,7 +1801,7 @@
     {
       "source": "qwen",
       "target": "字节跳动",
-      "score": 0.6701,
+      "score": 0.6707,
       "suggested_relation_type": "related",
       "reason": "共同出现于 8 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -1814,17 +1814,17 @@
       "status": "suggested"
     },
     {
-      "source": "anthropic",
+      "source": "manus",
       "target": "qwen",
-      "score": 0.647,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "score": 0.6406,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 6 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
+        "019",
+        "049",
+        "055",
         "060",
-        "066",
-        "099",
-        "103",
-        "105"
+        "076"
       ],
       "status": "suggested"
     }

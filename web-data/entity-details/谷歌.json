@@ -129,7 +129,7 @@
       }
     ],
     "degree": 18,
-    "composite_weight": 0.1273
+    "composite_weight": 0.1242
   },
   "links": [
     {
@@ -525,9 +525,9 @@
     {
       "source": "claude",
       "target": "谷歌",
-      "score": 0.5836,
+      "score": 0.6353,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "060",
         "071"
@@ -537,7 +537,7 @@
     {
       "source": "谷歌",
       "target": "豆包",
-      "score": 0.5345,
+      "score": 0.5353,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -551,7 +551,7 @@
     {
       "source": "字节跳动",
       "target": "谷歌",
-      "score": 0.4865,
+      "score": 0.4871,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -565,11 +565,23 @@
     {
       "source": "qwen",
       "target": "谷歌",
-      "score": 0.4556,
+      "score": 0.4566,
       "suggested_relation_type": "related",
       "reason": "共同出现于 2 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "051",
+        "060"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "cherry-studio",
+      "target": "谷歌",
+      "score": 0.4548,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "021",
         "060"
       ],
       "status": "suggested"

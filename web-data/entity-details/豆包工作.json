@@ -4,14 +4,15 @@
     "name": "豆包工作",
     "type": "product",
     "description": "字节跳动旗下的AI办公助手，文中作为自动化测试工具提及",
-    "mention_count": 29,
-    "article_count": 4,
+    "mention_count": 30,
+    "article_count": 5,
     "aliases": [
       "豆包",
       "豆姐"
     ],
     "tags": [
       "AI Agent",
+      "AI办公",
       "Agent",
       "Personal Agent",
       "办公",
@@ -20,8 +21,8 @@
       "国产AI",
       "闭源"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
       {
         "article_id": "144",
@@ -42,6 +43,15 @@
         "mention_count": 5
       },
       {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "174",
         "title": "Personal Agent是我的赛博爹",
         "date": "2026-11-19",
@@ -60,8 +70,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 14,
-    "composite_weight": 0.1287
+    "degree": 16,
+    "composite_weight": 0.1419
   },
   "links": [
     {
@@ -315,15 +325,26 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发并主推豆包工作作为办公Agent入口",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "144",
-        "145"
+        "145",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "豆包工作是字节旗下的办公产品",
+          "weight": 1
+        },
         {
           "article_id": "145",
           "title": "主观评价字节阿里腾讯之Agent大战",
@@ -342,6 +363,58 @@
           "path": "articles/144_2026-09-06_葬爱咸鱼_客观评价字节阿里腾讯之Agent大战.md",
           "date": "2026-09-06",
           "label": "字节跳动开发并主推豆包工作作为办公Agent入口",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "happywan",
+      "target": "豆包工作",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "通过即梦间接使用HappyWan",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "通过即梦间接使用HappyWan",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "即梦",
+      "target": "豆包工作",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到“在豆包工作里调即梦来用”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“在豆包工作里调即梦来用”",
           "weight": 1
         }
       ]
@@ -373,5 +446,19 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "豆包工作",
+      "target": "阿里巴巴",
+      "score": 0.4862,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "144",
+        "145",
+        "193"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

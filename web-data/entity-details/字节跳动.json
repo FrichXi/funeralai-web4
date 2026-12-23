@@ -4,8 +4,8 @@
     "name": "字节跳动",
     "type": "company",
     "description": "中国互联网科技公司，开发了抖音、即梦等产品，文中探讨了其通过AI视频模型实现社交的布局。",
-    "mention_count": 285,
-    "article_count": 55,
+    "mention_count": 292,
+    "article_count": 56,
     "aliases": [
       "ByteDance",
       "大厂",
@@ -59,12 +59,13 @@
       "科技巨头",
       "组织调整",
       "视频大模型",
+      "视频模型",
       "视频生成",
       "语音模型",
       "闭源模型"
     ],
-    "references": 55,
-    "source_article_count": 55,
+    "references": 56,
+    "source_article_count": 56,
     "source_articles": [
       {
         "article_id": "040",
@@ -173,6 +174,15 @@
         "permalink": "/articles/017",
         "markdown_link": "articles/017_2025-08-29_葬爱咸鱼_字节用扣子证明，Agent只能被计划.md",
         "mention_count": 9
+      },
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 7
       },
       {
         "article_id": "146",
@@ -562,8 +572,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 96,
-    "composite_weight": 0.9948
+    "degree": 99,
+    "composite_weight": 1.0
   },
   "links": [
     {
@@ -1229,6 +1239,32 @@
       "evidences": []
     },
     {
+      "source": "冕神",
+      "target": "字节跳动",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "批评字节在Seedance 3.0未出时就接入对家，不忠诚",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "批评字节在Seedance 3.0未出时就接入对家，不忠诚",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "字节跳动",
       "target": "田柯宇",
       "relation_type": "criticizes",
@@ -1426,10 +1462,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动研发了Seedance视频生成大模型。",
-      "weight": 9,
+      "weight": 10,
       "strength": 4,
-      "effective_weight": 45,
-      "article_count": 9,
+      "effective_weight": 50,
+      "article_count": 10,
       "evidence_articles": [
         "062",
         "063",
@@ -1439,9 +1475,20 @@
         "132",
         "156",
         "163",
-        "190"
+        "190",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "Seedance是字节跳动（火山引擎）的视频模型",
+          "weight": 1
+        },
         {
           "article_id": "190",
           "title": "阿里AI大运动",
@@ -1843,10 +1890,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发并运营了即梦应用。",
-      "weight": 9,
+      "weight": 10,
       "strength": 4,
-      "effective_weight": 45,
-      "article_count": 9,
+      "effective_weight": 50,
+      "article_count": 10,
       "evidence_articles": [
         "062",
         "078",
@@ -1856,9 +1903,20 @@
         "132",
         "168",
         "181",
-        "186"
+        "186",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "即梦是字节跳动的AI创作平台",
+          "weight": 1
+        },
         {
           "article_id": "186",
           "title": "Happy和Wan活了一下",
@@ -2512,15 +2570,26 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动开发并主推豆包工作作为办公Agent入口",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "144",
-        "145"
+        "145",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "豆包工作是字节旗下的办公产品",
+          "weight": 1
+        },
         {
           "article_id": "145",
           "title": "主观评价字节阿里腾讯之Agent大战",
@@ -2794,6 +2863,32 @@
           "path": "articles/106_2026-06-18_沐秋_我来给LibTV道喜了.md",
           "date": "2026-06-18",
           "label": "LibTV与字节跳动组成了一个完美的生态闭环合作关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "字节跳动",
+      "target": "阿里巴巴",
+      "relation_type": "partners_with",
+      "type": "partners_with",
+      "label": "文中戏称视频模型让字节、阿里世纪和解，指互相接入对方模型",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中戏称视频模型让字节、阿里世纪和解，指互相接入对方模型",
           "weight": 1
         }
       ]
@@ -3474,6 +3569,32 @@
       ]
     },
     {
+      "source": "楠姐",
+      "target": "字节跳动",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "文中提及“楠姐走了你们就乱来”，暗示其曾任字节要职",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提及“楠姐走了你们就乱来”，暗示其曾任字节要职",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "洪定坤",
       "target": "字节跳动",
       "relation_type": "works_at",
@@ -3661,15 +3782,26 @@
       "relation_type": "works_at",
       "type": "works_at",
       "label": "谭待负责云计算（创造力服务平台）",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "185",
-        "190"
+        "190",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提及“你们还把谭待放在眼里吗”，暗示其为字节关键负责人",
+          "weight": 1
+        },
         {
           "article_id": "190",
           "title": "阿里AI大运动",
@@ -3897,9 +4029,9 @@
     {
       "source": "flova",
       "target": "字节跳动",
-      "score": 0.9519,
+      "score": 0.9504,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 7 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 6 篇文章；共享 7 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "052",
         "065",
@@ -3912,7 +4044,7 @@
     {
       "source": "manus",
       "target": "字节跳动",
-      "score": 0.8142,
+      "score": 0.8157,
       "suggested_relation_type": "related",
       "reason": "共同出现于 10 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
@@ -3927,7 +4059,7 @@
     {
       "source": "kimi",
       "target": "字节跳动",
-      "score": 0.7972,
+      "score": 0.7984,
       "suggested_relation_type": "related",
       "reason": "共同出现于 11 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -3942,9 +4074,9 @@
     {
       "source": "oiioii",
       "target": "字节跳动",
-      "score": 0.7313,
+      "score": 0.7311,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 8 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "046",
         "052",
@@ -3957,7 +4089,7 @@
     {
       "source": "claude",
       "target": "字节跳动",
-      "score": 0.7085,
+      "score": 0.7096,
       "suggested_relation_type": "related",
       "reason": "共同出现于 10 篇文章；共享 5 个邻居",
       "evidence_article_ids": [

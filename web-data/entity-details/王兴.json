@@ -4,20 +4,31 @@
     "name": "王兴",
     "type": "person",
     "description": "美团创始人（文中称小兴），被建议炒作美团小美作为Personal agent",
-    "mention_count": 3,
-    "article_count": 3,
+    "mention_count": 5,
+    "article_count": 4,
     "aliases": [
       "小兴"
     ],
     "tags": [
+      "企业家",
       "战略",
+      "比喻对象",
       "美团CEO",
       "老板视角",
       "行业标杆"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 2
+      },
       {
         "article_id": "155",
         "title": "Personal agent把用户当傻子",
@@ -46,10 +57,36 @@
         "mention_count": 1
       }
     ],
-    "degree": 3,
-    "composite_weight": 0.0228
+    "degree": 5,
+    "composite_weight": 0.0411
   },
   "links": [
+    {
+      "source": "冕神",
+      "target": "王兴",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中明确表述“我现在越看冕神越像王兴了”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中明确表述“我现在越看冕神越像王兴了”",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "张一鸣",
       "target": "王兴",
@@ -78,6 +115,19 @@
     },
     {
       "source": "王兴",
+      "target": "冕神",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中明确表述“我现在越看冕神越像王兴了”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "王兴",
       "target": "张一鸣",
       "relation_type": "compares_to",
       "type": "compares_to",
@@ -95,15 +145,26 @@
       "relation_type": "founder_of",
       "type": "founder_of",
       "label": "王兴作为创始人带领美团在百团大战中胜出。",
-      "weight": 2,
+      "weight": 3,
       "strength": 5,
-      "effective_weight": 12,
-      "article_count": 2,
+      "effective_weight": 18,
+      "article_count": 3,
       "evidence_articles": [
         "018",
-        "155"
+        "155",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "常识及文中语境确认王兴为美团创始人",
+          "weight": 1
+        },
         {
           "article_id": "155",
           "title": "Personal agent把用户当傻子",
@@ -127,5 +188,20 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "字节跳动",
+      "target": "王兴",
+      "score": 0.4917,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 2 个邻居",
+      "evidence_article_ids": [
+        "017",
+        "018",
+        "155",
+        "193"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

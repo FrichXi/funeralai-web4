@@ -4,8 +4,8 @@
     "name": "Flova",
     "type": "product",
     "description": "集成了多模态大模型能力的AI视频生成工具，被作者比喻为“AI剪映宝宝”",
-    "mention_count": 53,
-    "article_count": 6,
+    "mention_count": 55,
+    "article_count": 7,
     "aliases": [
       "AI剪映宝宝"
     ],
@@ -18,8 +18,8 @@
       "视频Agent",
       "视频agent"
     ],
-    "references": 6,
-    "source_article_count": 6,
+    "references": 7,
+    "source_article_count": 7,
     "source_articles": [
       {
         "article_id": "052",
@@ -47,6 +47,15 @@
         "permalink": "/articles/119",
         "markdown_link": "articles/119_2026-07-14_沐秋_视频Agent进入大致敬时代.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 2
       },
       {
         "article_id": "165",
@@ -77,7 +86,7 @@
       }
     ],
     "degree": 26,
-    "composite_weight": 0.1807
+    "composite_weight": 0.185
   },
   "links": [
     {
@@ -201,14 +210,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "LibTV与Flova在视频Agent领域存在价格竞争关系",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "165"
+        "165",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "同为视频Agent渠道，存在竞争",
+          "weight": 1
+        },
         {
           "article_id": "165",
           "title": "偷LibTV算力被判三年",
@@ -679,9 +699,9 @@
     {
       "source": "flova",
       "target": "字节跳动",
-      "score": 0.9519,
+      "score": 0.9504,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 7 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 6 篇文章；共享 7 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "052",
         "065",
@@ -694,34 +714,26 @@
     {
       "source": "flova",
       "target": "即梦",
-      "score": 0.4882,
+      "score": 0.5553,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "078",
         "119",
-        "165"
+        "165",
+        "193"
       ],
       "status": "suggested"
     },
     {
       "source": "flova",
       "target": "lovart",
-      "score": 0.4707,
+      "score": 0.4705,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 1 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "165"
       ],
-      "status": "suggested"
-    },
-    {
-      "source": "crepal",
-      "target": "flova",
-      "score": 0.4704,
-      "suggested_relation_type": "compares_to",
-      "reason": "共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [],
       "status": "suggested"
     }
   ]

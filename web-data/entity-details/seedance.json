@@ -4,8 +4,8 @@
     "name": "Seedance",
     "type": "product",
     "description": "字节跳动旗下的视频生成模型，文中作为Video Rebirth的竞品提及",
-    "mention_count": 142,
-    "article_count": 18,
+    "mention_count": 158,
+    "article_count": 19,
     "aliases": [
       "Seedance 2.0",
       "Seedance 2.5",
@@ -30,8 +30,8 @@
       "视频生成",
       "视频生成模型"
     ],
-    "references": 18,
-    "source_article_count": 18,
+    "references": 19,
+    "source_article_count": 19,
     "source_articles": [
       {
         "article_id": "132",
@@ -59,6 +59,15 @@
         "permalink": "/articles/063",
         "markdown_link": "articles/063_2026-02-12_骡子马_剪映炒Seedance 2.0，炒出一种推背感.md",
         "mention_count": 23
+      },
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 16
       },
       {
         "article_id": "065",
@@ -196,8 +205,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 40,
-    "composite_weight": 0.3826
+    "degree": 54,
+    "composite_weight": 0.4799
   },
   "links": [
     {
@@ -227,6 +236,32 @@
       ]
     },
     {
+      "source": "happywan",
+      "target": "seedance",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到HappyWan接近Seedance水平",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到HappyWan接近Seedance水平",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "kling",
       "target": "seedance",
       "relation_type": "compares_to",
@@ -248,6 +283,32 @@
           "path": "articles/132_2026-08-12_骡子马_Seedance 2.5自绝于网民.md",
           "date": "2026-08-12",
           "label": "文章对比了Seedance 2.5与Kling 3.0 Omini的视频生成成本",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "kling-4-5-preview",
+      "target": "seedance",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "属于同一批近Seedance水平的视频模型",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "属于同一批近Seedance水平的视频模型",
           "weight": 1
         }
       ]
@@ -284,14 +345,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "同为视频模型，MAGI-2展示了推理生成能力",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "190"
+        "190",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到MAGI-2实测接近Seedance水平",
+          "weight": 1
+        },
         {
           "article_id": "190",
           "title": "阿里AI大运动",
@@ -357,6 +429,32 @@
       ]
     },
     {
+      "source": "pixverse-7",
+      "target": "seedance",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "属于同一批近Seedance水平的视频模型",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "属于同一批近Seedance水平的视频模型",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "pr",
       "target": "seedance",
       "relation_type": "compares_to",
@@ -397,10 +495,36 @@
     },
     {
       "source": "seedance",
+      "target": "happywan",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中提到HappyWan接近Seedance水平",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
       "target": "kling",
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章对比了Seedance 2.5与Kling 3.0 Omini的视频生成成本",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "kling-4-5-preview",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "属于同一批近Seedance水平的视频模型",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -453,6 +577,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章详细对比了Seedance 2.5与MiniMax H3在价格、提示词遵循度及适用人群上的差异",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "pixverse-7",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "属于同一批近Seedance水平的视频模型",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -563,6 +700,58 @@
       "evidences": []
     },
     {
+      "source": "happywan",
+      "target": "seedance",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "同为视频模型，存在直接竞争关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "kling-4-5-preview",
+      "target": "seedance",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "同为视频模型，存在直接竞争关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "libtv",
       "target": "seedance",
       "relation_type": "competes_with",
@@ -584,6 +773,32 @@
           "path": "articles/132_2026-08-12_骡子马_Seedance 2.5自绝于网民.md",
           "date": "2026-08-12",
           "label": "LibTV在超长视频生成和支付灵活性上与Seedance形成竞争/对标关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "magi-2",
+      "target": "seedance",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "同为视频模型，存在直接竞争关系",
           "weight": 1
         }
       ]
@@ -616,10 +831,49 @@
     },
     {
       "source": "seedance",
+      "target": "happywan",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "kling-4-5-preview",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
       "target": "libtv",
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "LibTV在超长视频生成和支付灵活性上与Seedance形成竞争/对标关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "magi-2",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同为视频模型，存在直接竞争关系",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -789,10 +1043,10 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "字节跳动研发了Seedance视频生成大模型。",
-      "weight": 9,
+      "weight": 10,
       "strength": 4,
-      "effective_weight": 45,
-      "article_count": 9,
+      "effective_weight": 50,
+      "article_count": 10,
       "evidence_articles": [
         "062",
         "063",
@@ -802,9 +1056,20 @@
         "132",
         "156",
         "163",
-        "190"
+        "190",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "Seedance是字节跳动（火山引擎）的视频模型",
+          "weight": 1
+        },
         {
           "article_id": "190",
           "title": "阿里AI大运动",
@@ -955,18 +1220,29 @@
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "Libtv接入了Seedance大模型",
-      "weight": 5,
+      "weight": 6,
       "strength": 2,
-      "effective_weight": 15,
-      "article_count": 5,
+      "effective_weight": 18,
+      "article_count": 6,
       "evidence_articles": [
         "078",
         "099",
         "106",
         "136",
-        "165"
+        "165",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中讨论LibTV接入Seedance及其独家权问题",
+          "weight": 1
+        },
         {
           "article_id": "165",
           "title": "偷LibTV算力被判三年",
@@ -1084,6 +1360,32 @@
     },
     {
       "source": "seedance",
+      "target": "千问办公",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到“在千问办公里用Seedance 2.6”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“在千问办公里用Seedance 2.6”",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "seedance",
       "target": "即梦",
       "relation_type": "integrates_with",
       "type": "integrates_with",
@@ -1194,6 +1496,32 @@
       ]
     },
     {
+      "source": "冕神",
+      "target": "seedance",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "虽然文中有调侃，但整体承认Seedance的行业地位并作为核心集成对象",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "虽然文中有调侃，但整体承认Seedance的行业地位并作为核心集成对象",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "马斯克",
       "target": "seedance",
       "relation_type": "praises",
@@ -1250,7 +1578,7 @@
     {
       "source": "seedance",
       "target": "陈冕",
-      "score": 0.7401,
+      "score": 0.7357,
       "suggested_relation_type": "related",
       "reason": "共同出现于 9 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1265,9 +1593,9 @@
     {
       "source": "minimax",
       "target": "seedance",
-      "score": 0.706,
+      "score": 0.7071,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 8 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "099",
         "116",
@@ -1280,9 +1608,9 @@
     {
       "source": "oiioii",
       "target": "seedance",
-      "score": 0.6656,
+      "score": 0.6651,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "065",
@@ -1295,7 +1623,7 @@
     {
       "source": "kimi",
       "target": "seedance",
-      "score": 0.5293,
+      "score": 0.5297,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -1310,7 +1638,7 @@
     {
       "source": "seedance",
       "target": "豆包",
-      "score": 0.5091,
+      "score": 0.5097,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

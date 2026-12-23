@@ -3,17 +3,30 @@
     "id": "冕神",
     "name": "冕神",
     "type": "person",
-    "description": "LibTV开发者或关联人物，被用户称赞工具好用",
-    "mention_count": 2,
-    "article_count": 1,
-    "aliases": [],
+    "description": "LibTV创始人，被比作王兴，视频Agent渠道商关键人物",
+    "mention_count": 30,
+    "article_count": 2,
+    "aliases": [
+      "俞浩"
+    ],
     "tags": [
       "AI工具",
-      "开发者"
+      "开发者",
+      "渠道商",
+      "视频Agent"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 28
+      },
       {
         "article_id": "182",
         "title": "AI陪伴产品集体重开",
@@ -24,10 +37,179 @@
         "mention_count": 2
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0136
+    "degree": 8,
+    "composite_weight": 0.1046
   },
   "links": [
+    {
+      "source": "冕神",
+      "target": "王兴",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中明确表述“我现在越看冕神越像王兴了”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中明确表述“我现在越看冕神越像王兴了”",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "王兴",
+      "target": "冕神",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中明确表述“我现在越看冕神越像王兴了”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "冕神",
+      "target": "kling-4-5-preview",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "批评可灵生成小孩形象像蜡笔小新，把日本人当中国数字人整",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "批评可灵生成小孩形象像蜡笔小新，把日本人当中国数字人整",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "冕神",
+      "target": "字节跳动",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "批评字节在Seedance 3.0未出时就接入对家，不忠诚",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "批评字节在Seedance 3.0未出时就接入对家，不忠诚",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "冕神",
+      "target": "libtv",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "文中明确提到“冕神的LibTV”、“冕神干不成山姆”，表明创始/拥有关系",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中明确提到“冕神的LibTV”、“冕神干不成山姆”，表明创始/拥有关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "dst",
+      "target": "冕神",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "根据规则，基金投资了某人的项目时，提取基金→人物的直接关系",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "根据规则，基金投资了某人的项目时，提取基金→人物的直接关系",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "冕神",
+      "target": "seedance",
+      "relation_type": "praises",
+      "type": "praises",
+      "label": "虽然文中有调侃，但整体承认Seedance的行业地位并作为核心集成对象",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "虽然文中有调侃，但整体承认Seedance的行业地位并作为核心集成对象",
+          "weight": 1
+        }
+      ]
+    },
     {
       "source": "冕神",
       "target": "libtv",

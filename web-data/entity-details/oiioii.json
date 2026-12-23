@@ -4,8 +4,8 @@
     "name": "OiiOii",
     "type": "product",
     "description": "一款被作者提及并与Medeo在动画短片生成能力上进行对比的AI产品。",
-    "mention_count": 37,
-    "article_count": 12,
+    "mention_count": 39,
+    "article_count": 13,
     "aliases": [
       "Oii",
       "Oii TV"
@@ -22,8 +22,8 @@
       "视频agent",
       "视频生成"
     ],
-    "references": 12,
-    "source_article_count": 12,
+    "references": 13,
+    "source_article_count": 13,
     "source_articles": [
       {
         "article_id": "041",
@@ -42,6 +42,15 @@
         "permalink": "/articles/052",
         "markdown_link": "articles/052_2026-01-16_骡子马_剪映亲爹竟怀上AI剪映宝宝🫃.md",
         "mention_count": 3
+      },
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 2
       },
       {
         "article_id": "189",
@@ -135,7 +144,7 @@
       }
     ],
     "degree": 18,
-    "composite_weight": 0.1459
+    "composite_weight": 0.1509
   },
   "links": [
     {
@@ -296,16 +305,27 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为竞争首批接入底层模型的视频agent赛道产品",
-      "weight": 3,
+      "weight": 4,
       "strength": 3,
-      "effective_weight": 12,
-      "article_count": 3,
+      "effective_weight": 16,
+      "article_count": 4,
       "evidence_articles": [
         "078",
         "165",
-        "189"
+        "189",
+        "193"
       ],
       "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "同为视频Agent渠道，存在竞争",
+          "weight": 1
+        },
         {
           "article_id": "189",
           "title": "视频模型的终结与最后的人",
@@ -551,9 +571,9 @@
     {
       "source": "oiioii",
       "target": "字节跳动",
-      "score": 0.7313,
+      "score": 0.7311,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 7 篇文章；共享 4 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 8 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "046",
         "052",
@@ -566,9 +586,9 @@
     {
       "source": "oiioii",
       "target": "seedance",
-      "score": 0.6656,
+      "score": 0.6651,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "065",
@@ -581,7 +601,7 @@
     {
       "source": "oiioii",
       "target": "剪映",
-      "score": 0.6466,
+      "score": 0.6463,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -595,9 +615,9 @@
     {
       "source": "oiioii",
       "target": "即梦",
-      "score": 0.6394,
+      "score": 0.6388,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "062",
         "078",
@@ -610,7 +630,7 @@
     {
       "source": "lovart",
       "target": "oiioii",
-      "score": 0.5002,
+      "score": 0.4998,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 2 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

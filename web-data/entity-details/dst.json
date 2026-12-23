@@ -1,0 +1,84 @@
+{
+  "node": {
+    "id": "dst",
+    "name": "DST",
+    "type": "company",
+    "description": "投资机构，投资了LibTV",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "风投"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "193",
+        "title": "冕神的百团大战",
+        "date": "2026-12-23",
+        "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "permalink": "/articles/193",
+        "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0168
+  },
+  "links": [
+    {
+      "source": "dst",
+      "target": "libtv",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "文中提到“DST 30亿美金投LibTV”",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "文中提到“DST 30亿美金投LibTV”",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "dst",
+      "target": "冕神",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "根据规则，基金投资了某人的项目时，提取基金→人物的直接关系",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "193"
+      ],
+      "evidences": [
+        {
+          "article_id": "193",
+          "title": "冕神的百团大战",
+          "permalink": "/articles/193",
+          "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "path": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
+          "date": "2026-12-23",
+          "label": "根据规则，基金投资了某人的项目时，提取基金→人物的直接关系",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}
