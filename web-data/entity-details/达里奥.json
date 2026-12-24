@@ -4,16 +4,17 @@
     "name": "达里奥",
     "type": "person",
     "description": "桥水基金创始人，文中被AI创业者频繁引用或作为对比对象",
-    "mention_count": 4,
-    "article_count": 1,
+    "mention_count": 5,
+    "article_count": 2,
     "aliases": [
       "Ray Dalio"
     ],
     "tags": [
+      "行业人物",
       "行业标杆"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
       {
         "article_id": "192",
@@ -23,12 +24,60 @@
         "permalink": "/articles/192",
         "markdown_link": "articles/192_2026-12-21_骡子马_AI创业者的癔症人传人.md",
         "mention_count": 4
+      },
+      {
+        "article_id": "194",
+        "title": "为什么说AI圈必须抵制洋节",
+        "date": "2026-12-24",
+        "path": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+        "permalink": "/articles/194",
+        "markdown_link": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+        "mention_count": 1
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0178
+    "degree": 3,
+    "composite_weight": 0.0346
   },
   "links": [
+    {
+      "source": "claude",
+      "target": "达里奥",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章风格或内容逻辑被拿来与达里奥进行对比（隐含比较）",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "194"
+      ],
+      "evidences": [
+        {
+          "article_id": "194",
+          "title": "为什么说AI圈必须抵制洋节",
+          "permalink": "/articles/194",
+          "markdown_link": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+          "path": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+          "date": "2026-12-24",
+          "label": "文章风格或内容逻辑被拿来与达里奥进行对比（隐含比较）",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "达里奥",
+      "target": "claude",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章风格或内容逻辑被拿来与达里奥进行对比（隐含比较）",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "本质哥",
       "target": "达里奥",

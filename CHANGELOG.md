@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Content update through 194: 193 articles; latest: 为什么说AI圈必须抵制洋节.
+
 - Content update through 193: 192 articles; latest: 冕神的百团大战.
 
 - Content update through 192: 191 articles; latest: AI创业者的癔症人传人.

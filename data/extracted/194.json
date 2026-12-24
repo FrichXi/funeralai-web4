@@ -1,0 +1,65 @@
+{
+  "article": {
+    "id": "194",
+    "title": "为什么说AI圈必须抵制洋节",
+    "path": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+    "date": "2026-12-24",
+    "author": "骡子马",
+    "content_hash": "c9bebe8b716d9da5c06f0424c319f59b3b30ef6e19105918e0e6d45683a97277"
+  },
+  "entities": [
+    {
+      "id": "claude",
+      "name": "Claude",
+      "type": "product",
+      "description": "Anthropic开发的AI大模型产品，文中被用作文章写作风格的参照",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "AI工具"
+      ]
+    },
+    {
+      "id": "达里奥",
+      "name": "达里奥",
+      "type": "person",
+      "description": "桥水基金创始人，文中作为对比/批评对象",
+      "mention_count": 1,
+      "aliases": [
+        "Ray Dalio"
+      ],
+      "tags": [
+        "行业人物"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Claude",
+      "target": "达里奥",
+      "relation_type": "compares_to",
+      "label": "文章风格或内容逻辑被拿来与达里奥进行对比（隐含比较）",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 2,
+    "relationship_count": 1,
+    "pruned_entities": [
+      {
+        "name": "何同学",
+        "reason": "low-signal"
+      },
+      {
+        "name": "马斯克",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

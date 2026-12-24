@@ -4,8 +4,8 @@
     "name": "Claude",
     "type": "product",
     "description": "Anthropic 的模型系列，文中评测显示其信息量高于 GPT，且 Fable-5 版本隐喻率最高",
-    "mention_count": 261,
-    "article_count": 47,
+    "mention_count": 262,
+    "article_count": 48,
     "aliases": [
       "CC",
       "CC SDK",
@@ -75,8 +75,8 @@
       "通用引擎",
       "闭源模型"
     ],
-    "references": 47,
-    "source_article_count": 47,
+    "references": 48,
+    "source_article_count": 48,
     "source_articles": [
       {
         "article_id": "024",
@@ -403,6 +403,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "194",
+        "title": "为什么说AI圈必须抵制洋节",
+        "date": "2026-12-24",
+        "path": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+        "permalink": "/articles/194",
+        "markdown_link": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "192",
         "title": "AI创业者的癔症人传人",
         "date": "2026-12-21",
@@ -502,8 +511,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 97,
-    "composite_weight": 0.7941
+    "degree": 99,
+    "composite_weight": 0.811
   },
   "links": [
     {
@@ -1281,6 +1290,32 @@
     },
     {
       "source": "claude",
+      "target": "达里奥",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章风格或内容逻辑被拿来与达里奥进行对比（隐含比较）",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "194"
+      ],
+      "evidences": [
+        {
+          "article_id": "194",
+          "title": "为什么说AI圈必须抵制洋节",
+          "permalink": "/articles/194",
+          "markdown_link": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+          "path": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+          "date": "2026-12-24",
+          "label": "文章风格或内容逻辑被拿来与达里奥进行对比（隐含比较）",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "claude",
       "target": "阶跃桌面伙伴",
       "relation_type": "compares_to",
       "type": "compares_to",
@@ -1584,6 +1619,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "大V比较了使用豆包的孩子与使用Claude的孩子在未来可能存在的差距",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "达里奥",
+      "target": "claude",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章风格或内容逻辑被拿来与达里奥进行对比（隐含比较）",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,

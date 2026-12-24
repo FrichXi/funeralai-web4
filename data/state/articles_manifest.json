@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T06:05:19Z",
+  "updatedAt": "2026-12-24T06:05:43Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -3861,6 +3861,26 @@
       "artifact_path": "data/extracted/193.json",
       "raw_path": "data/gemini_raw/193.json",
       "extracted_at": "2026-12-23T06:05:19Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "194": {
+      "article_id": "194",
+      "path": "articles/194_2026-12-24_骡子马_为什么说AI圈必须抵制洋节.md",
+      "title": "为什么说AI圈必须抵制洋节",
+      "date": "2026-12-24",
+      "author": "骡子马",
+      "content_hash": "c9bebe8b716d9da5c06f0424c319f59b3b30ef6e19105918e0e6d45683a97277",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/194.json",
+      "raw_path": "data/gemini_raw/194.json",
+      "extracted_at": "2026-12-24T06:05:43Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",
