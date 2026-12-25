@@ -4,17 +4,29 @@
     "name": "谭待",
     "type": "person",
     "description": "火山引擎相关负责人，负责Seedance模型销售与结算",
-    "mention_count": 6,
-    "article_count": 5,
-    "aliases": [],
+    "mention_count": 9,
+    "article_count": 6,
+    "aliases": [
+      "谭圣"
+    ],
     "tags": [
       "云计算",
+      "技术负责人",
       "火山引擎",
       "高管"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 6,
+    "source_article_count": 6,
     "source_articles": [
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 3
+      },
       {
         "article_id": "181",
         "title": "即梦张楠卸任，最伤心的是LibTV",
@@ -61,10 +73,88 @@
         "mention_count": 1
       }
     ],
-    "degree": 2,
-    "composite_weight": 0.0433
+    "degree": 6,
+    "composite_weight": 0.0712
   },
   "links": [
+    {
+      "source": "姚星",
+      "target": "谭待",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将谭待的技术水平比作姚星（姚圣），称其接近梁姚二圣水平",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文章将谭待的技术水平比作姚星（姚圣），称其接近梁姚二圣水平",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "梁文锋",
+      "target": "谭待",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将谭待的技术水平比作梁文锋（梁圣）",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文章将谭待的技术水平比作梁文锋（梁圣）",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "谭待",
+      "target": "姚星",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将谭待的技术水平比作姚星（姚圣），称其接近梁姚二圣水平",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "谭待",
+      "target": "梁文锋",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将谭待的技术水平比作梁文锋（梁圣）",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "谭待",
       "target": "字节跳动",
@@ -119,15 +209,26 @@
       "relation_type": "works_at",
       "type": "works_at",
       "label": "谭待是火山引擎的老板/负责人",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "165",
-        "181"
+        "181",
+        "195"
       ],
       "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "谭待是火山引擎的相关负责人，主导了Coze-2.2-Turbo项目",
+          "weight": 1
+        },
         {
           "article_id": "181",
           "title": "即梦张楠卸任，最伤心的是LibTV",
@@ -155,7 +256,7 @@
     {
       "source": "seedance",
       "target": "谭待",
-      "score": 0.4636,
+      "score": 0.4619,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

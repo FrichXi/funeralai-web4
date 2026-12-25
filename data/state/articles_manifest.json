@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T06:05:43Z",
+  "updatedAt": "2026-12-25T05:56:34Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -3881,6 +3881,26 @@
       "artifact_path": "data/extracted/194.json",
       "raw_path": "data/gemini_raw/194.json",
       "extracted_at": "2026-12-24T06:05:43Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "195": {
+      "article_id": "195",
+      "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+      "title": "隆重介绍字节最强模型 Coze",
+      "date": "2026-12-25",
+      "author": "葬爱咸鱼",
+      "content_hash": "a51504b40dc455199269ff1bc0d4f22cffb171ce30a1a6fbc31357c75b0eaa6c",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/195.json",
+      "raw_path": "data/gemini_raw/195.json",
+      "extracted_at": "2026-12-25T05:56:34Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",

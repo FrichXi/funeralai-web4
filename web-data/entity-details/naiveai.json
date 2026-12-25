@@ -1,0 +1,59 @@
+{
+  "node": {
+    "id": "naiveai",
+    "name": "NaiveAI",
+    "type": "company",
+    "description": "进行Ultrafast-Bench测试的模型团队",
+    "mention_count": 3,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "技术团队",
+      "评测机构"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 3
+      }
+    ],
+    "degree": 1,
+    "composite_weight": 0.0152
+  },
+  "links": [
+    {
+      "source": "naiveai",
+      "target": "coze-2-2-turbo",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "NaiveAI团队使用Ultrafast-Bench对Coze-2.2-Turbo进行了推理引擎能力测试",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "NaiveAI团队使用Ultrafast-Bench对Coze-2.2-Turbo进行了推理引擎能力测试",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

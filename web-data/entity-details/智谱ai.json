@@ -4,8 +4,8 @@
     "name": "智谱AI",
     "type": "company",
     "description": "被文章推测为“牛来大模型”背后厂商，多次采用匿名打榜营销策略的中国AI公司",
-    "mention_count": 160,
-    "article_count": 30,
+    "mention_count": 161,
+    "article_count": 31,
     "aliases": [
       "Zhipu",
       "智谱",
@@ -16,6 +16,7 @@
       "AI六小虎",
       "AI四小虎",
       "AI四小龙",
+      "AI独角兽",
       "Agent",
       "Coding",
       "GLM",
@@ -43,8 +44,8 @@
       "算力采购",
       "编程场景"
     ],
-    "references": 30,
-    "source_article_count": 30,
+    "references": 31,
+    "source_article_count": 31,
     "source_articles": [
       {
         "article_id": "006",
@@ -209,6 +210,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "173",
         "title": "我宣布美国芯片法案是一张废纸",
         "date": "2026-11-18",
@@ -318,7 +328,7 @@
       }
     ],
     "degree": 70,
-    "composite_weight": 0.5498
+    "composite_weight": 0.5319
   },
   "links": [
     {
@@ -1146,14 +1156,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "字节跳动与智谱作为不同路线的模型厂商对比",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "065"
+        "065",
+        "195"
       ],
       "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上智谱等竞争对手",
+          "weight": 1
+        },
         {
           "article_id": "065",
           "title": "豆包有Seed，火山有种",
@@ -2091,7 +2112,7 @@
     {
       "source": "智谱ai",
       "target": "杨植麟",
-      "score": 0.7058,
+      "score": 0.7052,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -2106,7 +2127,7 @@
     {
       "source": "智谱ai",
       "target": "豆包",
-      "score": 0.6639,
+      "score": 0.6636,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居",
       "evidence_article_ids": [

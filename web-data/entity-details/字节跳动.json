@@ -4,8 +4,8 @@
     "name": "字节跳动",
     "type": "company",
     "description": "中国互联网科技公司，开发了抖音、即梦等产品，文中探讨了其通过AI视频模型实现社交的布局。",
-    "mention_count": 292,
-    "article_count": 56,
+    "mention_count": 304,
+    "article_count": 57,
     "aliases": [
       "ByteDance",
       "大厂",
@@ -64,8 +64,8 @@
       "语音模型",
       "闭源模型"
     ],
-    "references": 56,
-    "source_article_count": 56,
+    "references": 57,
+    "source_article_count": 57,
     "source_articles": [
       {
         "article_id": "040",
@@ -120,6 +120,15 @@
         "permalink": "/articles/106",
         "markdown_link": "articles/106_2026-06-18_沐秋_我来给LibTV道喜了.md",
         "mention_count": 13
+      },
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 12
       },
       {
         "article_id": "168",
@@ -572,7 +581,7 @@
         "mention_count": 1
       }
     ],
-    "degree": 99,
+    "degree": 103,
     "composite_weight": 1.0
   },
   "links": [
@@ -894,14 +903,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中将MiniMax与字节Seed进行路线对比，且MiniMax资源全面不如Seed但试图另开一桌，存在竞争/对标关系",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "183"
+        "183",
+        "195"
       ],
       "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上MiniMax等竞争对手",
+          "weight": 1
+        },
         {
           "article_id": "183",
           "title": "MiniMax复活",
@@ -998,14 +1018,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "字节跳动与智谱作为不同路线的模型厂商对比",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "065"
+        "065",
+        "195"
       ],
       "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上智谱等竞争对手",
+          "weight": 1
+        },
         {
           "article_id": "065",
           "title": "豆包有Seed，火山有种",
@@ -1014,6 +1045,32 @@
           "path": "articles/065_2026-02-14_沐秋_豆包有Seed，火山有种.md",
           "date": "2026-02-14",
           "label": "字节跳动与智谱作为不同路线的模型厂商对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "字节跳动",
+      "target": "月之暗面",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Seed需要追上月之暗面等竞争对手",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上月之暗面等竞争对手",
           "weight": 1
         }
       ]
@@ -1072,16 +1129,27 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同属互联网巨头，未来大概率在AI领域有直接竞争。",
-      "weight": 3,
+      "weight": 4,
       "strength": 3,
-      "effective_weight": 12,
-      "article_count": 3,
+      "effective_weight": 16,
+      "article_count": 4,
       "evidence_articles": [
         "018",
         "102",
-        "144"
+        "144",
+        "195"
       ],
       "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上腾讯等竞争对手",
+          "weight": 1
+        },
         {
           "article_id": "144",
           "title": "客观评价字节阿里腾讯之Agent大战",
@@ -1116,21 +1184,58 @@
     },
     {
       "source": "字节跳动",
+      "target": "阶跃星辰",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Seed需要追上阶跃星辰等竞争对手",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上阶跃星辰等竞争对手",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "字节跳动",
       "target": "阿里巴巴",
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "两家公司被对比谁是中国最伟大的AI公司",
-      "weight": 4,
+      "weight": 5,
       "strength": 3,
-      "effective_weight": 16,
-      "article_count": 4,
+      "effective_weight": 20,
+      "article_count": 5,
       "evidence_articles": [
         "065",
         "086",
         "144",
-        "192"
+        "192",
+        "195"
       ],
       "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上阿里等竞争对手",
+          "weight": 1
+        },
         {
           "article_id": "192",
           "title": "AI创业者的癔症人传人",
@@ -1200,6 +1305,19 @@
       "evidences": []
     },
     {
+      "source": "月之暗面",
+      "target": "字节跳动",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Seed需要追上月之暗面等竞争对手",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "百度",
       "target": "字节跳动",
       "relation_type": "competes_with",
@@ -1218,6 +1336,19 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同属互联网巨头，未来大概率在AI领域有直接竞争。",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "阶跃星辰",
+      "target": "字节跳动",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Seed需要追上阶跃星辰等竞争对手",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -4042,6 +4173,21 @@
       "status": "suggested"
     },
     {
+      "source": "kimi",
+      "target": "字节跳动",
+      "score": 0.8442,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 11 篇文章；共享 9 个邻居",
+      "evidence_article_ids": [
+        "040",
+        "065",
+        "085",
+        "110",
+        "112"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "manus",
       "target": "字节跳动",
       "score": 0.8157,
@@ -4053,21 +4199,6 @@
         "040",
         "054",
         "073"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "kimi",
-      "target": "字节跳动",
-      "score": 0.7984,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 11 篇文章；共享 7 个邻居",
-      "evidence_article_ids": [
-        "040",
-        "065",
-        "085",
-        "110",
-        "112"
       ],
       "status": "suggested"
     },

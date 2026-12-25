@@ -4,8 +4,8 @@
     "name": "Ego Lite",
     "type": "product",
     "description": "AI浏览器产品，提供了针对模型浏览器调用能力的私有Benchmark",
-    "mention_count": 10,
-    "article_count": 4,
+    "mention_count": 12,
+    "article_count": 5,
     "aliases": [
       "Ego",
       "ego (lite)",
@@ -17,11 +17,13 @@
       "AI浏览器",
       "Agent",
       "Agent工具",
+      "开发者",
+      "测评人",
       "测评工具",
       "浏览器"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
       {
         "article_id": "183",
@@ -42,6 +44,15 @@
         "mention_count": 3
       },
       {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "180",
         "title": "Anthropic做烂AI行业",
         "date": "2026-11-27",
@@ -60,8 +71,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 4,
-    "composite_weight": 0.0504
+    "degree": 5,
+    "composite_weight": 0.0614
   },
   "links": [
     {
@@ -138,6 +149,32 @@
           "path": "articles/131_2026-08-10_沐秋_大模型能干，懂模帝会飞.md",
           "date": "2026-08-10",
           "label": "懂模帝的Ego Bench基于ego浏览器进行评测",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "ego-lite",
+      "target": "coze-2-2-turbo",
+      "relation_type": "works_on",
+      "type": "works_on",
+      "label": "ego (lite)制作了浏览器Benchmark对Coze-2.2-Turbo进行了测试",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "ego (lite)制作了浏览器Benchmark对Coze-2.2-Turbo进行了测试",
           "weight": 1
         }
       ]

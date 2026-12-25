@@ -4,8 +4,8 @@
     "name": "Seed",
     "type": "product",
     "description": "字节跳动旗下的大模型研发团队/部门，被视为当前最重要的业务",
-    "mention_count": 120,
-    "article_count": 9,
+    "mention_count": 152,
+    "article_count": 10,
     "aliases": [
       "Doubao-Seed-2.0-pro",
       "Doubao-Seed-2.1-pro",
@@ -14,14 +14,18 @@
       "Seed 2.1 pro",
       "Seed-Evolving",
       "Seedance",
+      "Seed团队",
       "Seed模型",
-      "Seed系列"
+      "Seed系列",
+      "模型部门"
     ],
     "tags": [
       "AI基础设施",
+      "AI研发",
       "LLM",
       "不蒸馏",
       "二流国模",
+      "内部团队",
       "基座模型",
       "基础模型",
       "多模态大模型",
@@ -29,8 +33,8 @@
       "编程能力",
       "长程任务"
     ],
-    "references": 9,
-    "source_article_count": 9,
+    "references": 10,
+    "source_article_count": 10,
     "source_articles": [
       {
         "article_id": "110",
@@ -40,6 +44,15 @@
         "permalink": "/articles/110",
         "markdown_link": "articles/110_2026-06-24_葬爱咸鱼_葬AI基准测试更新：Seed 2.1 Pro急需摆脱平庸的重力.md",
         "mention_count": 33
+      },
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 32
       },
       {
         "article_id": "111",
@@ -114,8 +127,8 @@
         "mention_count": 3
       }
     ],
-    "degree": 39,
-    "composite_weight": 0.3617
+    "degree": 42,
+    "composite_weight": 0.4116
   },
   "links": [
     {
@@ -568,11 +581,50 @@
       ]
     },
     {
+      "source": "seed",
+      "target": "火山引擎",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文章暗示火山引擎通过Coze-2.2-Turbo在内部竞争中优于Seed团队",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文章暗示火山引擎通过Coze-2.2-Turbo在内部竞争中优于Seed团队",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "step",
       "target": "seed",
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为参加基准测试的竞品模型",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "火山引擎",
+      "target": "seed",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文章暗示火山引擎通过Coze-2.2-Turbo在内部竞争中优于Seed团队",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -831,6 +883,32 @@
           "path": "articles/065_2026-02-14_沐秋_豆包有Seed，火山有种.md",
           "date": "2026-02-14",
           "label": "豆包的产品力依赖于Seed系列模型的底层能力",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "吴永辉",
+      "target": "seed",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "吴永辉是Seed团队原来的老大",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "吴永辉是Seed团队原来的老大",
           "weight": 1
         }
       ]
@@ -1137,15 +1215,27 @@
     {
       "source": "seed",
       "target": "阿里巴巴",
-      "score": 0.7095,
+      "score": 0.7094,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "065",
         "112",
         "144",
         "168",
         "185"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "seed",
+      "target": "阶跃星辰",
+      "score": 0.646,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 6 个邻居",
+      "evidence_article_ids": [
+        "110",
+        "195"
       ],
       "status": "suggested"
     },
@@ -1163,12 +1253,14 @@
     },
     {
       "source": "seed",
-      "target": "阶跃星辰",
-      "score": 0.5204,
+      "target": "智谱ai",
+      "score": 0.4724,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 1 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
-        "110"
+        "065",
+        "112",
+        "195"
       ],
       "status": "suggested"
     },
@@ -1178,15 +1270,6 @@
       "score": 0.4559,
       "suggested_relation_type": "compares_to",
       "reason": "共享 6 个邻居",
-      "evidence_article_ids": [],
-      "status": "suggested"
-    },
-    {
-      "source": "cherry-studio",
-      "target": "seed",
-      "score": 0.4422,
-      "suggested_relation_type": "compares_to",
-      "reason": "共享 7 个邻居",
       "evidence_article_ids": [],
       "status": "suggested"
     }

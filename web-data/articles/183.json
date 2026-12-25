@@ -14,13 +14,14 @@
   "entities": [
     {
       "id": "minimax-m4",
-      "name": "Minimax M4",
+      "name": "MiniMax-M4",
       "type": "product",
       "description": "MiniMax推出的通用大模型，在多项Benchmark中表现优异，支持国产芯片推理",
       "mention_count": 40,
       "aliases": [
         "M4",
-        "MiniMax M4"
+        "MiniMax M4",
+        "Minimax M4"
       ],
       "tags": [
         "开源模型",
@@ -76,8 +77,10 @@
         "Seed 2.1 pro",
         "Seed-Evolving",
         "Seedance",
+        "Seed团队",
         "Seed模型",
-        "Seed系列"
+        "Seed系列",
+        "模型部门"
       ],
       "tags": [
         "大模型",
@@ -237,7 +240,7 @@
       "source_id": "kimi-k3-1",
       "target_id": "minimax-m4",
       "source": "Kimi K3.1",
-      "target": "Minimax M4",
+      "target": "MiniMax-M4",
       "relation_type": "compares_to",
       "label": "文中引用SemiAnalysis数据，对比M4在华为950DT上的吞吐与Kimi K3.1在GB300上的表现",
       "weight": 1
@@ -245,7 +248,7 @@
     {
       "source_id": "minimax-m4",
       "target_id": "seed",
-      "source": "Minimax M4",
+      "source": "MiniMax-M4",
       "target": "Seed",
       "relation_type": "compares_to",
       "label": "文章标题及正文反复讨论MiniMax是否为“民办Seed”，并将两者技术路线（不蒸馏）进行类比",
@@ -264,7 +267,7 @@
       "source_id": "minimax",
       "target_id": "minimax-m4",
       "source": "MiniMax",
-      "target": "Minimax M4",
+      "target": "MiniMax-M4",
       "relation_type": "develops",
       "label": "MiniMax M4是MiniMax公司推出的核心产品",
       "weight": 1
@@ -299,7 +302,7 @@
     {
       "source_id": "minimax-m4",
       "target_id": "华为",
-      "source": "Minimax M4",
+      "source": "MiniMax-M4",
       "target": "华为",
       "relation_type": "integrates_with",
       "label": "M4通过架构创新充分利用华为950DT进行推理部署",
@@ -308,7 +311,7 @@
     {
       "source_id": "minimax-m4",
       "target_id": "平头哥",
-      "source": "Minimax M4",
+      "source": "MiniMax-M4",
       "target": "平头哥",
       "relation_type": "integrates_with",
       "label": "M4适配了平头哥真武M890超节点",
@@ -318,7 +321,7 @@
       "source_id": "凯一",
       "target_id": "minimax-m4",
       "source": "凯一",
-      "target": "Minimax M4",
+      "target": "MiniMax-M4",
       "relation_type": "praises",
       "label": "凯一评价“我服了”、“肌肉长得比梁圣还大了”、“伟大”，并制作视觉Bench验证其能力",
       "weight": 1
@@ -327,7 +330,7 @@
       "source_id": "尚晋",
       "target_id": "minimax-m4",
       "source": "尚晋",
-      "target": "Minimax M4",
+      "target": "MiniMax-M4",
       "relation_type": "praises",
       "label": "尚晋通过MiuLifeBench测试证明M4在Agent能力上显著领先，属于正面评价",
       "weight": 1
@@ -335,7 +338,7 @@
     {
       "source_id": "minimax-m4",
       "target_id": "ego-lite",
-      "source": "Minimax M4",
+      "source": "MiniMax-M4",
       "target": "Ego Lite",
       "relation_type": "related",
       "label": "ego(lite)提供了私有Bench对M4进行浏览器调用和长程任务测试",

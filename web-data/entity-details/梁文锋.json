@@ -4,15 +4,27 @@
     "name": "梁文锋",
     "type": "person",
     "description": "DeepSeek创始人，文中被作为AI圈大佬提及",
-    "mention_count": 1,
-    "article_count": 1,
-    "aliases": [],
-    "tags": [
-      "AI大佬"
+    "mention_count": 2,
+    "article_count": 2,
+    "aliases": [
+      "梁圣"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "tags": [
+      "AI大佬",
+      "行业标杆"
+    ],
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 1
+      },
       {
         "article_id": "192",
         "title": "AI创业者的癔症人传人",
@@ -23,10 +35,49 @@
         "mention_count": 1
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0117
+    "degree": 3,
+    "composite_weight": 0.0274
   },
   "links": [
+    {
+      "source": "梁文锋",
+      "target": "谭待",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将谭待的技术水平比作梁文锋（梁圣）",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文章将谭待的技术水平比作梁文锋（梁圣）",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "谭待",
+      "target": "梁文锋",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将谭待的技术水平比作梁文锋（梁圣）",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "本质哥",
       "target": "梁文锋",

@@ -342,7 +342,7 @@
       }
     ],
     "degree": 59,
-    "composite_weight": 0.5539
+    "composite_weight": 0.5279
   },
   "links": [
     {
@@ -1737,6 +1737,17 @@
     },
     {
       "source": "chatgpt",
+      "target": "glm",
+      "score": 0.5498,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 1 篇文章；共享 7 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "105"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "chatgpt",
       "target": "字节跳动",
       "score": 0.5382,
       "suggested_relation_type": "related",
@@ -1747,18 +1758,6 @@
         "052",
         "070",
         "088"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "chatgpt",
-      "target": "openclaw",
-      "score": 0.5376,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 5 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "067",
-        "070"
       ],
       "status": "suggested"
     }

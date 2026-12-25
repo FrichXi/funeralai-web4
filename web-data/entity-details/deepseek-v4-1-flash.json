@@ -1,26 +1,38 @@
 {
   "node": {
     "id": "deepseek-v4-1-flash",
-    "name": "DeepSeek v4.1 flash",
+    "name": "DeepSeek-V4.1-Flash",
     "type": "product",
     "description": "DeepSeek推出的模型版本，文中认为其卡住了快好省的生态位",
-    "mention_count": 11,
-    "article_count": 3,
+    "mention_count": 17,
+    "article_count": 4,
     "aliases": [
       "DeepSeek Flash",
       "DeepSeek V4.1 Flash",
-      "DeepSeek-V4-Flash-Base"
+      "DeepSeek v4.1 flash",
+      "DeepSeek-V4-Flash-Base",
+      "DeepSeek-V4.1-Flash-1214"
     ],
     "tags": [
       "Flash模型",
       "国产大模型",
       "大模型",
       "推理模型",
+      "竞品",
       "高性价比"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 6
+      },
       {
         "article_id": "166",
         "title": "梁圣做空Anthropic",
@@ -49,8 +61,8 @@
         "mention_count": 2
       }
     ],
-    "degree": 9,
-    "composite_weight": 0.0767
+    "degree": 11,
+    "composite_weight": 0.0991
   },
   "links": [
     {
@@ -80,11 +92,50 @@
       ]
     },
     {
+      "source": "coze-2-2-turbo",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章认为Coze-2.2-Turbo水平接近最新版DeepSeek-V4.1-Flash",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文章认为Coze-2.2-Turbo水平接近最新版DeepSeek-V4.1-Flash",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "deepseek-v4-1-flash",
       "target": "claude",
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文中对比两者定位：Claude满足金字塔顶端极少数需求，DeepSeek v4.1 flash满足绝大部分快好省需求",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "deepseek-v4-1-flash",
+      "target": "coze-2-2-turbo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章认为Coze-2.2-Turbo水平接近最新版DeepSeek-V4.1-Flash",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,

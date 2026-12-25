@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "seed-2-2-turbo",
+    "name": "Seed-2.2-Turbo",
+    "type": "product",
+    "description": "字节跳动Seed团队发布的语言模型版本",
+    "mention_count": 5,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "基座模型",
+      "大模型"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 5
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0239
+  },
+  "links": [
+    {
+      "source": "coze-2-2-turbo",
+      "target": "seed-2-2-turbo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章详细对比了两者在浏览器调用、Token效率和推理能力上的表现",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文章详细对比了两者在浏览器调用、Token效率和推理能力上的表现",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "seed-2-2-turbo",
+      "target": "coze-2-2-turbo",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章详细对比了两者在浏览器调用、Token效率和推理能力上的表现",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

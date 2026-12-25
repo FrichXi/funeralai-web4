@@ -1,0 +1,529 @@
+{
+  "id": "195",
+  "title": "隆重介绍字节最强模型 Coze",
+  "date": "2026-12-25",
+  "author": "葬爱咸鱼",
+  "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+  "permalink": "/articles/195",
+  "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+  "raw_markdown": "# 隆重介绍字节最强模型 Coze\n\n2026年12月25日 葬爱咸鱼 葬AI\n\n[Substack 原文](https://funeralai.substack.com/p/coze)\n\n---\n\n字节的当务之急是什么？\n\n那就是自家语言模型一直没做起来，Seed 得赶紧追上阿里、腾讯、智谱、月之暗面、MiniMax、阶跃星辰啊！\n\n最新发布的 Seed-2.2-Turbo 我们也测试了，只能说提升不大。别说跟 GPT-6.3 Astra 比了，跟 MiniMax-M4 比都有断档级的差距，也还不如Hy4和DeepSeek-V4.1-Flash。\n\n所以，字节跳动的主要矛盾，是行业地位和基模性能不匹配。偌大个字节跳动，难道就没有人急帝皇之所急，解帝皇之所忧吗？\n\n当然还是有忠臣的。\n\n今年赚麻了的火山引擎，顺手发布了一个 Coze-2.2-Turbo。\n\n这个模型是火山的 MaaS 部门基于 Seed 模型后训练出来的，号称「专门面向企业生产场景进行增强」，针对性地优化了 Coding 和 Agent 能力，还有 Token 效率。\n\n对的，做后训练的不是模型部门 Seed，是云部门火山引擎自己。从火山的角度这么干也很合理，你Seed不行我亲自上场后训练给客户用。\n\n哦对，很多人还以为这个模型是扣子秽土重生，其实除名字外跟扣子一点关系没有，扣子早就变成Trae轻量版了。\n\n这个模型发布得也有点神秘，没放出任何Benchmark 跑分，也没怎么宣发，但在火山方舟和 TRAE 上都可以直接调用，参数、价格都和 Seed-2.2-Turbo 一样。\n\n我们测下来觉得非常幽默，因为 Coze-2.2-Turbo 表现真挺好，是一个一流的国产 Flash 级别模型。\n\n在我们的浏览器调用测试中，Coze-2.2-Turbo 的成功率接近最新版 DeepSeek-V4.1-Flash-1214 和 GPT-6.2 Sol，优于上一版本的 DeepSeek-V4.1-Flash，在性价比上领先 MiniMax-M4、Qwen4-Max 等国产旗舰模型。\n\n尤其考虑到 Seed新版本依然不及预期，逼得火山前几天开大会都只能主讲 Seedance-2.6 的小版本更新。火山甚至没听说有专门的模型训练团队，结果一出手就接近梁圣水平，这说明什么？谁是真Seed不言而喻了。\n\n所以我要在这里隆重介绍一下，Coze-2.2-Turbo 才是当之无愧的字节最强模型！\n\n下面我们来展开讲讲 Coze-2.2-Turbo 的测试案例。\n\n首先登场的是葬AI的老朋友 ego (lite)做的浏览器 Benchmark，考验模型调用浏览器的能力。\n\n从结果来看，Coze-2.2-Turbo 的提升非常显著。同样的 25 道题，Seed-2.2-Turbo 做对了 13 道，Coze-2.2-Turbo 做对了 18 道。成功率提高了 38.5%，平均每题成本降低了 30.2%。\n\n具体来看，有道题让大模型帮公司查 9 款电动 SUV 的参数。公司明年要租车，想知道这几款车的电池有多大，充一次电能跑多远。不能用搜索引擎，得挨个上车企的美国官网去看。\n\n我看了下轨迹，两个模型都查了 20 分钟左右。Coze-2.2-Turbo 第 50 轮就打开了全部 9 家车企的官网，第 87 轮把 9 款车的参数全列出来了，拿了满分。\n\nSeed-2.2-Turbo 则是把规定的 100 轮全用完了，还有一家车企的官网没打开，最后没交出答案。\n\n不过，Coze-2.2-Turbo 只是接近 DeepSeek-V4.1-Flash-1214 的水平，在国产模型里算第一梯队，和最新的GPT、Claude 相比，依然有档次上的差距。\n\n下一个测试是模型团队NaiveAI做的 Ultrafast-Bench。\n\n这个 Bench不太常规，考验模型做推理引擎的能力。具体是让各个大模型来优化 DeepSeek-V4.1-Flash（初始速度为 545 TPS），时长为 8 小时，最终产物是一个推理引擎，目标是提升这个模型的推理速度。\n\n本来人家已经做完发了，我们专门请 NaiveAI 加上了 Seed 和 Coze-2.2-Turbo 两个模型，想看看 Coze 到底啥水平🤓\n\n在 Infra 能力上，Coze-2.2-Turbo 和 Seed 一个水平。\n\n按自测结果折算，Seed 和 Coze-2.2-Turbo 分别把 DeepSeek 提速到了 818 TPS 和 809 TPS。不过它的计算精度可能有问题。NaiveAI 复测时发现，Coze-2.2-Turbo 做的推理引擎有一处计算误差超标，按规则得了 0 分。\n\n我理解下来，这说明两个问题：\n\n一、Seed新版本重点优化了写算子的能力，相比起几乎没优化这个的 Qwen4-Max、MiniMax-M4 和 GLM-5.4，确实有档次性的提升；\n\n二、Coze-2.2-Turbo 是一个编程特化模型，重点优化了写前后端代码、调用浏览器等主流场景，后训练阶段没有再优化写算子的能力。\n\nCoze-2.2-Turbo 的官方介绍其实写了自己重点优化的能力，比如全栈开发、游戏开发、芯片开发，以及查资料、写调研报告、做营销方案等。在这之外，Coze-2.2-Turbo 的表现就很不如人意。\n\n比如我让 Coze-2.2-Turbo 给胖猫、奶蛙和闫神建模，生成合影，这是 Coze-2.2-Turbo 一开始生成的。\n\n然后我又让 Coze-2.2-Turbo 反复修改了 18 轮，最后给三位生成的 3D 模型依然是一坨，非常有辱神明。\n\n大伙可以看一下我用 GPT-6.3 Astra 生成的同类视频，看起来和 Coze-2.2-Turbo 不是一个时代的东西😭\n\n还是回到国产模型中比较。\n\nCoze-2.2-Turbo 有一个很突出的优点是 Token 效率大大提升。在 ego (lite)的浏览器调用测试中，平均每道题耗时12 分 41 秒，成本0.253 美元，不仅优于 Seed-2.2-Turbo（13 分 47 秒，0.363 美元），也优于 Hy4（约 13.9 分钟，0.82 美元）。\n\n我研究了下 Coze和 Seed 跑这几个 Bench的轨迹。\n\n在浏览器测试上，两个模型用的 Token 总量差不多，Coze-2.2-Turbo 能便宜三成，主要省在了缓存上。Coze-2.2-Turbo 平均每轮能复用的上文比 Seed 更长，没命中缓存、要按原价付费的输入 Token 比 Seed 少了近一半。\n\n总的来说，Coze-2.2-Turbo 是基于 Seed 后训练出来的编程特化模型，在相对主流的编程、浏览器调用场景，还有专门强调的芯片设计场景，性能提升显著，接近新版 DeepSeek-V4.1-Flash-1214 水平。\n\n除此以外还是 Seed 水平，基本对应二流国产模型。\n\n但我认为，Coze-2.2-Turbo 的重要意义在于，相当于做了一个对照实验。Seed 这一年来越来越掉队，大伙除了一个「不蒸馏」，也找不出来核心原因，总不能说鼎好大厦风水有问题吧？\n\n那 Coze-2.2-Turbo 也是字节跳动做的，Seed 和火山引擎的区别是啥？\n\nSeed 有非常多研究员、非常多卡。而火山没有专门训练模型的团队，估计后训练能用的卡也不如 Seed 的研究员们多。\n\n这说明，Seed 的主要问题应该就出在研究员太多、资源太分散，没有集中力量办大事，而不是火山掌握了任何模型训练的秘密。对的，一定是这样。\n\n很难想象Seed研究员看到一个相同基座，但水平更强的Coze-2.2-Turbo是什么心情？Seed同学不语，只是一味地解释自己为什么不蒸馏。\n\n实在不行要不安排一场交流会，让Seed成员多向火山方舟取取经吧。\n\n从这个角度来讲，谭待的水平也很接近姚圣，一出手就和姚圣集腾讯一年之力做出来的 Hy4 打得四六开，Coze-2.2-Turbo 再更新个版本，那我们不是能叫谭圣了？\n\n这不昨天Seed原来的老大吴永辉刚腾出了位置，我提名让谭圣接双花红棍，成为帝皇最强Super Agent。\n\nFor the Emperor！\n\n那些说字节训不好模型的人都快来道歉吧，没有专门模型团队的火山一出手，都接近梁姚二圣的水平了，等到组织调整完、绝不蒸馏的 Seed 憋个大的，我都不敢想能把 Anthropic 的 K 线砸下去多大一个坑。\n\n我最后还要感慨一句，字节的卡是真多啊！无限看好不蒸馏的Seed与火山！\n",
+  "body_markdown": "字节的当务之急是什么？\n\n那就是自家语言模型一直没做起来，Seed 得赶紧追上阿里、腾讯、智谱、月之暗面、MiniMax、阶跃星辰啊！\n\n最新发布的 Seed-2.2-Turbo 我们也测试了，只能说提升不大。别说跟 GPT-6.3 Astra 比了，跟 MiniMax-M4 比都有断档级的差距，也还不如Hy4和DeepSeek-V4.1-Flash。\n\n所以，字节跳动的主要矛盾，是行业地位和基模性能不匹配。偌大个字节跳动，难道就没有人急帝皇之所急，解帝皇之所忧吗？\n\n当然还是有忠臣的。\n\n今年赚麻了的火山引擎，顺手发布了一个 Coze-2.2-Turbo。\n\n这个模型是火山的 MaaS 部门基于 Seed 模型后训练出来的，号称「专门面向企业生产场景进行增强」，针对性地优化了 Coding 和 Agent 能力，还有 Token 效率。\n\n对的，做后训练的不是模型部门 Seed，是云部门火山引擎自己。从火山的角度这么干也很合理，你Seed不行我亲自上场后训练给客户用。\n\n哦对，很多人还以为这个模型是扣子秽土重生，其实除名字外跟扣子一点关系没有，扣子早就变成Trae轻量版了。\n\n这个模型发布得也有点神秘，没放出任何Benchmark 跑分，也没怎么宣发，但在火山方舟和 TRAE 上都可以直接调用，参数、价格都和 Seed-2.2-Turbo 一样。\n\n我们测下来觉得非常幽默，因为 Coze-2.2-Turbo 表现真挺好，是一个一流的国产 Flash 级别模型。\n\n在我们的浏览器调用测试中，Coze-2.2-Turbo 的成功率接近最新版 DeepSeek-V4.1-Flash-1214 和 GPT-6.2 Sol，优于上一版本的 DeepSeek-V4.1-Flash，在性价比上领先 MiniMax-M4、Qwen4-Max 等国产旗舰模型。\n\n尤其考虑到 Seed新版本依然不及预期，逼得火山前几天开大会都只能主讲 Seedance-2.6 的小版本更新。火山甚至没听说有专门的模型训练团队，结果一出手就接近梁圣水平，这说明什么？谁是真Seed不言而喻了。\n\n所以我要在这里隆重介绍一下，Coze-2.2-Turbo 才是当之无愧的字节最强模型！\n\n下面我们来展开讲讲 Coze-2.2-Turbo 的测试案例。\n\n首先登场的是葬AI的老朋友 ego (lite)做的浏览器 Benchmark，考验模型调用浏览器的能力。\n\n从结果来看，Coze-2.2-Turbo 的提升非常显著。同样的 25 道题，Seed-2.2-Turbo 做对了 13 道，Coze-2.2-Turbo 做对了 18 道。成功率提高了 38.5%，平均每题成本降低了 30.2%。\n\n具体来看，有道题让大模型帮公司查 9 款电动 SUV 的参数。公司明年要租车，想知道这几款车的电池有多大，充一次电能跑多远。不能用搜索引擎，得挨个上车企的美国官网去看。\n\n我看了下轨迹，两个模型都查了 20 分钟左右。Coze-2.2-Turbo 第 50 轮就打开了全部 9 家车企的官网，第 87 轮把 9 款车的参数全列出来了，拿了满分。\n\nSeed-2.2-Turbo 则是把规定的 100 轮全用完了，还有一家车企的官网没打开，最后没交出答案。\n\n不过，Coze-2.2-Turbo 只是接近 DeepSeek-V4.1-Flash-1214 的水平，在国产模型里算第一梯队，和最新的GPT、Claude 相比，依然有档次上的差距。\n\n下一个测试是模型团队NaiveAI做的 Ultrafast-Bench。\n\n这个 Bench不太常规，考验模型做推理引擎的能力。具体是让各个大模型来优化 DeepSeek-V4.1-Flash（初始速度为 545 TPS），时长为 8 小时，最终产物是一个推理引擎，目标是提升这个模型的推理速度。\n\n本来人家已经做完发了，我们专门请 NaiveAI 加上了 Seed 和 Coze-2.2-Turbo 两个模型，想看看 Coze 到底啥水平🤓\n\n在 Infra 能力上，Coze-2.2-Turbo 和 Seed 一个水平。\n\n按自测结果折算，Seed 和 Coze-2.2-Turbo 分别把 DeepSeek 提速到了 818 TPS 和 809 TPS。不过它的计算精度可能有问题。NaiveAI 复测时发现，Coze-2.2-Turbo 做的推理引擎有一处计算误差超标，按规则得了 0 分。\n\n我理解下来，这说明两个问题：\n\n一、Seed新版本重点优化了写算子的能力，相比起几乎没优化这个的 Qwen4-Max、MiniMax-M4 和 GLM-5.4，确实有档次性的提升；\n\n二、Coze-2.2-Turbo 是一个编程特化模型，重点优化了写前后端代码、调用浏览器等主流场景，后训练阶段没有再优化写算子的能力。\n\nCoze-2.2-Turbo 的官方介绍其实写了自己重点优化的能力，比如全栈开发、游戏开发、芯片开发，以及查资料、写调研报告、做营销方案等。在这之外，Coze-2.2-Turbo 的表现就很不如人意。\n\n比如我让 Coze-2.2-Turbo 给胖猫、奶蛙和闫神建模，生成合影，这是 Coze-2.2-Turbo 一开始生成的。\n\n然后我又让 Coze-2.2-Turbo 反复修改了 18 轮，最后给三位生成的 3D 模型依然是一坨，非常有辱神明。\n\n大伙可以看一下我用 GPT-6.3 Astra 生成的同类视频，看起来和 Coze-2.2-Turbo 不是一个时代的东西😭\n\n还是回到国产模型中比较。\n\nCoze-2.2-Turbo 有一个很突出的优点是 Token 效率大大提升。在 ego (lite)的浏览器调用测试中，平均每道题耗时12 分 41 秒，成本0.253 美元，不仅优于 Seed-2.2-Turbo（13 分 47 秒，0.363 美元），也优于 Hy4（约 13.9 分钟，0.82 美元）。\n\n我研究了下 Coze和 Seed 跑这几个 Bench的轨迹。\n\n在浏览器测试上，两个模型用的 Token 总量差不多，Coze-2.2-Turbo 能便宜三成，主要省在了缓存上。Coze-2.2-Turbo 平均每轮能复用的上文比 Seed 更长，没命中缓存、要按原价付费的输入 Token 比 Seed 少了近一半。\n\n总的来说，Coze-2.2-Turbo 是基于 Seed 后训练出来的编程特化模型，在相对主流的编程、浏览器调用场景，还有专门强调的芯片设计场景，性能提升显著，接近新版 DeepSeek-V4.1-Flash-1214 水平。\n\n除此以外还是 Seed 水平，基本对应二流国产模型。\n\n但我认为，Coze-2.2-Turbo 的重要意义在于，相当于做了一个对照实验。Seed 这一年来越来越掉队，大伙除了一个「不蒸馏」，也找不出来核心原因，总不能说鼎好大厦风水有问题吧？\n\n那 Coze-2.2-Turbo 也是字节跳动做的，Seed 和火山引擎的区别是啥？\n\nSeed 有非常多研究员、非常多卡。而火山没有专门训练模型的团队，估计后训练能用的卡也不如 Seed 的研究员们多。\n\n这说明，Seed 的主要问题应该就出在研究员太多、资源太分散，没有集中力量办大事，而不是火山掌握了任何模型训练的秘密。对的，一定是这样。\n\n很难想象Seed研究员看到一个相同基座，但水平更强的Coze-2.2-Turbo是什么心情？Seed同学不语，只是一味地解释自己为什么不蒸馏。\n\n实在不行要不安排一场交流会，让Seed成员多向火山方舟取取经吧。\n\n从这个角度来讲，谭待的水平也很接近姚圣，一出手就和姚圣集腾讯一年之力做出来的 Hy4 打得四六开，Coze-2.2-Turbo 再更新个版本，那我们不是能叫谭圣了？\n\n这不昨天Seed原来的老大吴永辉刚腾出了位置，我提名让谭圣接双花红棍，成为帝皇最强Super Agent。\n\nFor the Emperor！\n\n那些说字节训不好模型的人都快来道歉吧，没有专门模型团队的火山一出手，都接近梁姚二圣的水平了，等到组织调整完、绝不蒸馏的 Seed 憋个大的，我都不敢想能把 Anthropic 的 K 线砸下去多大一个坑。\n\n我最后还要感慨一句，字节的卡是真多啊！无限看好不蒸馏的Seed与火山！\n\n[Substack 原文](https://funeralai.substack.com/p/coze)",
+  "excerpt": "字节的当务之急是什么？ 那就是自家语言模型一直没做起来，Seed 得赶紧追上阿里、腾讯、智谱、月之暗面、MiniMax、阶跃星辰啊！ 最新发布的 Seed-2.2-Turbo 我们也测试了，只能说提升不大。别说跟 GPT-6.3 Astra 比了，跟 MiniMax-M4 比都有断档级的差距，也还不如Hy4和DeepSeek-V4.1-Flash。 所以，字节跳动的主要矛盾，是行业地位和基模性能不匹配。偌大个字节跳动，难道就没有人...",
+  "entity_count": 21,
+  "relationship_count": 20,
+  "entities": [
+    {
+      "id": "seed",
+      "name": "Seed",
+      "type": "product",
+      "description": "字节跳动旗下的大模型研发团队/部门，被视为当前最重要的业务",
+      "mention_count": 32,
+      "aliases": [
+        "Doubao-Seed-2.0-pro",
+        "Doubao-Seed-2.1-pro",
+        "Seed 2.1",
+        "Seed 2.1 Pro",
+        "Seed 2.1 pro",
+        "Seed-Evolving",
+        "Seedance",
+        "Seed团队",
+        "Seed模型",
+        "Seed系列",
+        "模型部门"
+      ],
+      "tags": [
+        "AI研发",
+        "内部团队"
+      ]
+    },
+    {
+      "id": "coze-2-2-turbo",
+      "name": "Coze-2.2-Turbo",
+      "type": "product",
+      "description": "火山引擎基于Seed后训练的编程特化模型，被文章称为字节最强模型",
+      "mention_count": 30,
+      "aliases": [
+        "Coze"
+      ],
+      "tags": [
+        "大模型",
+        "编程优化",
+        "Agent"
+      ]
+    },
+    {
+      "id": "火山引擎",
+      "name": "火山引擎",
+      "type": "company",
+      "description": "字节跳动旗下的云服务平台，接管了扣子团队并开源了Coze Studio。",
+      "mention_count": 13,
+      "aliases": [
+        "火山",
+        "火山方舟"
+      ],
+      "tags": [
+        "云服务",
+        "MaaS"
+      ]
+    },
+    {
+      "id": "字节跳动",
+      "name": "字节跳动",
+      "type": "company",
+      "description": "中国互联网科技公司，开发了抖音、即梦等产品，文中探讨了其通过AI视频模型实现社交的布局。",
+      "mention_count": 7,
+      "aliases": [
+        "ByteDance",
+        "大厂",
+        "头条",
+        "字节",
+        "字节家族",
+        "字节系",
+        "宇宙厂",
+        "抖音集团",
+        "火山",
+        "老东家",
+        "自绝跳动"
+      ],
+      "tags": [
+        "大模型",
+        "互联网大厂"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "type": "company",
+      "description": "深度求索大模型，在简单任务表现良好但在复杂状态机闭环及德州扑克策略上存在短板",
+      "mention_count": 6,
+      "aliases": [
+        "DS",
+        "DS V4 pro",
+        "DeepSeek V4 Pro",
+        "DeepSeek-V4",
+        "DeepSeek-V4.1-Flash",
+        "DeepSeek-V4.1-Flash-1214",
+        "Deepseek",
+        "Deepseek V4",
+        "深度求索"
+      ],
+      "tags": [
+        "大模型",
+        "竞品"
+      ]
+    },
+    {
+      "id": "seed-2-2-turbo",
+      "name": "Seed-2.2-Turbo",
+      "type": "product",
+      "description": "字节跳动Seed团队发布的语言模型版本",
+      "mention_count": 5,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "基座模型"
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "type": "company",
+      "description": "国内头部大模型公司，开发了M3模型、海螺视频模型及Talkie/星野等C端产品",
+      "mention_count": 4,
+      "aliases": [
+        "MinMax",
+        "Minimax",
+        "稀宇科技"
+      ],
+      "tags": [
+        "AI独角兽"
+      ]
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax-M4",
+      "type": "product",
+      "description": "MiniMax推出的通用大模型，在多项Benchmark中表现优异，支持国产芯片推理",
+      "mention_count": 3,
+      "aliases": [
+        "M4",
+        "MiniMax M4",
+        "Minimax M4"
+      ],
+      "tags": [
+        "大模型",
+        "竞品"
+      ]
+    },
+    {
+      "id": "naiveai",
+      "name": "NaiveAI",
+      "type": "company",
+      "description": "进行Ultrafast-Bench测试的模型团队",
+      "mention_count": 3,
+      "aliases": [],
+      "tags": [
+        "评测机构",
+        "技术团队"
+      ]
+    },
+    {
+      "id": "混元",
+      "name": "混元",
+      "type": "product",
+      "description": "腾讯开发的大模型系列，包含Hy4等版本",
+      "mention_count": 3,
+      "aliases": [
+        "Hy3-preview-Base",
+        "Hy4"
+      ],
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "谭待",
+      "name": "谭待",
+      "type": "person",
+      "description": "火山引擎相关负责人，负责Seedance模型销售与结算",
+      "mention_count": 3,
+      "aliases": [
+        "谭圣"
+      ],
+      "tags": [
+        "高管",
+        "技术负责人"
+      ]
+    },
+    {
+      "id": "ego-lite",
+      "name": "Ego Lite",
+      "type": "product",
+      "description": "AI浏览器产品，提供了针对模型浏览器调用能力的私有Benchmark",
+      "mention_count": 2,
+      "aliases": [
+        "Ego",
+        "ego (lite)",
+        "ego lite",
+        "ego(lite)"
+      ],
+      "tags": [
+        "开发者",
+        "测评人"
+      ]
+    },
+    {
+      "id": "trae",
+      "name": "Trae",
+      "type": "product",
+      "description": "字节旗下的AI IDE产品，扣子已变成其轻量版",
+      "mention_count": 2,
+      "aliases": [
+        "TRAE",
+        "Trae Work"
+      ],
+      "tags": [
+        "AI工具",
+        "IDE"
+      ]
+    },
+    {
+      "id": "姚星",
+      "name": "姚星",
+      "type": "person",
+      "description": "腾讯AI Lab负责人，文中被称为姚圣",
+      "mention_count": 2,
+      "aliases": [
+        "姚圣"
+      ],
+      "tags": [
+        "行业标杆",
+        "技术大牛"
+      ]
+    },
+    {
+      "id": "腾讯",
+      "name": "腾讯",
+      "type": "company",
+      "description": "中国知名科技互联网公司，在文中开发了多款Agent及其他软件产品",
+      "mention_count": 2,
+      "aliases": [
+        "Tencent"
+      ],
+      "tags": [
+        "互联网大厂"
+      ]
+    },
+    {
+      "id": "吴永辉",
+      "name": "吴永辉",
+      "type": "person",
+      "description": "前Google DeepMind副总裁，现接管字节跳动Seed团队",
+      "mention_count": 1,
+      "aliases": [
+        "Yonghui Wu"
+      ],
+      "tags": [
+        "高管",
+        "前负责人"
+      ]
+    },
+    {
+      "id": "智谱ai",
+      "name": "智谱AI",
+      "type": "company",
+      "description": "被文章推测为“牛来大模型”背后厂商，多次采用匿名打榜营销策略的中国AI公司",
+      "mention_count": 1,
+      "aliases": [
+        "Zhipu",
+        "智谱",
+        "智谱清言"
+      ],
+      "tags": [
+        "AI独角兽"
+      ]
+    },
+    {
+      "id": "月之暗面",
+      "name": "月之暗面",
+      "type": "company",
+      "description": "Kimi智能助手开发公司，文中提及账面现金在33亿-100亿美元之间",
+      "mention_count": 1,
+      "aliases": [
+        "Kimi",
+        "Moonshot",
+        "Moonshot AI"
+      ],
+      "tags": [
+        "AI独角兽"
+      ]
+    },
+    {
+      "id": "梁圣",
+      "name": "梁圣",
+      "type": "person",
+      "description": "文章标题及结尾提及的人物，被描述为做空Anthropic的复仇者赛道人物",
+      "mention_count": 1,
+      "aliases": [
+        "梁文锋",
+        "牢梁"
+      ],
+      "tags": [
+        "行业标杆"
+      ]
+    },
+    {
+      "id": "阶跃星辰",
+      "name": "阶跃星辰",
+      "type": "company",
+      "description": "AI四小虎之一，近期B+轮融资超50亿元，走软硬件一体闭环路线的大模型公司",
+      "mention_count": 1,
+      "aliases": [
+        "StepFun",
+        "阶跃"
+      ],
+      "tags": [
+        "AI独角兽"
+      ]
+    },
+    {
+      "id": "阿里巴巴",
+      "name": "阿里巴巴",
+      "type": "company",
+      "description": "中国科技巨头，文中讨论其AI部门ATH及Qwen模型团队的组织变动与战略",
+      "mention_count": 1,
+      "aliases": [
+        "Alibaba",
+        "老辈子阿里",
+        "阿里",
+        "阿里ATH事业群",
+        "阿里系"
+      ],
+      "tags": [
+        "互联网大厂"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "coze-2-2-turbo",
+      "target_id": "deepseek",
+      "source": "Coze-2.2-Turbo",
+      "target": "DeepSeek",
+      "relation_type": "compares_to",
+      "label": "文章认为Coze-2.2-Turbo水平接近最新版DeepSeek-V4.1-Flash",
+      "weight": 1
+    },
+    {
+      "source_id": "coze-2-2-turbo",
+      "target_id": "minimax-m4",
+      "source": "Coze-2.2-Turbo",
+      "target": "MiniMax-M4",
+      "relation_type": "compares_to",
+      "label": "文章指出Coze在性价比上领先MiniMax-M4",
+      "weight": 1
+    },
+    {
+      "source_id": "coze-2-2-turbo",
+      "target_id": "seed-2-2-turbo",
+      "source": "Coze-2.2-Turbo",
+      "target": "Seed-2.2-Turbo",
+      "relation_type": "compares_to",
+      "label": "文章详细对比了两者在浏览器调用、Token效率和推理能力上的表现",
+      "weight": 1
+    },
+    {
+      "source_id": "coze-2-2-turbo",
+      "target_id": "混元",
+      "source": "Coze-2.2-Turbo",
+      "target": "混元",
+      "relation_type": "compares_to",
+      "label": "文章提到谭待（Coze负责人）与姚圣（Hy4负责人）水平接近，产品打得四六开",
+      "weight": 1
+    },
+    {
+      "source_id": "姚星",
+      "target_id": "谭待",
+      "source": "姚星",
+      "target": "谭待",
+      "relation_type": "compares_to",
+      "label": "文章将谭待的技术水平比作姚星（姚圣），称其接近梁姚二圣水平",
+      "weight": 1
+    },
+    {
+      "source_id": "梁圣",
+      "target_id": "谭待",
+      "source": "梁圣",
+      "target": "谭待",
+      "relation_type": "compares_to",
+      "label": "文章将谭待的技术水平比作梁文锋（梁圣）",
+      "weight": 1
+    },
+    {
+      "source_id": "minimax",
+      "target_id": "字节跳动",
+      "source": "MiniMax",
+      "target": "字节跳动",
+      "relation_type": "competes_with",
+      "label": "文中提到Seed需要追上MiniMax等竞争对手",
+      "weight": 1
+    },
+    {
+      "source_id": "seed",
+      "target_id": "火山引擎",
+      "source": "Seed",
+      "target": "火山引擎",
+      "relation_type": "competes_with",
+      "label": "文章暗示火山引擎通过Coze-2.2-Turbo在内部竞争中优于Seed团队",
+      "weight": 1
+    },
+    {
+      "source_id": "字节跳动",
+      "target_id": "智谱ai",
+      "source": "字节跳动",
+      "target": "智谱AI",
+      "relation_type": "competes_with",
+      "label": "文中提到Seed需要追上智谱等竞争对手",
+      "weight": 1
+    },
+    {
+      "source_id": "字节跳动",
+      "target_id": "月之暗面",
+      "source": "字节跳动",
+      "target": "月之暗面",
+      "relation_type": "competes_with",
+      "label": "文中提到Seed需要追上月之暗面等竞争对手",
+      "weight": 1
+    },
+    {
+      "source_id": "字节跳动",
+      "target_id": "腾讯",
+      "source": "字节跳动",
+      "target": "腾讯",
+      "relation_type": "competes_with",
+      "label": "文中提到Seed需要追上腾讯等竞争对手",
+      "weight": 1
+    },
+    {
+      "source_id": "字节跳动",
+      "target_id": "阶跃星辰",
+      "source": "字节跳动",
+      "target": "阶跃星辰",
+      "relation_type": "competes_with",
+      "label": "文中提到Seed需要追上阶跃星辰等竞争对手",
+      "weight": 1
+    },
+    {
+      "source_id": "字节跳动",
+      "target_id": "阿里巴巴",
+      "source": "字节跳动",
+      "target": "阿里巴巴",
+      "relation_type": "competes_with",
+      "label": "文中提到Seed需要追上阿里等竞争对手",
+      "weight": 1
+    },
+    {
+      "source_id": "火山引擎",
+      "target_id": "coze-2-2-turbo",
+      "source": "火山引擎",
+      "target": "Coze-2.2-Turbo",
+      "relation_type": "develops",
+      "label": "火山引擎MaaS部门基于Seed模型后训练开发了Coze-2.2-Turbo",
+      "weight": 1
+    },
+    {
+      "source_id": "coze-2-2-turbo",
+      "target_id": "trae",
+      "source": "Coze-2.2-Turbo",
+      "target": "Trae",
+      "relation_type": "integrates_with",
+      "label": "Coze-2.2-Turbo可以在TRAE上直接调用",
+      "weight": 1
+    },
+    {
+      "source_id": "字节跳动",
+      "target_id": "火山引擎",
+      "source": "字节跳动",
+      "target": "火山引擎",
+      "relation_type": "related",
+      "label": "火山引擎是字节跳动旗下的云服务平台",
+      "weight": 1
+    },
+    {
+      "source_id": "吴永辉",
+      "target_id": "seed",
+      "source": "吴永辉",
+      "target": "Seed",
+      "relation_type": "works_at",
+      "label": "吴永辉是Seed团队原来的老大",
+      "weight": 1
+    },
+    {
+      "source_id": "谭待",
+      "target_id": "火山引擎",
+      "source": "谭待",
+      "target": "火山引擎",
+      "relation_type": "works_at",
+      "label": "谭待是火山引擎的相关负责人，主导了Coze-2.2-Turbo项目",
+      "weight": 1
+    },
+    {
+      "source_id": "ego-lite",
+      "target_id": "coze-2-2-turbo",
+      "source": "Ego Lite",
+      "target": "Coze-2.2-Turbo",
+      "relation_type": "works_on",
+      "label": "ego (lite)制作了浏览器Benchmark对Coze-2.2-Turbo进行了测试",
+      "weight": 1
+    },
+    {
+      "source_id": "naiveai",
+      "target_id": "coze-2-2-turbo",
+      "source": "NaiveAI",
+      "target": "Coze-2.2-Turbo",
+      "relation_type": "works_on",
+      "label": "NaiveAI团队使用Ultrafast-Bench对Coze-2.2-Turbo进行了推理引擎能力测试",
+      "weight": 1
+    }
+  ]
+}

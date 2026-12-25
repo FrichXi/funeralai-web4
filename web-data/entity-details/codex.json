@@ -254,7 +254,7 @@
       }
     ],
     "degree": 46,
-    "composite_weight": 0.3664
+    "composite_weight": 0.3506
   },
   "links": [
     {
@@ -1289,6 +1289,21 @@
   "suggested_edges": [
     {
       "source": "codex",
+      "target": "qwen",
+      "score": 0.773,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "027",
+        "029",
+        "066",
+        "076",
+        "103"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "codex",
       "target": "deepseek",
       "score": 0.7395,
       "suggested_relation_type": "related",
@@ -1314,21 +1329,6 @@
         "105",
         "109",
         "136"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "codex",
-      "target": "qwen",
-      "score": 0.723,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 7 篇文章；共享 5 个邻居",
-      "evidence_article_ids": [
-        "027",
-        "029",
-        "066",
-        "076",
-        "103"
       ],
       "status": "suggested"
     },

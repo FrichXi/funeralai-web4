@@ -1,0 +1,74 @@
+{
+  "node": {
+    "id": "姚星",
+    "name": "姚星",
+    "type": "person",
+    "description": "腾讯AI Lab负责人，文中被称为姚圣",
+    "mention_count": 2,
+    "article_count": 1,
+    "aliases": [
+      "姚圣"
+    ],
+    "tags": [
+      "技术大牛",
+      "行业标杆"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 2
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0181
+  },
+  "links": [
+    {
+      "source": "姚星",
+      "target": "谭待",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将谭待的技术水平比作姚星（姚圣），称其接近梁姚二圣水平",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文章将谭待的技术水平比作姚星（姚圣），称其接近梁姚二圣水平",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "谭待",
+      "target": "姚星",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文章将谭待的技术水平比作姚星（姚圣），称其接近梁姚二圣水平",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

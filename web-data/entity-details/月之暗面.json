@@ -4,8 +4,8 @@
     "name": "月之暗面",
     "type": "company",
     "description": "Kimi智能助手开发公司，文中提及账面现金在33亿-100亿美元之间",
-    "mention_count": 35,
-    "article_count": 7,
+    "mention_count": 36,
+    "article_count": 8,
     "aliases": [
       "Kimi",
       "Moonshot",
@@ -13,6 +13,7 @@
     ],
     "tags": [
       "AI公司",
+      "AI独角兽",
       "四小龙",
       "国产大模型公司",
       "大模型",
@@ -21,8 +22,8 @@
       "大模型厂商",
       "算力采购"
     ],
-    "references": 7,
-    "source_article_count": 7,
+    "references": 8,
+    "source_article_count": 8,
     "source_articles": [
       {
         "article_id": "168",
@@ -50,6 +51,15 @@
         "permalink": "/articles/162",
         "markdown_link": "articles/162_2026-10-30_葬爱咸鱼_开源模型亟需另开一桌.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 1
       },
       {
         "article_id": "173",
@@ -88,8 +98,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 31,
-    "composite_weight": 0.2286
+    "degree": 33,
+    "composite_weight": 0.2346
   },
   "links": [
     {
@@ -234,6 +244,32 @@
       "evidences": []
     },
     {
+      "source": "字节跳动",
+      "target": "月之暗面",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Seed需要追上月之暗面等竞争对手",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上月之暗面等竞争对手",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "智谱ai",
       "target": "月之暗面",
       "relation_type": "competes_with",
@@ -278,6 +314,19 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "月之暗面和MiniMax都是国内AI大模型公司",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "月之暗面",
+      "target": "字节跳动",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Seed需要追上月之暗面等竞争对手",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -835,24 +884,25 @@
     {
       "source": "月之暗面",
       "target": "阿里巴巴",
-      "score": 0.4955,
+      "score": 0.6226,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 2 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 3 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
         "103",
-        "168"
+        "168",
+        "195"
       ],
       "status": "suggested"
     },
     {
-      "source": "claude",
-      "target": "月之暗面",
-      "score": 0.4349,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 4 个邻居",
+      "source": "月之暗面",
+      "target": "阶跃星辰",
+      "score": 0.4761,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 2 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
-        "036",
-        "103"
+        "162",
+        "195"
       ],
       "status": "suggested"
     }

@@ -179,7 +179,7 @@
       }
     ],
     "degree": 23,
-    "composite_weight": 0.2239
+    "composite_weight": 0.2141
   },
   "links": [
     {
@@ -792,9 +792,24 @@
   ],
   "suggested_edges": [
     {
+      "source": "字节跳动",
+      "target": "沐秋",
+      "score": 0.6956,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 5 篇文章；共享 5 个邻居",
+      "evidence_article_ids": [
+        "155",
+        "160",
+        "182",
+        "186",
+        "191"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "minimax",
       "target": "沐秋",
-      "score": 0.6448,
+      "score": 0.6446,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -802,21 +817,6 @@
         "131",
         "162",
         "182"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "字节跳动",
-      "target": "沐秋",
-      "score": 0.6339,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "155",
-        "160",
-        "182",
-        "186",
-        "191"
       ],
       "status": "suggested"
     },

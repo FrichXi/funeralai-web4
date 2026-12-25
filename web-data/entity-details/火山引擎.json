@@ -4,23 +4,34 @@
     "name": "火山引擎",
     "type": "company",
     "description": "字节跳动旗下的云服务平台，接管了扣子团队并开源了Coze Studio。",
-    "mention_count": 24,
-    "article_count": 9,
+    "mention_count": 37,
+    "article_count": 10,
     "aliases": [
-      "火山"
+      "火山",
+      "火山方舟"
     ],
     "tags": [
       "API",
       "KA",
+      "MaaS",
       "To B",
       "云平台",
       "云服务",
       "算力平台",
       "算力提供商"
     ],
-    "references": 9,
-    "source_article_count": 9,
+    "references": 10,
+    "source_article_count": 10,
     "source_articles": [
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 13
+      },
       {
         "article_id": "065",
         "title": "豆包有Seed，火山有种",
@@ -103,10 +114,49 @@
         "mention_count": 1
       }
     ],
-    "degree": 16,
-    "composite_weight": 0.1228
+    "degree": 19,
+    "composite_weight": 0.1618
   },
   "links": [
+    {
+      "source": "seed",
+      "target": "火山引擎",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文章暗示火山引擎通过Coze-2.2-Turbo在内部竞争中优于Seed团队",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文章暗示火山引擎通过Coze-2.2-Turbo在内部竞争中优于Seed团队",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "火山引擎",
+      "target": "seed",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文章暗示火山引擎通过Coze-2.2-Turbo在内部竞争中优于Seed团队",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "火山引擎",
       "target": "腾讯云",
@@ -302,6 +352,32 @@
     },
     {
       "source": "火山引擎",
+      "target": "coze-2-2-turbo",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "火山引擎MaaS部门基于Seed模型后训练开发了Coze-2.2-Turbo",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "火山引擎MaaS部门基于Seed模型后训练开发了Coze-2.2-Turbo",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "火山引擎",
       "target": "coze-studio",
       "relation_type": "develops",
       "type": "develops",
@@ -462,15 +538,26 @@
       "relation_type": "works_at",
       "type": "works_at",
       "label": "谭待是火山引擎的老板/负责人",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "165",
-        "181"
+        "181",
+        "195"
       ],
       "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "谭待是火山引擎的相关负责人，主导了Coze-2.2-Turbo项目",
+          "weight": 1
+        },
         {
           "article_id": "181",
           "title": "即梦张楠卸任，最伤心的是LibTV",
@@ -498,7 +585,7 @@
     {
       "source": "火山引擎",
       "target": "豆包",
-      "score": 0.5838,
+      "score": 0.5835,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -513,13 +600,27 @@
     {
       "source": "火山引擎",
       "target": "腾讯",
-      "score": 0.475,
+      "score": 0.5448,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "071",
         "106",
-        "181"
+        "181",
+        "195"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "minimax",
+      "target": "火山引擎",
+      "score": 0.4998,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
+      "evidence_article_ids": [
+        "057",
+        "110",
+        "195"
       ],
       "status": "suggested"
     },
@@ -533,18 +634,6 @@
         "040",
         "106",
         "165"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "扣子",
-      "target": "火山引擎",
-      "score": 0.4373,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 2 篇文章；共享 2 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "017",
-        "071"
       ],
       "status": "suggested"
     }

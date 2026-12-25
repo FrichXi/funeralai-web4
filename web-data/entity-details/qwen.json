@@ -327,7 +327,7 @@
       }
     ],
     "degree": 63,
-    "composite_weight": 0.561
+    "composite_weight": 0.5348
   },
   "links": [
     {
@@ -1771,9 +1771,9 @@
     {
       "source": "codex",
       "target": "qwen",
-      "score": 0.723,
+      "score": 0.773,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 7 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "027",
         "029",
@@ -1814,17 +1814,17 @@
       "status": "suggested"
     },
     {
-      "source": "manus",
+      "source": "anthropic",
       "target": "qwen",
-      "score": 0.6404,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 6 篇文章；共享 4 个邻居",
+      "score": 0.6473,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 6 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "019",
-        "049",
-        "055",
         "060",
-        "076"
+        "066",
+        "099",
+        "103",
+        "105"
       ],
       "status": "suggested"
     }

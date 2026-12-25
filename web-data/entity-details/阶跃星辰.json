@@ -4,8 +4,8 @@
     "name": "阶跃星辰",
     "type": "company",
     "description": "AI四小虎之一，近期B+轮融资超50亿元，走软硬件一体闭环路线的大模型公司",
-    "mention_count": 117,
-    "article_count": 20,
+    "mention_count": 118,
+    "article_count": 21,
     "aliases": [
       "StepFun",
       "阶跃"
@@ -18,6 +18,7 @@
       "AI四小虎",
       "AI四小龙",
       "AI手机",
+      "AI独角兽",
       "ToB定制",
       "ToG",
       "to G",
@@ -27,8 +28,8 @@
       "智能体",
       "软硬件一体"
     ],
-    "references": 20,
-    "source_article_count": 20,
+    "references": 21,
+    "source_article_count": 21,
     "source_articles": [
       {
         "article_id": "159",
@@ -110,6 +111,15 @@
         "permalink": "/articles/109",
         "markdown_link": "articles/109_2026-06-23_沐秋_智谱与Anthropic是母凭子贵.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 1
       },
       {
         "article_id": "175",
@@ -211,8 +221,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 62,
-    "composite_weight": 0.4768
+    "degree": 64,
+    "composite_weight": 0.4715
   },
   "links": [
     {
@@ -648,6 +658,32 @@
       ]
     },
     {
+      "source": "字节跳动",
+      "target": "阶跃星辰",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Seed需要追上阶跃星辰等竞争对手",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "195"
+      ],
+      "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上阶跃星辰等竞争对手",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "小米",
       "target": "阶跃星辰",
       "relation_type": "competes_with",
@@ -842,6 +878,19 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为国内大模型领域的AI六小虎，存在行业竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "阶跃星辰",
+      "target": "字节跳动",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Seed需要追上阶跃星辰等竞争对手",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -1709,6 +1758,32 @@
       "status": "suggested"
     },
     {
+      "source": "seed",
+      "target": "阶跃星辰",
+      "score": 0.646,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 6 个邻居",
+      "evidence_article_ids": [
+        "110",
+        "195"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "阶跃星辰",
+      "target": "阿里巴巴",
+      "score": 0.6278,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 5 个邻居",
+      "evidence_article_ids": [
+        "049",
+        "137",
+        "175",
+        "195"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "claude",
       "target": "阶跃星辰",
       "score": 0.6132,
@@ -1720,34 +1795,6 @@
         "029",
         "030",
         "049"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "阶跃星辰",
-      "target": "马斯克",
-      "score": 0.6127,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 3 篇文章；共享 4 个邻居",
-      "evidence_article_ids": [
-        "123",
-        "134",
-        "155"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "美团",
-      "target": "阶跃星辰",
-      "score": 0.5898,
-      "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
-      "evidence_article_ids": [
-        "116",
-        "137",
-        "155",
-        "159",
-        "175"
       ],
       "status": "suggested"
     }

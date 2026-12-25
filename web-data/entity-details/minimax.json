@@ -4,8 +4,8 @@
     "name": "MiniMax",
     "type": "company",
     "description": "国内头部大模型公司，开发了M3模型、海螺视频模型及Talkie/星野等C端产品",
-    "mention_count": 343,
-    "article_count": 44,
+    "mention_count": 347,
+    "article_count": 45,
     "aliases": [
       "MinMax",
       "Minimax",
@@ -17,6 +17,7 @@
       "AI四小虎",
       "AI四小龙",
       "AI大模型",
+      "AI独角兽",
       "AI视频",
       "AI视频生成",
       "AI陪伴",
@@ -49,8 +50,8 @@
       "视频生成",
       "视频生成模型"
     ],
-    "references": 44,
-    "source_article_count": 44,
+    "references": 45,
+    "source_article_count": 45,
     "source_articles": [
       {
         "article_id": "117",
@@ -195,6 +196,15 @@
         "permalink": "/articles/057",
         "markdown_link": "articles/057_2026-01-26_葬爱咸鱼_AI四小虎进入狠活大赛.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "195",
+        "title": "隆重介绍字节最强模型 Coze",
+        "date": "2026-12-25",
+        "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "permalink": "/articles/195",
+        "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+        "mention_count": 4
       },
       {
         "article_id": "190",
@@ -450,7 +460,7 @@
       }
     ],
     "degree": 68,
-    "composite_weight": 0.76
+    "composite_weight": 0.7355
   },
   "links": [
     {
@@ -1363,14 +1373,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中将MiniMax与字节Seed进行路线对比，且MiniMax资源全面不如Seed但试图另开一桌，存在竞争/对标关系",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "183"
+        "183",
+        "195"
       ],
       "evidences": [
+        {
+          "article_id": "195",
+          "title": "隆重介绍字节最强模型 Coze",
+          "permalink": "/articles/195",
+          "markdown_link": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "path": "articles/195_2026-12-25_葬爱咸鱼_隆重介绍字节最强模型 Coze.md",
+          "date": "2026-12-25",
+          "label": "文中提到Seed需要追上MiniMax等竞争对手",
+          "weight": 1
+        },
         {
           "article_id": "183",
           "title": "MiniMax复活",
@@ -2427,7 +2448,7 @@
     {
       "source": "minimax",
       "target": "豆包",
-      "score": 0.7675,
+      "score": 0.7672,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -2442,7 +2463,7 @@
     {
       "source": "minimax",
       "target": "seedance",
-      "score": 0.7071,
+      "score": 0.707,
       "suggested_relation_type": "related",
       "reason": "共同出现于 8 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
@@ -2470,23 +2491,9 @@
       "status": "suggested"
     },
     {
-      "source": "glm",
-      "target": "minimax",
-      "score": 0.6458,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 5 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "049",
-        "105",
-        "109",
-        "110"
-      ],
-      "status": "suggested"
-    },
-    {
       "source": "minimax",
       "target": "沐秋",
-      "score": 0.6448,
+      "score": 0.6446,
       "suggested_relation_type": "related",
       "reason": "共同出现于 4 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2494,6 +2501,20 @@
         "131",
         "162",
         "182"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "minimax",
+      "target": "tripo",
+      "score": 0.6255,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "100",
+        "152",
+        "163",
+        "164"
       ],
       "status": "suggested"
     }
