@@ -1,0 +1,72 @@
+{
+  "node": {
+    "id": "fireworks-ai",
+    "name": "Fireworks AI",
+    "type": "company",
+    "description": "美国的后训练平台，拥有闭源推理优化方案",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "后训练",
+      "推理优化"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "196",
+        "title": "发一个超快的benchmark",
+        "date": "2026-12-26",
+        "path": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+        "permalink": "/articles/196",
+        "markdown_link": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0159
+  },
+  "links": [
+    {
+      "source": "fireworks-ai",
+      "target": "naiveai",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Fireworks AI有类似的推理优化工作，但为纯闭源方案，与NaiveAI的开源路线形成对比",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "196"
+      ],
+      "evidences": [
+        {
+          "article_id": "196",
+          "title": "发一个超快的benchmark",
+          "permalink": "/articles/196",
+          "markdown_link": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+          "path": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+          "date": "2026-12-26",
+          "label": "Fireworks AI有类似的推理优化工作，但为纯闭源方案，与NaiveAI的开源路线形成对比",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "naiveai",
+      "target": "fireworks-ai",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "Fireworks AI有类似的推理优化工作，但为纯闭源方案，与NaiveAI的开源路线形成对比",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
+  "suggested_edges": []
+}

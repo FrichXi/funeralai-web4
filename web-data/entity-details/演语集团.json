@@ -1,0 +1,85 @@
+{
+  "node": {
+    "id": "演语集团",
+    "name": "演语集团",
+    "type": "company",
+    "description": "陈冕创立的公司主体，获得了DST投资",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "AI应用",
+      "短剧"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "197",
+        "title": "冕学第一课",
+        "date": "2026-12-28",
+        "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "permalink": "/articles/197",
+        "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 2,
+    "composite_weight": 0.0159
+  },
+  "links": [
+    {
+      "source": "演语集团",
+      "target": "libtv",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "LibTV是演语集团（陈冕）开发的核心产品",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "197"
+      ],
+      "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "LibTV是演语集团（陈冕）开发的核心产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "陈冕",
+      "target": "演语集团",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "文中明确提到“冕神创业”、“演语集团拿DST投资”，确认创始关系",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "197"
+      ],
+      "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "文中明确提到“冕神创业”、“演语集团拿DST投资”，确认创始关系",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

@@ -3,10 +3,11 @@
     "id": "deepseek-v4-1-flash",
     "name": "DeepSeek-V4.1-Flash",
     "type": "product",
-    "description": "DeepSeek推出的模型版本，文中认为其卡住了快好省的生态位",
-    "mention_count": 17,
-    "article_count": 4,
+    "description": "DeepSeek推出的开源模型，作为Ultrafast-Bench的优化对象",
+    "mention_count": 27,
+    "article_count": 5,
     "aliases": [
+      "DeepSeek",
       "DeepSeek Flash",
       "DeepSeek V4.1 Flash",
       "DeepSeek v4.1 flash",
@@ -17,13 +18,24 @@
       "Flash模型",
       "国产大模型",
       "大模型",
+      "开源模型",
+      "推理引擎",
       "推理模型",
       "竞品",
       "高性价比"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
+      {
+        "article_id": "196",
+        "title": "发一个超快的benchmark",
+        "date": "2026-12-26",
+        "path": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+        "permalink": "/articles/196",
+        "markdown_link": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+        "mention_count": 10
+      },
       {
         "article_id": "195",
         "title": "隆重介绍字节最强模型 Coze",
@@ -61,8 +73,8 @@
         "mention_count": 2
       }
     ],
-    "degree": 11,
-    "composite_weight": 0.0991
+    "degree": 13,
+    "composite_weight": 0.1292
   },
   "links": [
     {
@@ -171,6 +183,32 @@
     },
     {
       "source": "deepseek-v4-1-flash",
+      "target": "kimi-k3-1-pro",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者成绩接近，Kimi为809 TPS，DeepSeek为836 TPS",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "196"
+      ],
+      "evidences": [
+        {
+          "article_id": "196",
+          "title": "发一个超快的benchmark",
+          "permalink": "/articles/196",
+          "markdown_link": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+          "path": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+          "date": "2026-12-26",
+          "label": "两者成绩接近，Kimi为809 TPS，DeepSeek为836 TPS",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "deepseek-v4-1-flash",
       "target": "文心一言",
       "relation_type": "compares_to",
       "type": "compares_to",
@@ -201,6 +239,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "两者均被视为最有希望的国模，在能力和成本维度被并列讨论",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "kimi-k3-1-pro",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者成绩接近，Kimi为809 TPS，DeepSeek为836 TPS",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,

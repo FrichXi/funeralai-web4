@@ -4,8 +4,8 @@
     "name": "LibTV",
     "type": "product",
     "description": "AI短剧/视频平台，是Seedance的大客户，也是MiniMax复刻的对象",
-    "mention_count": 177,
-    "article_count": 25,
+    "mention_count": 199,
+    "article_count": 26,
     "aliases": [
       "Liblib",
       "Libtv",
@@ -28,6 +28,7 @@
       "分发渠道",
       "开源",
       "模型聚合平台",
+      "渠道",
       "短剧",
       "致敬",
       "被投企业",
@@ -39,8 +40,8 @@
       "角色生成",
       "超长视频"
     ],
-    "references": 25,
-    "source_article_count": 25,
+    "references": 26,
+    "source_article_count": 26,
     "source_articles": [
       {
         "article_id": "170",
@@ -59,6 +60,15 @@
         "permalink": "/articles/106",
         "markdown_link": "articles/106_2026-06-18_沐秋_我来给LibTV道喜了.md",
         "mention_count": 27
+      },
+      {
+        "article_id": "197",
+        "title": "冕学第一课",
+        "date": "2026-12-28",
+        "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "permalink": "/articles/197",
+        "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "mention_count": 22
       },
       {
         "article_id": "181",
@@ -268,8 +278,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 69,
-    "composite_weight": 0.6366
+    "degree": 71,
+    "composite_weight": 0.6754
   },
   "links": [
     {
@@ -510,17 +520,28 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章核心论点，指出LibTV在UI设计、交互、分镜解析等大量功能上像素级模仿（抄袭/致敬）TapNow。",
-      "weight": 4,
+      "weight": 5,
       "strength": 2,
-      "effective_weight": 12,
-      "article_count": 4,
+      "effective_weight": 15,
+      "article_count": 5,
       "evidence_articles": [
         "073",
         "119",
         "151",
-        "186"
+        "186",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "文中明确指出“LibTV狂做TapNow”、“画布形态主要模仿了TapNow”",
+          "weight": 1
+        },
         {
           "article_id": "186",
           "title": "Happy和Wan活了一下",
@@ -975,10 +996,10 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中对比两者接入Seedance模型的速度与价格，存在直接业务竞争",
-      "weight": 7,
+      "weight": 8,
       "strength": 3,
-      "effective_weight": 28,
-      "article_count": 7,
+      "effective_weight": 32,
+      "article_count": 8,
       "evidence_articles": [
         "119",
         "151",
@@ -986,9 +1007,20 @@
         "168",
         "170",
         "181",
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "两者在视频生成C端市场和价格战上存在直接竞争关系",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",
@@ -1422,6 +1454,32 @@
       ]
     },
     {
+      "source": "演语集团",
+      "target": "libtv",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "LibTV是演语集团（陈冕）开发的核心产品",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "197"
+      ],
+      "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "LibTV是演语集团（陈冕）开发的核心产品",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "冕神",
       "target": "libtv",
       "relation_type": "founder_of",
@@ -1575,14 +1633,25 @@
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "文中提到LibTV接入HappyWan",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "文中提到“HappyWan接连进冕店”，成为LibTV的新供应商",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",
@@ -1712,23 +1781,60 @@
     },
     {
       "source": "libtv",
+      "target": "sand-ai",
+      "relation_type": "integrates_with",
+      "type": "integrates_with",
+      "label": "文中提到“冕神又接连首发了Sand.ai...进冕店”",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "197"
+      ],
+      "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "文中提到“冕神又接连首发了Sand.ai...进冕店”",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "libtv",
       "target": "seedance",
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "Libtv接入了Seedance大模型",
-      "weight": 6,
+      "weight": 7,
       "strength": 2,
-      "effective_weight": 18,
-      "article_count": 6,
+      "effective_weight": 21,
+      "article_count": 7,
       "evidence_articles": [
         "078",
         "099",
         "106",
         "136",
         "165",
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "LibTV作为渠道集成了Seedance模型，且依赖其进行早期发展",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",
@@ -2108,9 +2214,9 @@
     {
       "source": "libtv",
       "target": "minimax",
-      "score": 0.6248,
+      "score": 0.7158,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 12 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 12 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "099",
         "109",
@@ -2123,21 +2229,22 @@
     {
       "source": "libtv",
       "target": "阿里巴巴",
-      "score": 0.6162,
+      "score": 0.6868,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 5 个邻居",
+      "reason": "共同出现于 5 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "125",
         "168",
         "186",
-        "193"
+        "193",
+        "197"
       ],
       "status": "suggested"
     },
     {
       "source": "kimi",
       "target": "libtv",
-      "score": 0.6039,
+      "score": 0.6043,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
@@ -2152,7 +2259,7 @@
     {
       "source": "libtv",
       "target": "manus",
-      "score": 0.5734,
+      "score": 0.5727,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2165,7 +2272,7 @@
     {
       "source": "deepseek",
       "target": "libtv",
-      "score": 0.571,
+      "score": 0.5714,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 3 个邻居",
       "evidence_article_ids": [

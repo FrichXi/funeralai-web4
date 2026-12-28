@@ -4,8 +4,8 @@
     "name": "Seedance",
     "type": "product",
     "description": "字节跳动旗下的视频生成模型，文中作为Video Rebirth的竞品提及",
-    "mention_count": 158,
-    "article_count": 19,
+    "mention_count": 167,
+    "article_count": 20,
     "aliases": [
       "Seedance 2.0",
       "Seedance 2.5",
@@ -20,6 +20,7 @@
       "AI视频生成",
       "API",
       "世界模型",
+      "供应商",
       "多模态",
       "大参考时代",
       "大模型",
@@ -30,8 +31,8 @@
       "视频生成",
       "视频生成模型"
     ],
-    "references": 19,
-    "source_article_count": 19,
+    "references": 20,
+    "source_article_count": 20,
     "source_articles": [
       {
         "article_id": "132",
@@ -68,6 +69,15 @@
         "permalink": "/articles/193",
         "markdown_link": "articles/193_2026-12-23_沐秋_冕神的百团大战.md",
         "mention_count": 16
+      },
+      {
+        "article_id": "197",
+        "title": "冕学第一课",
+        "date": "2026-12-28",
+        "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "permalink": "/articles/197",
+        "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "mention_count": 9
       },
       {
         "article_id": "065",
@@ -205,8 +215,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 54,
-    "composite_weight": 0.4576
+    "degree": 56,
+    "composite_weight": 0.4775
   },
   "links": [
     {
@@ -705,14 +715,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为视频模型，存在直接竞争关系",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "文中提到HappyWan“彻底干碎了Seedance一家独大的局面”",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",
@@ -830,6 +851,32 @@
       ]
     },
     {
+      "source": "sand-ai",
+      "target": "seedance",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Sand.ai“贴着SD2.5杀”，价格打到Seedance的1/3-1/5",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "197"
+      ],
+      "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "文中提到Sand.ai“贴着SD2.5杀”，价格打到Seedance的1/3-1/5",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "seedance",
       "target": "happywan",
       "relation_type": "competes_with",
@@ -887,6 +934,19 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中明确指出H3是Seedance之外唯一能打的模型，且能和Seedance对打",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "seedance",
+      "target": "sand-ai",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "文中提到Sand.ai“贴着SD2.5杀”，价格打到Seedance的1/3-1/5",
       "weight": 1,
       "strength": 3,
       "effective_weight": 3,
@@ -1220,19 +1280,30 @@
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "Libtv接入了Seedance大模型",
-      "weight": 6,
+      "weight": 7,
       "strength": 2,
-      "effective_weight": 18,
-      "article_count": 6,
+      "effective_weight": 21,
+      "article_count": 7,
       "evidence_articles": [
         "078",
         "099",
         "106",
         "136",
         "165",
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "LibTV作为渠道集成了Seedance模型，且依赖其进行早期发展",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",
@@ -1578,9 +1649,9 @@
     {
       "source": "seedance",
       "target": "陈冕",
-      "score": 0.7356,
+      "score": 0.8518,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 9 篇文章；共享 5 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 10 篇文章；共享 6 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "078",
         "106",
@@ -1593,9 +1664,9 @@
     {
       "source": "minimax",
       "target": "seedance",
-      "score": 0.707,
+      "score": 0.7981,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 8 篇文章；共享 4 个邻居",
+      "reason": "共同出现于 8 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
         "099",
         "116",
@@ -1623,7 +1694,7 @@
     {
       "source": "kimi",
       "target": "seedance",
-      "score": 0.5297,
+      "score": 0.53,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 2 个邻居",
       "evidence_article_ids": [
@@ -1638,7 +1709,7 @@
     {
       "source": "seedance",
       "target": "豆包",
-      "score": 0.5096,
+      "score": 0.5099,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

@@ -4,8 +4,8 @@
     "name": "TapNow",
     "type": "product",
     "description": "AI视频创作平台，推出了Creative OS系统，致力于构建AI视频创作生态",
-    "mention_count": 61,
-    "article_count": 10,
+    "mention_count": 68,
+    "article_count": 11,
     "aliases": [
       "Tapnow"
     ],
@@ -19,11 +19,13 @@
       "世界模型",
       "创作系统",
       "无限画布",
+      "竞品",
       "视频Agent",
-      "视频工作流"
+      "视频工作流",
+      "视频生成"
     ],
-    "references": 10,
-    "source_article_count": 10,
+    "references": 11,
+    "source_article_count": 11,
     "source_articles": [
       {
         "article_id": "073",
@@ -42,6 +44,15 @@
         "permalink": "/articles/124",
         "markdown_link": "articles/124_2026-07-26_骡子马_TapNow想把你困在系统里.md",
         "mention_count": 17
+      },
+      {
+        "article_id": "197",
+        "title": "冕学第一课",
+        "date": "2026-12-28",
+        "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "permalink": "/articles/197",
+        "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "mention_count": 7
       },
       {
         "article_id": "078",
@@ -117,7 +128,7 @@
       }
     ],
     "degree": 19,
-    "composite_weight": 0.1715
+    "composite_weight": 0.1848
   },
   "links": [
     {
@@ -191,17 +202,28 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章核心论点，指出LibTV在UI设计、交互、分镜解析等大量功能上像素级模仿（抄袭/致敬）TapNow。",
-      "weight": 4,
+      "weight": 5,
       "strength": 2,
-      "effective_weight": 12,
-      "article_count": 4,
+      "effective_weight": 15,
+      "article_count": 5,
       "evidence_articles": [
         "073",
         "119",
         "151",
-        "186"
+        "186",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "文中明确指出“LibTV狂做TapNow”、“画布形态主要模仿了TapNow”",
+          "weight": 1
+        },
         {
           "article_id": "186",
           "title": "Happy和Wan活了一下",
@@ -548,9 +570,9 @@
     {
       "source": "tapnow",
       "target": "陈冕",
-      "score": 0.5314,
+      "score": 0.5312,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 6 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 7 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "073",
         "078",
@@ -563,15 +585,43 @@
     {
       "source": "tapnow",
       "target": "字节跳动",
-      "score": 0.5237,
+      "score": 0.5235,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 5 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 6 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "073",
         "078",
         "119",
         "126",
         "186"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "seedance",
+      "target": "tapnow",
+      "score": 0.4936,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "078",
+        "116",
+        "197"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "tapnow",
+      "target": "即梦",
+      "score": 0.4916,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 1 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "078",
+        "119",
+        "151",
+        "186",
+        "197"
       ],
       "status": "suggested"
     }

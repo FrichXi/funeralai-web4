@@ -3,9 +3,9 @@
     "id": "即梦",
     "name": "即梦",
     "type": "product",
-    "description": "字节旗下的AI创作应用，内置了AI形象定制和视频合拍功能。",
-    "mention_count": 110,
-    "article_count": 17,
+    "description": "字节跳动旗下的AI创作平台，LibTV在价格和C端市场的主要竞争对手",
+    "mention_count": 116,
+    "article_count": 18,
     "aliases": [
       "Jimeng"
     ],
@@ -16,6 +16,7 @@
       "AI应用",
       "AI视频",
       "C端产品",
+      "C端平台",
       "Seedance 2.5",
       "图片生成",
       "字节系",
@@ -26,8 +27,8 @@
       "视频生成",
       "音色模拟"
     ],
-    "references": 17,
-    "source_article_count": 17,
+    "references": 18,
+    "source_article_count": 18,
     "source_articles": [
       {
         "article_id": "170",
@@ -64,6 +65,15 @@
         "permalink": "/articles/104",
         "markdown_link": "articles/104_2026-06-15_骡子马_生数鉴定为鸭腿吃多了.md",
         "mention_count": 7
+      },
+      {
+        "article_id": "197",
+        "title": "冕学第一课",
+        "date": "2026-12-28",
+        "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "permalink": "/articles/197",
+        "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "mention_count": 6
       },
       {
         "article_id": "193",
@@ -183,8 +193,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 28,
-    "composite_weight": 0.3198
+    "degree": 29,
+    "composite_weight": 0.3309
   },
   "links": [
     {
@@ -360,10 +370,10 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "文中对比两者接入Seedance模型的速度与价格，存在直接业务竞争",
-      "weight": 7,
+      "weight": 8,
       "strength": 3,
-      "effective_weight": 28,
-      "article_count": 7,
+      "effective_weight": 32,
+      "article_count": 8,
       "evidence_articles": [
         "119",
         "151",
@@ -371,9 +381,20 @@
         "168",
         "170",
         "181",
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "两者在视频生成C端市场和价格战上存在直接竞争关系",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",
@@ -624,6 +645,32 @@
           "path": "articles/170_2026-11-12_沐秋_谁是中国最便宜的视频Agent.md",
           "date": "2026-11-12",
           "label": "陈冕通过定价策略和舆论（自来水）针对即梦进行价格压制",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "即梦",
+      "target": "字节跳动",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "即梦是字节跳动旗下的产品平台",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "197"
+      ],
+      "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "即梦是字节跳动旗下的产品平台",
           "weight": 1
         }
       ]
@@ -1036,7 +1083,7 @@
     {
       "source": "剪映",
       "target": "即梦",
-      "score": 0.7783,
+      "score": 0.7768,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1051,7 +1098,7 @@
     {
       "source": "即梦",
       "target": "抖音",
-      "score": 0.7095,
+      "score": 0.7092,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 5 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1066,7 +1113,7 @@
     {
       "source": "oiioii",
       "target": "即梦",
-      "score": 0.6388,
+      "score": 0.6374,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1081,7 +1128,7 @@
     {
       "source": "即梦",
       "target": "小云雀",
-      "score": 0.6137,
+      "score": 0.6132,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 6 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -1096,7 +1143,7 @@
     {
       "source": "flova",
       "target": "即梦",
-      "score": 0.5553,
+      "score": 0.5536,
       "suggested_relation_type": "compares_to",
       "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

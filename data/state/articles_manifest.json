@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T05:56:34Z",
+  "updatedAt": "2026-12-28T05:58:28Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -3901,6 +3901,46 @@
       "artifact_path": "data/extracted/195.json",
       "raw_path": "data/gemini_raw/195.json",
       "extracted_at": "2026-12-25T05:56:34Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "196": {
+      "article_id": "196",
+      "path": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+      "title": "发一个超快的benchmark",
+      "date": "2026-12-26",
+      "author": "葬爱咸鱼",
+      "content_hash": "99a00860779f196133eeafa28261c075a6b54d653ec4ee07a7c0fffee526fff4",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/196.json",
+      "raw_path": "data/gemini_raw/196.json",
+      "extracted_at": "2026-12-28T05:58:25Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "197": {
+      "article_id": "197",
+      "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+      "title": "冕学第一课",
+      "date": "2026-12-28",
+      "author": "葬爱咸鱼",
+      "content_hash": "fc2d2b4ade800e5fe4e928b3dd996c642f2a866e88cf7cbbd6139f07e9650f6d",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/197.json",
+      "raw_path": "data/gemini_raw/197.json",
+      "extracted_at": "2026-12-28T05:58:28Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",

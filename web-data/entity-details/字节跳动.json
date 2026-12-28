@@ -4,11 +4,12 @@
     "name": "字节跳动",
     "type": "company",
     "description": "中国互联网科技公司，开发了抖音、即梦等产品，文中探讨了其通过AI视频模型实现社交的布局。",
-    "mention_count": 304,
-    "article_count": 57,
+    "mention_count": 313,
+    "article_count": 58,
     "aliases": [
       "ByteDance",
       "大厂",
+      "大钟寺",
       "头条",
       "字节",
       "字节家族",
@@ -23,6 +24,7 @@
       "AI Lab",
       "AI公司",
       "AI办公",
+      "AI基础设施",
       "AI应用",
       "AI战略",
       "AI手机",
@@ -64,8 +66,8 @@
       "语音模型",
       "闭源模型"
     ],
-    "references": 57,
-    "source_article_count": 57,
+    "references": 58,
+    "source_article_count": 58,
     "source_articles": [
       {
         "article_id": "040",
@@ -174,6 +176,15 @@
         "permalink": "/articles/145",
         "markdown_link": "articles/145_2026-09-08_沐秋_主观评价字节阿里腾讯之Agent大战.md",
         "mention_count": 10
+      },
+      {
+        "article_id": "197",
+        "title": "冕学第一课",
+        "date": "2026-12-28",
+        "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "permalink": "/articles/197",
+        "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "mention_count": 9
       },
       {
         "article_id": "017",
@@ -581,7 +592,7 @@
         "mention_count": 1
       }
     ],
-    "degree": 103,
+    "degree": 104,
     "composite_weight": 1.0
   },
   "links": [
@@ -1417,6 +1428,32 @@
           "path": "articles/157_2026-10-13_沐秋_基座模型田柯宇从不缺卡.md",
           "date": "2026-10-13",
           "label": "字节跳动起诉田柯宇并索赔800万元，指控其破坏训练代码",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "即梦",
+      "target": "字节跳动",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "即梦是字节跳动旗下的产品平台",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "197"
+      ],
+      "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "即梦是字节跳动旗下的产品平台",
           "weight": 1
         }
       ]
@@ -3705,14 +3742,25 @@
       "relation_type": "works_at",
       "type": "works_at",
       "label": "文中提及“楠姐走了你们就乱来”，暗示其曾任字节要职",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "楠姐为即梦负责人，即梦属于字节跳动，文中暗示其已离职",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",
@@ -4160,7 +4208,7 @@
     {
       "source": "flova",
       "target": "字节跳动",
-      "score": 0.9504,
+      "score": 0.9495,
       "suggested_relation_type": "related",
       "reason": "共同出现于 6 篇文章；共享 7 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -4175,7 +4223,7 @@
     {
       "source": "kimi",
       "target": "字节跳动",
-      "score": 0.8442,
+      "score": 0.8452,
       "suggested_relation_type": "related",
       "reason": "共同出现于 11 篇文章；共享 9 个邻居",
       "evidence_article_ids": [
@@ -4190,7 +4238,7 @@
     {
       "source": "manus",
       "target": "字节跳动",
-      "score": 0.8157,
+      "score": 0.8153,
       "suggested_relation_type": "related",
       "reason": "共同出现于 10 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
@@ -4203,9 +4251,23 @@
       "status": "suggested"
     },
     {
+      "source": "happywan",
+      "target": "字节跳动",
+      "score": 0.7623,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 6 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "186",
+        "190",
+        "193",
+        "197"
+      ],
+      "status": "suggested"
+    },
+    {
       "source": "oiioii",
       "target": "字节跳动",
-      "score": 0.7311,
+      "score": 0.7301,
       "suggested_relation_type": "related",
       "reason": "共同出现于 8 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -4214,21 +4276,6 @@
         "062",
         "065",
         "078"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "claude",
-      "target": "字节跳动",
-      "score": 0.7096,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 10 篇文章；共享 5 个邻居",
-      "evidence_article_ids": [
-        "017",
-        "040",
-        "052",
-        "070",
-        "088"
       ],
       "status": "suggested"
     }

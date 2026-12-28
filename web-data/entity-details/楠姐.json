@@ -3,16 +3,26 @@
     "id": "楠姐",
     "name": "楠姐",
     "type": "person",
-    "description": "文中提及的已离职人员，对字节业务有影响",
-    "mention_count": 1,
-    "article_count": 1,
+    "description": "即梦相关负责人，文中提到其已离职（“先走的是楠姐本人”）",
+    "mention_count": 5,
+    "article_count": 2,
     "aliases": [],
     "tags": [
-      "前高管"
+      "前高管",
+      "高管"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
+      {
+        "article_id": "197",
+        "title": "冕学第一课",
+        "date": "2026-12-28",
+        "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "permalink": "/articles/197",
+        "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "mention_count": 4
+      },
       {
         "article_id": "193",
         "title": "冕神的百团大战",
@@ -24,7 +34,7 @@
       }
     ],
     "degree": 1,
-    "composite_weight": 0.0113
+    "composite_weight": 0.0229
   },
   "links": [
     {
@@ -33,14 +43,25 @@
       "relation_type": "works_at",
       "type": "works_at",
       "label": "文中提及“楠姐走了你们就乱来”，暗示其曾任字节要职",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "楠姐为即梦负责人，即梦属于字节跳动，文中暗示其已离职",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",

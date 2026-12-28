@@ -3,20 +3,31 @@
     "id": "kimi-k3-1-pro",
     "name": "Kimi K3.1 Pro",
     "type": "product",
-    "description": "月之暗面旗下模型，被评价为力工大模型、说话没情商",
-    "mention_count": 5,
-    "article_count": 2,
+    "description": "月之暗面推出的开源模型，针对部署推理能力进行了优化",
+    "mention_count": 9,
+    "article_count": 3,
     "aliases": [
       "Kimi"
     ],
     "tags": [
       "国产大模型",
       "大模型",
+      "开源模型",
+      "算子调优",
       "通人性评测"
     ],
-    "references": 2,
-    "source_article_count": 2,
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
+      {
+        "article_id": "196",
+        "title": "发一个超快的benchmark",
+        "date": "2026-12-26",
+        "path": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+        "permalink": "/articles/196",
+        "markdown_link": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+        "mention_count": 4
+      },
       {
         "article_id": "178",
         "title": "东半球首个 Personal Agent 大评测",
@@ -36,9 +47,49 @@
         "mention_count": 2
       }
     ],
-    "degree": 0,
-    "composite_weight": 0.0172
+    "degree": 2,
+    "composite_weight": 0.038
   },
-  "links": [],
+  "links": [
+    {
+      "source": "deepseek-v4-1-flash",
+      "target": "kimi-k3-1-pro",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者成绩接近，Kimi为809 TPS，DeepSeek为836 TPS",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "196"
+      ],
+      "evidences": [
+        {
+          "article_id": "196",
+          "title": "发一个超快的benchmark",
+          "permalink": "/articles/196",
+          "markdown_link": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+          "path": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+          "date": "2026-12-26",
+          "label": "两者成绩接近，Kimi为809 TPS，DeepSeek为836 TPS",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "kimi-k3-1-pro",
+      "target": "deepseek-v4-1-flash",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "两者成绩接近，Kimi为809 TPS，DeepSeek为836 TPS",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    }
+  ],
   "suggested_edges": []
 }

@@ -4,16 +4,17 @@
     "name": "HappyWan",
     "type": "product",
     "description": "阿里ATH事业群推出的视频生成模型，由HappyHorse和Wan团队合并研发",
-    "mention_count": 33,
-    "article_count": 3,
+    "mention_count": 36,
+    "article_count": 4,
     "aliases": [],
     "tags": [
       "AI模型",
       "视频模型",
-      "视频生成"
+      "视频生成",
+      "阿里系"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
       {
         "article_id": "186",
@@ -34,6 +35,15 @@
         "mention_count": 8
       },
       {
+        "article_id": "197",
+        "title": "冕学第一课",
+        "date": "2026-12-28",
+        "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "permalink": "/articles/197",
+        "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+        "mention_count": 3
+      },
+      {
         "article_id": "190",
         "title": "阿里AI大运动",
         "date": "2026-12-17",
@@ -44,7 +54,7 @@
       }
     ],
     "degree": 15,
-    "composite_weight": 0.1471
+    "composite_weight": 0.1531
   },
   "links": [
     {
@@ -196,14 +206,25 @@
       "relation_type": "competes_with",
       "type": "competes_with",
       "label": "同为视频模型，存在直接竞争关系",
-      "weight": 1,
+      "weight": 2,
       "strength": 3,
-      "effective_weight": 4,
-      "article_count": 1,
+      "effective_weight": 8,
+      "article_count": 2,
       "evidence_articles": [
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "文中提到HappyWan“彻底干碎了Seedance一家独大的局面”",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",
@@ -285,14 +306,25 @@
       "relation_type": "integrates_with",
       "type": "integrates_with",
       "label": "文中提到LibTV接入HappyWan",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "193"
+        "193",
+        "197"
       ],
       "evidences": [
+        {
+          "article_id": "197",
+          "title": "冕学第一课",
+          "permalink": "/articles/197",
+          "markdown_link": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+          "date": "2026-12-28",
+          "label": "文中提到“HappyWan接连进冕店”，成为LibTV的新供应商",
+          "weight": 1
+        },
         {
           "article_id": "193",
           "title": "冕神的百团大战",
@@ -388,13 +420,27 @@
     {
       "source": "happywan",
       "target": "字节跳动",
-      "score": 0.6923,
+      "score": 0.7623,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 3 篇文章；共享 6 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 4 篇文章；共享 6 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
         "186",
         "190",
-        "193"
+        "193",
+        "197"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "happywan",
+      "target": "sand-ai",
+      "score": 0.4764,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "190",
+        "193",
+        "197"
       ],
       "status": "suggested"
     }

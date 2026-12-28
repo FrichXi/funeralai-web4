@@ -1,0 +1,225 @@
+{
+  "article": {
+    "id": "196",
+    "title": "发一个超快的benchmark",
+    "path": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+    "date": "2026-12-26",
+    "author": "葬爱咸鱼",
+    "content_hash": "99a00860779f196133eeafa28261c075a6b54d653ec4ee07a7c0fffee526fff4"
+  },
+  "entities": [
+    {
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "type": "product",
+      "description": "DeepSeek推出的开源模型，作为Ultrafast-Bench的优化对象",
+      "mention_count": 10,
+      "aliases": [
+        "DeepSeek"
+      ],
+      "tags": [
+        "开源模型",
+        "推理引擎"
+      ]
+    },
+    {
+      "id": "ultrafast-bench",
+      "name": "Ultrafast-Bench",
+      "type": "product",
+      "description": "由NaiveAI推出的开源工程类推理速度评测基准",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "Benchmark",
+        "推理优化",
+        "开源"
+      ]
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "type": "product",
+      "description": "月之暗面推出的开源模型，针对部署推理能力进行了优化",
+      "mention_count": 4,
+      "aliases": [
+        "Kimi"
+      ],
+      "tags": [
+        "开源模型",
+        "算子调优"
+      ]
+    },
+    {
+      "id": "naiveai",
+      "name": "NaiveAI",
+      "type": "company",
+      "description": "专注于后训练和AI4AI生态位的团队，开发了Ultrafast-Bench",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": [
+        "后训练",
+        "开源",
+        "Infra"
+      ]
+    },
+    {
+      "id": "glm-5-4",
+      "name": "GLM-5.4",
+      "type": "product",
+      "description": "智谱AI推出的模型，在Ultrafast-Bench中成本高且性能倒数第三",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "开源模型"
+      ]
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "type": "product",
+      "description": "MiniMax推出的模型，在Ultrafast-Bench中表现垫底",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "开源模型"
+      ]
+    },
+    {
+      "id": "fireworks-ai",
+      "name": "Fireworks AI",
+      "type": "company",
+      "description": "美国的后训练平台，拥有闭源推理优化方案",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "后训练",
+        "推理优化"
+      ]
+    },
+    {
+      "id": "sglang",
+      "name": "SGLang",
+      "type": "product",
+      "description": "Ultrafast-Bench底层基于的单请求推理引擎框架",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "推理框架",
+        "基础设施"
+      ]
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "type": "company",
+      "description": "美国的后训练平台，拥有闭源推理优化方案",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "后训练",
+        "推理优化"
+      ]
+    },
+    {
+      "id": "代季峰",
+      "name": "代季峰",
+      "type": "person",
+      "description": "NaiveAI团队成员或负责人",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": []
+    },
+    {
+      "id": "小米-mimo-v2-5",
+      "name": "小米 MiMo-V2.5",
+      "type": "product",
+      "description": "NaiveAI进行后训练优化的产品，推理速度达2000+ TPS",
+      "mention_count": 1,
+      "aliases": [
+        "MiMo-V2.5"
+      ],
+      "tags": [
+        "后训练",
+        "高速推理"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DeepSeek-V4.1-Flash",
+      "target": "Kimi K3.1 Pro",
+      "relation_type": "compares_to",
+      "label": "两者成绩接近，Kimi为809 TPS，DeepSeek为836 TPS",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Fireworks AI",
+      "target": "NaiveAI",
+      "relation_type": "competes_with",
+      "label": "Fireworks AI有类似的推理优化工作，但为纯闭源方案，与NaiveAI的开源路线形成对比",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "NaiveAI",
+      "target": "Together AI",
+      "relation_type": "competes_with",
+      "label": "Together AI有类似的推理优化工作，但为纯闭源方案，与NaiveAI的开源路线形成对比",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "NaiveAI",
+      "target": "Ultrafast-Bench",
+      "relation_type": "develops",
+      "label": "NaiveAI开发并开源了Ultrafast-Bench",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "NaiveAI",
+      "target": "小米 MiMo-V2.5",
+      "relation_type": "develops",
+      "label": "NaiveAI对小米MiMo进行了后训练优化",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "SGLang",
+      "target": "Ultrafast-Bench",
+      "relation_type": "integrates_with",
+      "label": "Ultrafast-Bench的起点是基于SGLang的单请求推理引擎",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "代季峰",
+      "target": "NaiveAI",
+      "relation_type": "works_at",
+      "label": "文中提到“代季峰搞的”，表明其在NaiveAI团队中的核心地位",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 11,
+    "relationship_count": 7,
+    "pruned_entities": [
+      {
+        "name": "Fable 5.2",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

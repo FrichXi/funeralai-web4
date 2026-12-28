@@ -1,0 +1,306 @@
+{
+  "article": {
+    "id": "197",
+    "title": "冕学第一课",
+    "path": "articles/197_2026-12-28_葬爱咸鱼_冕学第一课.md",
+    "date": "2026-12-28",
+    "author": "葬爱咸鱼",
+    "content_hash": "fc2d2b4ade800e5fe4e928b3dd996c642f2a866e88cf7cbbd6139f07e9650f6d"
+  },
+  "entities": [
+    {
+      "id": "陈冕",
+      "name": "陈冕",
+      "type": "person",
+      "description": "LibTV创始人，文中被称为“冕神”、“冕老板”，被描述为视频Agent领域的创业领袖",
+      "mention_count": 61,
+      "aliases": [
+        "冕哥",
+        "冕神",
+        "冕老板",
+        "小冕"
+      ],
+      "tags": [
+        "渠道商",
+        "价格战"
+      ]
+    },
+    {
+      "id": "libtv",
+      "name": "LibTV",
+      "type": "product",
+      "description": "演语集团旗下的视频Agent产品，定位为渠道和中转站，集成了多种视频模型",
+      "mention_count": 22,
+      "aliases": [],
+      "tags": [
+        "视频Agent",
+        "AI应用",
+        "渠道"
+      ]
+    },
+    {
+      "id": "seedance",
+      "name": "Seedance",
+      "type": "product",
+      "description": "LibTV早期集成的核心视频生成模型供应商，后面临激烈竞争",
+      "mention_count": 9,
+      "aliases": [],
+      "tags": [
+        "视频模型",
+        "供应商"
+      ]
+    },
+    {
+      "id": "字节跳动",
+      "name": "字节跳动",
+      "type": "company",
+      "description": "即梦和火山引擎的母公司，文中提到的行业巨头及潜在收购方",
+      "mention_count": 9,
+      "aliases": [
+        "大钟寺",
+        "火山"
+      ],
+      "tags": [
+        "互联网大厂",
+        "AI基础设施"
+      ]
+    },
+    {
+      "id": "tapnow",
+      "name": "TapNow",
+      "type": "product",
+      "description": "LibTV主要模仿和借鉴的视频生成产品对象",
+      "mention_count": 7,
+      "aliases": [],
+      "tags": [
+        "视频生成",
+        "竞品"
+      ]
+    },
+    {
+      "id": "即梦",
+      "name": "即梦",
+      "type": "product",
+      "description": "字节跳动旗下的AI创作平台，LibTV在价格和C端市场的主要竞争对手",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "C端平台",
+        "视频生成"
+      ]
+    },
+    {
+      "id": "楠姐",
+      "name": "楠姐",
+      "type": "person",
+      "description": "即梦相关负责人，文中提到其已离职（“先走的是楠姐本人”）",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": [
+        "高管"
+      ]
+    },
+    {
+      "id": "happywan",
+      "name": "HappyWan",
+      "type": "product",
+      "description": "LibTV新接入的视频模型，由阿里系支持，打破了Seedance一家独大的局面",
+      "mention_count": 3,
+      "aliases": [],
+      "tags": [
+        "视频模型",
+        "阿里系"
+      ]
+    },
+    {
+      "id": "sand-ai",
+      "name": "Sand.ai",
+      "type": "product",
+      "description": "LibTV新接入的视频模型，以低价策略对标Seedance",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "视频模型",
+        "低价"
+      ]
+    },
+    {
+      "id": "阿里巴巴",
+      "name": "阿里巴巴",
+      "type": "company",
+      "description": "文中提及支持HappyWan及演语梦想的公司",
+      "mention_count": 2,
+      "aliases": [
+        "阿里"
+      ],
+      "tags": [
+        "互联网大厂",
+        "投资方"
+      ]
+    },
+    {
+      "id": "曾妍",
+      "name": "曾妍",
+      "type": "person",
+      "description": "文中作为比喻对象出现，与陈冕形成对应关系（“曾妍就是陈冕”）",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "行业人物"
+      ]
+    },
+    {
+      "id": "演语集团",
+      "name": "演语集团",
+      "type": "company",
+      "description": "陈冕创立的公司主体，获得了DST投资",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI应用",
+        "短剧"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "LibTV",
+      "target": "TapNow",
+      "relation_type": "compares_to",
+      "label": "文中明确指出“LibTV狂做TapNow”、“画布形态主要模仿了TapNow”",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "曾妍",
+      "target": "陈冕",
+      "relation_type": "compares_to",
+      "label": "文中明确表述“曾妍就是陈冕”，将两人作为同类实体进行比喻对比",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "HappyWan",
+      "target": "Seedance",
+      "relation_type": "competes_with",
+      "label": "文中提到HappyWan“彻底干碎了Seedance一家独大的局面”",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "LibTV",
+      "target": "即梦",
+      "relation_type": "competes_with",
+      "label": "两者在视频生成C端市场和价格战上存在直接竞争关系",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Sand.ai",
+      "target": "Seedance",
+      "relation_type": "competes_with",
+      "label": "文中提到Sand.ai“贴着SD2.5杀”，价格打到Seedance的1/3-1/5",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "即梦",
+      "target": "字节跳动",
+      "relation_type": "develops",
+      "label": "即梦是字节跳动旗下的产品平台",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "演语集团",
+      "target": "LibTV",
+      "relation_type": "develops",
+      "label": "LibTV是演语集团（陈冕）开发的核心产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "陈冕",
+      "target": "演语集团",
+      "relation_type": "founder_of",
+      "label": "文中明确提到“冕神创业”、“演语集团拿DST投资”，确认创始关系",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "HappyWan",
+      "target": "LibTV",
+      "relation_type": "integrates_with",
+      "label": "文中提到“HappyWan接连进冕店”，成为LibTV的新供应商",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "LibTV",
+      "target": "Sand.ai",
+      "relation_type": "integrates_with",
+      "label": "文中提到“冕神又接连首发了Sand.ai...进冕店”",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "LibTV",
+      "target": "Seedance",
+      "relation_type": "integrates_with",
+      "label": "LibTV作为渠道集成了Seedance模型，且依赖其进行早期发展",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "HappyWan",
+      "target": "阿里巴巴",
+      "relation_type": "related",
+      "label": "文中提到“阿里的野望托举起演语的梦想”及HappyWan的发展，暗示资本或生态关联",
+      "weight": 1,
+      "strength": 1,
+      "confidence": "medium"
+    },
+    {
+      "source": "字节跳动",
+      "target": "陈冕",
+      "relation_type": "related",
+      "label": "文中提及陈冕曾被视作“火山外包”、“流落民间的字节太子”，存在复杂的业务与舆论关联",
+      "weight": 1,
+      "strength": 1,
+      "confidence": "medium"
+    },
+    {
+      "source": "楠姐",
+      "target": "字节跳动",
+      "relation_type": "works_at",
+      "label": "楠姐为即梦负责人，即梦属于字节跳动，文中暗示其已离职",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 12,
+    "relationship_count": 14,
+    "pruned_entities": [
+      {
+        "name": "吴妈",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

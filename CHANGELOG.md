@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Content update through 197: 196 articles; latest: 冕学第一课.
+
 - Content update through 195: 194 articles; latest: 隆重介绍字节最强模型 Coze.
 
 - Content update through 194: 193 articles; latest: 为什么说AI圈必须抵制洋节.

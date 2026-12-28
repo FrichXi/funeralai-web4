@@ -1,0 +1,227 @@
+{
+  "id": "196",
+  "title": "发一个超快的benchmark",
+  "date": "2026-12-26",
+  "author": "葬爱咸鱼",
+  "path": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+  "permalink": "/articles/196",
+  "markdown_link": "articles/196_2026-12-26_葬爱咸鱼_发一个超快的benchmark.md",
+  "raw_markdown": "# 发一个超快的benchmark\n\n2026年12月26日 葬爱咸鱼 葬AI\n\n[Substack 原文](https://funeralai.substack.com/p/benchmark-2d8)\n\n---\n\n大Bench时代有一个根本性的问题：能炒作起来的大都是前端视觉类Bench，而更实用的工程类却很难传播，陷入一个都知道它很重要，但大伙注意力就是不在这里的困难局面。\n\n葬AI决心搞Bench社区，就要抑强扶弱，多支持这些炒作不明白的工程类Bench。\n\n今天为大伙带来的，是NaiveAI带来的Ultrafast-Bench。\n\n这个Bench已经开源，地址为：https://ultrafast-bench.github.io/\n\nUltrafast-Bench顾名思义，快兄弟快。让各个大模型来优化 DeepSeek-V4.1-Flash（初始速度为545TPS），时长为8小时，最终产物是一个推理引擎，目标是提升这个模型的推理速度。\n\n我们直接看看Ultrafast-Bench的结果。整体是符合 Scaling Law的，参数量更大的闭源模型断档式碾压参数量较小的开源模型。\n\n从这个Bench的表现来看，闭源模型是显著领先的。闭源榜首 Fable 5.2 和 GPT-6.3 Astra 并列干到 944 TPS，连闭源垫底的 Opus 5.5（840 TPS）都刚好压在开源第一 DeepSeek（836 TPS）头上。\n\n好在开源赢在便宜，DeepSeek 跑满 8 小时只花 6.9 美元，不到 Astra（236 美元）的三十分之一，而且跑出来的引擎在测试集上都是零精度损失。\n\n开源模型也是 DeepSeek-V4.1-Flash-1214，在24小时内能将自己的输出速度提升到 899 TPS。\n\nUltrafast-Bench 速度-成本权衡图\n\n这也符合 DeepSeek的更新介绍：新版 DeepSeek-V4.1-Flash 着重优化了写算子能力，用内部算子和 Infra 基准做过特化。\n\n不过特化过的小模型还是有很大问题，比如仍然有典型的「雷霆大思考」问题：8 小时输出了 145 万 Token，是 Astra 的近两倍，读代码和查报错就耗了 3 个小时。\n\nKimi K3.1 Pro 和 DeepSeek-V4.1-Flash-1214 成绩接近（809 TPS，开源第二），因为这个模型也优化过部署推理的能力。Kimi训的时候也让模型参与了底层算子和通信库调优。\n\n但Kimi成本远高于 DeepSeek，跑一遍要花 65 美元，甚至略高于 Opus 5.5，是 DeepSeek（6.9 美元）的近 10 倍，比 Opus 5.5（62 美元，840 TPS）还贵一点。\n\n和 Kimi K3.1 Pro 一个参数量级的 Qwen4-Max 和 MiniMax M4，表现基本是最差的。\n\n这俩各花约 26 美元，直接包揽倒数第二和倒数第一。Qwen4-Max 只有 617 TPS，8 小时里空等了 5 个多小时；MiniMax M4 更是只有 601 TPS，还剩 1 个多小时就自己宣布完工了。\n\n更糟糕的是 GLM-5.4，任务成本97 美元，远超 Opus 5.5 不说，结果只跑出 640 TPS（倒数第三）。不过 GLM-5.4 毕竟是 750B 的「小模型」，等唐叔叔马上要发的更大参数模型。\n\n我再具体介绍下 Ultrafast-Bench 本身，这个bench的工作大头在做环境上。\n\n起点是一个基于 SGLang 的单请求推理引擎，初始速度 为545 TPS，每轮解码要调 1400 多个碎算子。\n\n环境会直接把外层的调度、跨卡通信和计时外壳全部锁死，只留出 7 个核心模块，让大模型在隔离容器里专心干8小时，在8 小时内把这一千多个碎算子重写、融合成极致低延迟的大算子。\n\n在早期测试中，团队发现模型一大半时间都在干等。因为跑一趟完整检查要半个多小时，反复加载 500 多 GB 权重又要一个多小时。\n\n为此他们专门搭了一套加速工具链，让权重常驻内存只加载一次，再配上后台 GPU 队列让跑测试和写代码并行，在相同时间里把尝试次数提高了 7 倍。\n\n这也是工程类 Bench 难搞的原因，它需要开发者有真实的工程经验，而且使用门槛非常高，这4块 B卡就不是独立开发者能凑出来的——他们同时也在探索在国产卡上做类似Bench。\n\n总之这类Bench 还是偏研究导向，面向清华博士生小组创作。\n\n美国的后训练平台 Fireworks AI 和 Together AI 其实也有类似的推理优化工作，但都是纯闭源方案。各个模型厂也都是有自己的优化方案。这一行属于是纯纯的水下工作，开源工作很少。\n\n今天有一个开源的 Bench手把手指导你怎么提升模型推理速度，属于是福报了。\n\n另外按照NaiveAI团队的计算，人类推理专家花54天能把相同任务的速度优化到 1056 TPS，但给最强的 GPT-6.3 Astra24小时，它就能将 DeepSeek-V4.1-Flash 输出速度提升到 1194 TPS。\n\n我看到这个结果的第一感受是，人+GPT-6.3 Astra可以把纯手工的Infra工程师干飞。\n\n人类输了，输了啊😭\n\n他们的工程师说，这个bench主要就是想表达，「人应该更多地让AI参与到模型部署与推理优化中去。」这何尝不是一种RSI😭\n\n最后说一下 NaiveAI 这个团队本身吧。我对这个团队的印象就只有两个，一个是代季峰搞的，另一个是快，快兄弟快。\n\n这个团队有一个很神奇的地方在于他们专注搞后训练，不整预训练。属于是押注开源模型会越来越强，卡一个「后训练+AI4AI 」的生态位。\n\n所以我对他们模型的印象就是快，快兄弟快。\n\nNaiveAI 的朋友一个多月前甩给我一个内测 API，说可以试用他们的新产品，是后训练的小米 MiMo-V2.5，能跑出来 2000 多 TPS。\n\n虽然我不懂他们为啥后训练小米 MiMo，但 2000 多确实快得有点吓人。\n\n我也不知道这到底有啥应用场景，但把这个 Infra 能力、这个部署、这个优化模型推理速度的能力开源一部分出来，作为 Benchmark 来发布，倒也是挺好的事。\n\n大 Bench 时代，我们不仅要支持大伙发 Bench，更要支持更稀缺的工程类 Infra Bench。\n\n开源就是统一战线，任何开源工作都是在做大反闭源垄断战争，那我们是竭诚欢迎的。\n\n（本文封面由ChatGPT生成，纯人工写作）\n",
+  "body_markdown": "大Bench时代有一个根本性的问题：能炒作起来的大都是前端视觉类Bench，而更实用的工程类却很难传播，陷入一个都知道它很重要，但大伙注意力就是不在这里的困难局面。\n\n葬AI决心搞Bench社区，就要抑强扶弱，多支持这些炒作不明白的工程类Bench。\n\n今天为大伙带来的，是NaiveAI带来的Ultrafast-Bench。\n\n这个Bench已经开源，地址为：https://ultrafast-bench.github.io/\n\nUltrafast-Bench顾名思义，快兄弟快。让各个大模型来优化 DeepSeek-V4.1-Flash（初始速度为545TPS），时长为8小时，最终产物是一个推理引擎，目标是提升这个模型的推理速度。\n\n我们直接看看Ultrafast-Bench的结果。整体是符合 Scaling Law的，参数量更大的闭源模型断档式碾压参数量较小的开源模型。\n\n从这个Bench的表现来看，闭源模型是显著领先的。闭源榜首 Fable 5.2 和 GPT-6.3 Astra 并列干到 944 TPS，连闭源垫底的 Opus 5.5（840 TPS）都刚好压在开源第一 DeepSeek（836 TPS）头上。\n\n好在开源赢在便宜，DeepSeek 跑满 8 小时只花 6.9 美元，不到 Astra（236 美元）的三十分之一，而且跑出来的引擎在测试集上都是零精度损失。\n\n开源模型也是 DeepSeek-V4.1-Flash-1214，在24小时内能将自己的输出速度提升到 899 TPS。\n\nUltrafast-Bench 速度-成本权衡图\n\n这也符合 DeepSeek的更新介绍：新版 DeepSeek-V4.1-Flash 着重优化了写算子能力，用内部算子和 Infra 基准做过特化。\n\n不过特化过的小模型还是有很大问题，比如仍然有典型的「雷霆大思考」问题：8 小时输出了 145 万 Token，是 Astra 的近两倍，读代码和查报错就耗了 3 个小时。\n\nKimi K3.1 Pro 和 DeepSeek-V4.1-Flash-1214 成绩接近（809 TPS，开源第二），因为这个模型也优化过部署推理的能力。Kimi训的时候也让模型参与了底层算子和通信库调优。\n\n但Kimi成本远高于 DeepSeek，跑一遍要花 65 美元，甚至略高于 Opus 5.5，是 DeepSeek（6.9 美元）的近 10 倍，比 Opus 5.5（62 美元，840 TPS）还贵一点。\n\n和 Kimi K3.1 Pro 一个参数量级的 Qwen4-Max 和 MiniMax M4，表现基本是最差的。\n\n这俩各花约 26 美元，直接包揽倒数第二和倒数第一。Qwen4-Max 只有 617 TPS，8 小时里空等了 5 个多小时；MiniMax M4 更是只有 601 TPS，还剩 1 个多小时就自己宣布完工了。\n\n更糟糕的是 GLM-5.4，任务成本97 美元，远超 Opus 5.5 不说，结果只跑出 640 TPS（倒数第三）。不过 GLM-5.4 毕竟是 750B 的「小模型」，等唐叔叔马上要发的更大参数模型。\n\n我再具体介绍下 Ultrafast-Bench 本身，这个bench的工作大头在做环境上。\n\n起点是一个基于 SGLang 的单请求推理引擎，初始速度 为545 TPS，每轮解码要调 1400 多个碎算子。\n\n环境会直接把外层的调度、跨卡通信和计时外壳全部锁死，只留出 7 个核心模块，让大模型在隔离容器里专心干8小时，在8 小时内把这一千多个碎算子重写、融合成极致低延迟的大算子。\n\n在早期测试中，团队发现模型一大半时间都在干等。因为跑一趟完整检查要半个多小时，反复加载 500 多 GB 权重又要一个多小时。\n\n为此他们专门搭了一套加速工具链，让权重常驻内存只加载一次，再配上后台 GPU 队列让跑测试和写代码并行，在相同时间里把尝试次数提高了 7 倍。\n\n这也是工程类 Bench 难搞的原因，它需要开发者有真实的工程经验，而且使用门槛非常高，这4块 B卡就不是独立开发者能凑出来的——他们同时也在探索在国产卡上做类似Bench。\n\n总之这类Bench 还是偏研究导向，面向清华博士生小组创作。\n\n美国的后训练平台 Fireworks AI 和 Together AI 其实也有类似的推理优化工作，但都是纯闭源方案。各个模型厂也都是有自己的优化方案。这一行属于是纯纯的水下工作，开源工作很少。\n\n今天有一个开源的 Bench手把手指导你怎么提升模型推理速度，属于是福报了。\n\n另外按照NaiveAI团队的计算，人类推理专家花54天能把相同任务的速度优化到 1056 TPS，但给最强的 GPT-6.3 Astra24小时，它就能将 DeepSeek-V4.1-Flash 输出速度提升到 1194 TPS。\n\n我看到这个结果的第一感受是，人+GPT-6.3 Astra可以把纯手工的Infra工程师干飞。\n\n人类输了，输了啊😭\n\n他们的工程师说，这个bench主要就是想表达，「人应该更多地让AI参与到模型部署与推理优化中去。」这何尝不是一种RSI😭\n\n最后说一下 NaiveAI 这个团队本身吧。我对这个团队的印象就只有两个，一个是代季峰搞的，另一个是快，快兄弟快。\n\n这个团队有一个很神奇的地方在于他们专注搞后训练，不整预训练。属于是押注开源模型会越来越强，卡一个「后训练+AI4AI 」的生态位。\n\n所以我对他们模型的印象就是快，快兄弟快。\n\nNaiveAI 的朋友一个多月前甩给我一个内测 API，说可以试用他们的新产品，是后训练的小米 MiMo-V2.5，能跑出来 2000 多 TPS。\n\n虽然我不懂他们为啥后训练小米 MiMo，但 2000 多确实快得有点吓人。\n\n我也不知道这到底有啥应用场景，但把这个 Infra 能力、这个部署、这个优化模型推理速度的能力开源一部分出来，作为 Benchmark 来发布，倒也是挺好的事。\n\n大 Bench 时代，我们不仅要支持大伙发 Bench，更要支持更稀缺的工程类 Infra Bench。\n\n开源就是统一战线，任何开源工作都是在做大反闭源垄断战争，那我们是竭诚欢迎的。\n\n[Substack 原文](https://funeralai.substack.com/p/benchmark-2d8)",
+  "excerpt": "大Bench时代有一个根本性的问题：能炒作起来的大都是前端视觉类Bench，而更实用的工程类却很难传播，陷入一个都知道它很重要，但大伙注意力就是不在这里的困难局面。 葬AI决心搞Bench社区，就要抑强扶弱，多支持这些炒作不明白的工程类Bench。 今天为大伙带来的，是NaiveAI带来的Ultrafast-Bench。 这个Bench已经开源，地址为：https://ultrafast-bench.github.io/ Ultr...",
+  "entity_count": 11,
+  "relationship_count": 7,
+  "entities": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "type": "company",
+      "description": "深度求索大模型，在简单任务表现良好但在复杂状态机闭环及德州扑克策略上存在短板",
+      "mention_count": 10,
+      "aliases": [
+        "DS",
+        "DS V4 pro",
+        "DeepSeek V4 Pro",
+        "DeepSeek-V4",
+        "DeepSeek-V4.1-Flash",
+        "Deepseek",
+        "Deepseek V4",
+        "深度求索"
+      ],
+      "tags": [
+        "开源模型",
+        "推理引擎"
+      ]
+    },
+    {
+      "id": "ultrafast-bench",
+      "name": "Ultrafast-Bench",
+      "type": "product",
+      "description": "由NaiveAI推出的开源工程类推理速度评测基准",
+      "mention_count": 6,
+      "aliases": [],
+      "tags": [
+        "Benchmark",
+        "推理优化",
+        "开源"
+      ]
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "type": "product",
+      "description": "月之暗面推出的开源模型，针对部署推理能力进行了优化",
+      "mention_count": 4,
+      "aliases": [
+        "Kimi"
+      ],
+      "tags": [
+        "开源模型",
+        "算子调优"
+      ]
+    },
+    {
+      "id": "naiveai",
+      "name": "NaiveAI",
+      "type": "company",
+      "description": "专注于后训练和AI4AI生态位的团队，开发了Ultrafast-Bench",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": [
+        "后训练",
+        "开源",
+        "Infra"
+      ]
+    },
+    {
+      "id": "glm-5-4",
+      "name": "GLM-5.4",
+      "type": "product",
+      "description": "智谱AI推出的模型，在Ultrafast-Bench中成本高且性能倒数第三",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "开源模型"
+      ]
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax-M4",
+      "type": "product",
+      "description": "MiniMax推出的通用大模型，在多项Benchmark中表现优异，支持国产芯片推理",
+      "mention_count": 2,
+      "aliases": [
+        "M4",
+        "MiniMax M4",
+        "Minimax M4"
+      ],
+      "tags": [
+        "开源模型"
+      ]
+    },
+    {
+      "id": "fireworks-ai",
+      "name": "Fireworks AI",
+      "type": "company",
+      "description": "美国的后训练平台，拥有闭源推理优化方案",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "后训练",
+        "推理优化"
+      ]
+    },
+    {
+      "id": "sglang",
+      "name": "SGLang",
+      "type": "product",
+      "description": "Ultrafast-Bench底层基于的单请求推理引擎框架",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "推理框架",
+        "基础设施"
+      ]
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "type": "company",
+      "description": "美国的后训练平台，拥有闭源推理优化方案",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "后训练",
+        "推理优化"
+      ]
+    },
+    {
+      "id": "代季峰",
+      "name": "代季峰",
+      "type": "person",
+      "description": "NaiveAI团队成员或负责人",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": []
+    },
+    {
+      "id": "小米-mimo-v2-5",
+      "name": "小米 MiMo-V2.5",
+      "type": "product",
+      "description": "NaiveAI进行后训练优化的产品，推理速度达2000+ TPS",
+      "mention_count": 1,
+      "aliases": [
+        "MiMo-V2.5"
+      ],
+      "tags": [
+        "后训练",
+        "高速推理"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "deepseek",
+      "target_id": "kimi-k3-1-pro",
+      "source": "DeepSeek",
+      "target": "Kimi K3.1 Pro",
+      "relation_type": "compares_to",
+      "label": "两者成绩接近，Kimi为809 TPS，DeepSeek为836 TPS",
+      "weight": 1
+    },
+    {
+      "source_id": "fireworks-ai",
+      "target_id": "naiveai",
+      "source": "Fireworks AI",
+      "target": "NaiveAI",
+      "relation_type": "competes_with",
+      "label": "Fireworks AI有类似的推理优化工作，但为纯闭源方案，与NaiveAI的开源路线形成对比",
+      "weight": 1
+    },
+    {
+      "source_id": "naiveai",
+      "target_id": "together-ai",
+      "source": "NaiveAI",
+      "target": "Together AI",
+      "relation_type": "competes_with",
+      "label": "Together AI有类似的推理优化工作，但为纯闭源方案，与NaiveAI的开源路线形成对比",
+      "weight": 1
+    },
+    {
+      "source_id": "naiveai",
+      "target_id": "ultrafast-bench",
+      "source": "NaiveAI",
+      "target": "Ultrafast-Bench",
+      "relation_type": "develops",
+      "label": "NaiveAI开发并开源了Ultrafast-Bench",
+      "weight": 1
+    },
+    {
+      "source_id": "naiveai",
+      "target_id": "小米-mimo-v2-5",
+      "source": "NaiveAI",
+      "target": "小米 MiMo-V2.5",
+      "relation_type": "develops",
+      "label": "NaiveAI对小米MiMo进行了后训练优化",
+      "weight": 1
+    },
+    {
+      "source_id": "sglang",
+      "target_id": "ultrafast-bench",
+      "source": "SGLang",
+      "target": "Ultrafast-Bench",
+      "relation_type": "integrates_with",
+      "label": "Ultrafast-Bench的起点是基于SGLang的单请求推理引擎",
+      "weight": 1
+    },
+    {
+      "source_id": "代季峰",
+      "target_id": "naiveai",
+      "source": "代季峰",
+      "target": "NaiveAI",
+      "relation_type": "works_at",
+      "label": "文中提到“代季峰搞的”，表明其在NaiveAI团队中的核心地位",
+      "weight": 1
+    }
+  ]
+}
