@@ -4,18 +4,21 @@
     "name": "Benchmarks' Last Exam",
     "type": "product",
     "description": "由James发起的独立Benchmark审计项目，专门审查其他Benchmark题目的合理性",
-    "mention_count": 6,
-    "article_count": 1,
+    "mention_count": 9,
+    "article_count": 2,
     "aliases": [
       "BLE",
+      "BLE团队",
       "Bench的Bench"
     ],
     "tags": [
       "Benchmark审计",
-      "Independent Benchmark audit"
+      "Independent Benchmark audit",
+      "开源社区",
+      "评测机构"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
       {
         "article_id": "188",
@@ -25,10 +28,19 @@
         "permalink": "/articles/188",
         "markdown_link": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
         "mention_count": 6
+      },
+      {
+        "article_id": "198",
+        "title": "把审bench的方法狠狠开源了",
+        "date": "2026-12-28",
+        "path": "articles/198_2026-12-28_未署名_把审bench的方法狠狠开源了.md",
+        "permalink": "/articles/198",
+        "markdown_link": "articles/198_2026-12-28_未署名_把审bench的方法狠狠开源了.md",
+        "mention_count": 3
       }
     ],
-    "degree": 4,
-    "composite_weight": 0.034
+    "degree": 6,
+    "composite_weight": 0.0537
   },
   "links": [
     {
@@ -105,6 +117,58 @@
           "path": "articles/188_2026-12-14_沐秋_一切Bench都该被Bench.md",
           "date": "2026-12-14",
           "label": "BLE审查发现Terminal-Bench 4.0存在参考答案自相矛盾、版本错配及时间轴硬截断等严重缺陷",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "benchmarks-last-exam",
+      "target": "benchauditor",
+      "relation_type": "develops",
+      "type": "develops",
+      "label": "Benchmarks' Last Exam团队开发并开源了BenchAuditor工具",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "198"
+      ],
+      "evidences": [
+        {
+          "article_id": "198",
+          "title": "把审bench的方法狠狠开源了",
+          "permalink": "/articles/198",
+          "markdown_link": "articles/198_2026-12-28_未署名_把审bench的方法狠狠开源了.md",
+          "path": "articles/198_2026-12-28_未署名_把审bench的方法狠狠开源了.md",
+          "date": "2026-12-28",
+          "label": "Benchmarks' Last Exam团队开发并开源了BenchAuditor工具",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "james-zhu",
+      "target": "benchmarks-last-exam",
+      "relation_type": "works_at",
+      "type": "works_at",
+      "label": "James Zhu是Benchmarks' Last Exam团队成员，代表团队发声并参与审核工作",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "198"
+      ],
+      "evidences": [
+        {
+          "article_id": "198",
+          "title": "把审bench的方法狠狠开源了",
+          "permalink": "/articles/198",
+          "markdown_link": "articles/198_2026-12-28_未署名_把审bench的方法狠狠开源了.md",
+          "path": "articles/198_2026-12-28_未署名_把审bench的方法狠狠开源了.md",
+          "date": "2026-12-28",
+          "label": "James Zhu是Benchmarks' Last Exam团队成员，代表团队发声并参与审核工作",
           "weight": 1
         }
       ]

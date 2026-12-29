@@ -1,0 +1,220 @@
+{
+  "article": {
+    "id": "199",
+    "title": "中国风险投资2026：失效的奖励函数",
+    "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+    "date": "2026-12-29",
+    "author": "未署名",
+    "content_hash": "5ce3a9d76a58fc41439ad5fed74ba58d4b1b6c0f1fd25a088d72eed171c9637c"
+  },
+  "entities": [
+    {
+      "id": "红杉资本",
+      "name": "红杉资本",
+      "type": "vc_firm",
+      "description": "中国头部美元基金，文中被视为行业共识风向标和FA角色",
+      "mention_count": 6,
+      "aliases": [
+        "红杉"
+      ],
+      "tags": [
+        "VC",
+        "头部机构"
+      ]
+    },
+    {
+      "id": "angel",
+      "name": "angel",
+      "type": "person",
+      "description": "Spatial Superintelligence联合创始人，文章作者，15岁赴美求学创业后回国",
+      "mention_count": 4,
+      "aliases": [],
+      "tags": []
+    },
+    {
+      "id": "高瓴",
+      "name": "高瓴",
+      "type": "vc_firm",
+      "description": "中国头部投资机构，与红杉并列作为市场共识标杆",
+      "mention_count": 3,
+      "aliases": [],
+      "tags": [
+        "VC",
+        "头部机构"
+      ]
+    },
+    {
+      "id": "idg",
+      "name": "IDG",
+      "type": "vc_firm",
+      "description": "参与Today AI融资的一线投资机构",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "VC"
+      ]
+    },
+    {
+      "id": "月之暗面",
+      "name": "月之暗面",
+      "type": "company",
+      "description": "被Monolith早期押注的明星AI公司，已拆除境外架构筹备港股上市",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "instinct",
+      "name": "Instinct",
+      "type": "product",
+      "description": "美国爆火的个人AI助手应用，引发国内对标跟进",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI Agent",
+        "个人助理"
+      ]
+    },
+    {
+      "id": "spatial-superintelligence",
+      "name": "Spatial Superintelligence",
+      "type": "company",
+      "description": "由angel联合创立的AI创业公司",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "空间智能"
+      ]
+    },
+    {
+      "id": "today-ai",
+      "name": "Today AI",
+      "type": "company",
+      "description": "国内个人AI助手创业公司，完成超2亿美元融资",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "个人助理"
+      ]
+    },
+    {
+      "id": "五源资本",
+      "name": "五源资本",
+      "type": "company",
+      "description": "参与Today AI融资的投资机构",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "VC"
+      ]
+    },
+    {
+      "id": "腾讯",
+      "name": "腾讯",
+      "type": "company",
+      "description": "参与Today AI融资的科技大厂",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "CVC",
+        "科技大厂"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Instinct",
+      "target": "Today AI",
+      "relation_type": "compares_to",
+      "label": "Today AI是在看到美国Instinct爆火后获得融资的本土对标项目",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "红杉资本",
+      "target": "高瓴",
+      "relation_type": "compares_to",
+      "label": "文中将红杉和高瓴并列为头部共识标杆，其他基金盯着它们在见哪些创业者",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "angel",
+      "target": "Spatial Superintelligence",
+      "relation_type": "founder_of",
+      "label": "angel是Spatial Superintelligence的cofounder",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "IDG",
+      "target": "Today AI",
+      "relation_type": "invests_in",
+      "label": "IDG参与了Today AI超过2亿美元的融资",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "五源资本",
+      "target": "Today AI",
+      "relation_type": "invests_in",
+      "label": "五源资本参与了Today AI超过2亿美元的融资",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "红杉资本",
+      "target": "Today AI",
+      "relation_type": "invests_in",
+      "label": "红杉悉数入局Today AI融资",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "腾讯",
+      "target": "Today AI",
+      "relation_type": "invests_in",
+      "label": "腾讯参与了Today AI超过2亿美元的融资",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 10,
+    "relationship_count": 7,
+    "pruned_entities": [
+      {
+        "name": "DeepSeek",
+        "reason": "low-signal"
+      },
+      {
+        "name": "光源",
+        "reason": "low-signal"
+      },
+      {
+        "name": "星涵",
+        "reason": "low-signal"
+      },
+      {
+        "name": "远识",
+        "reason": "low-signal"
+      },
+      {
+        "name": "阶跃星辰",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

@@ -3,18 +3,20 @@
     "id": "高瓴",
     "name": "高瓴",
     "type": "vc_firm",
-    "description": "知名投资机构",
-    "mention_count": 8,
-    "article_count": 3,
+    "description": "中国头部投资机构，与红杉并列作为市场共识标杆",
+    "mention_count": 11,
+    "article_count": 4,
     "aliases": [
       "高瓴资本"
     ],
     "tags": [
       "Mega Fund",
+      "VC",
+      "头部机构",
       "风险投资"
     ],
-    "references": 3,
-    "source_article_count": 3,
+    "references": 4,
+    "source_article_count": 4,
     "source_articles": [
       {
         "article_id": "085",
@@ -24,6 +26,15 @@
         "permalink": "/articles/085",
         "markdown_link": "articles/085_2026-04-27_沐秋_谁是宇宙第一FA.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "199",
+        "title": "中国风险投资2026：失效的奖励函数",
+        "date": "2026-12-29",
+        "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "permalink": "/articles/199",
+        "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "mention_count": 3
       },
       {
         "article_id": "040",
@@ -44,10 +55,49 @@
         "mention_count": 1
       }
     ],
-    "degree": 4,
-    "composite_weight": 0.0279
+    "degree": 6,
+    "composite_weight": 0.0476
   },
   "links": [
+    {
+      "source": "红杉资本",
+      "target": "高瓴",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将红杉和高瓴并列为头部共识标杆，其他基金盯着它们在见哪些创业者",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "文中将红杉和高瓴并列为头部共识标杆，其他基金盯着它们在见哪些创业者",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "高瓴",
+      "target": "红杉资本",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将红杉和高瓴并列为头部共识标杆，其他基金盯着它们在见哪些创业者",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "锦秋基金",
       "target": "高瓴",

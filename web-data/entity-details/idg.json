@@ -4,19 +4,20 @@
     "name": "IDG",
     "type": "vc_firm",
     "description": "投资机构，参与了田柯宇项目的融资，也曾投资孙宇晨",
-    "mention_count": 14,
-    "article_count": 4,
+    "mention_count": 16,
+    "article_count": 5,
     "aliases": [
       "IDG 90后基金",
       "IDG资本"
     ],
     "tags": [
       "AI投资",
+      "VC",
       "美元基金",
       "风险投资"
     ],
-    "references": 4,
-    "source_article_count": 4,
+    "references": 5,
+    "source_article_count": 5,
     "source_articles": [
       {
         "article_id": "037",
@@ -46,6 +47,15 @@
         "mention_count": 3
       },
       {
+        "article_id": "199",
+        "title": "中国风险投资2026：失效的奖励函数",
+        "date": "2026-12-29",
+        "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "permalink": "/articles/199",
+        "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "mention_count": 2
+      },
+      {
         "article_id": "052",
         "title": "剪映亲爹竟怀上AI剪映宝宝🫃",
         "date": "2026-01-16",
@@ -55,8 +65,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 13,
-    "composite_weight": 0.0794
+    "degree": 14,
+    "composite_weight": 0.0924
   },
   "links": [
     {
@@ -136,6 +146,32 @@
       "article_count": 0,
       "evidence_articles": [],
       "evidences": []
+    },
+    {
+      "source": "idg",
+      "target": "today-ai",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "IDG参与了Today AI超过2亿美元的融资",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "IDG参与了Today AI超过2亿美元的融资",
+          "weight": 1
+        }
+      ]
     },
     {
       "source": "idg",

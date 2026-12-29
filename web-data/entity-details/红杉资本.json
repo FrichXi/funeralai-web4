@@ -3,9 +3,9 @@
     "id": "红杉资本",
     "name": "红杉资本",
     "type": "vc_firm",
-    "description": "中国知名投资机构，被调侃是否会学习YC的炒作模式。",
-    "mention_count": 15,
-    "article_count": 6,
+    "description": "中国头部美元基金，文中被视为行业共识风向标和FA角色",
+    "mention_count": 21,
+    "article_count": 7,
     "aliases": [
       "Sequoia Capital",
       "红杉"
@@ -15,11 +15,21 @@
       "VC",
       "中国VC",
       "人脉背书",
+      "头部机构",
       "顶级VC"
     ],
-    "references": 6,
-    "source_article_count": 6,
+    "references": 7,
+    "source_article_count": 7,
     "source_articles": [
+      {
+        "article_id": "199",
+        "title": "中国风险投资2026：失效的奖励函数",
+        "date": "2026-12-29",
+        "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "permalink": "/articles/199",
+        "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "mention_count": 6
+      },
       {
         "article_id": "085",
         "title": "谁是宇宙第一FA",
@@ -75,8 +85,8 @@
         "mention_count": 4
       }
     ],
-    "degree": 14,
-    "composite_weight": 0.0893
+    "degree": 17,
+    "composite_weight": 0.1194
   },
   "links": [
     {
@@ -111,6 +121,45 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章调侃红杉等中国VC可能会学习YC的“先进炒作成果”。",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "红杉资本",
+      "target": "高瓴",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将红杉和高瓴并列为头部共识标杆，其他基金盯着它们在见哪些创业者",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "文中将红杉和高瓴并列为头部共识标杆，其他基金盯着它们在见哪些创业者",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "高瓴",
+      "target": "红杉资本",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "文中将红杉和高瓴并列为头部共识标杆，其他基金盯着它们在见哪些创业者",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -218,6 +267,32 @@
           "path": "articles/055_2026-01-22_沐秋_来认识下2025年最活跃的CVC.md",
           "date": "2026-01-22",
           "label": "红杉投资了Lovart",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "红杉资本",
+      "target": "today-ai",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "红杉悉数入局Today AI融资",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "红杉悉数入局Today AI融资",
           "weight": 1
         }
       ]
@@ -379,5 +454,18 @@
       ]
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "红杉资本",
+      "target": "豆包",
+      "score": 0.4914,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "040",
+        "192"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

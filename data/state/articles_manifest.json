@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T05:58:28Z",
+  "updatedAt": "2026-12-29T06:06:12Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -3941,6 +3941,46 @@
       "artifact_path": "data/extracted/197.json",
       "raw_path": "data/gemini_raw/197.json",
       "extracted_at": "2026-12-28T05:58:28Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "198": {
+      "article_id": "198",
+      "path": "articles/198_2026-12-28_未署名_把审bench的方法狠狠开源了.md",
+      "title": "把审bench的方法狠狠开源了",
+      "date": "2026-12-28",
+      "author": "未署名",
+      "content_hash": "a182ed686c1ea9326ccd2494934ce48a6c121eed2d29f0451f0d3ba8f0ba172c",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/198.json",
+      "raw_path": "data/gemini_raw/198.json",
+      "extracted_at": "2026-12-29T06:05:57Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "199": {
+      "article_id": "199",
+      "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+      "title": "中国风险投资2026：失效的奖励函数",
+      "date": "2026-12-29",
+      "author": "未署名",
+      "content_hash": "5ce3a9d76a58fc41439ad5fed74ba58d4b1b6c0f1fd25a088d72eed171c9637c",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/199.json",
+      "raw_path": "data/gemini_raw/199.json",
+      "extracted_at": "2026-12-29T06:06:12Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",

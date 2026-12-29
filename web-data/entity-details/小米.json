@@ -549,28 +549,14 @@
     {
       "source": "minimax",
       "target": "小米",
-      "score": 0.6698,
+      "score": 0.6198,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "057",
         "109",
         "128",
         "131",
-        "162"
-      ],
-      "status": "suggested"
-    },
-    {
-      "source": "kimi",
-      "target": "小米",
-      "score": 0.5202,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居；处于同一讨论社区",
-      "evidence_article_ids": [
-        "040",
-        "057",
-        "109",
         "162"
       ],
       "status": "suggested"
@@ -585,6 +571,20 @@
         "109",
         "131",
         "137",
+        "162"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "kimi",
+      "target": "小米",
+      "score": 0.4702,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
+        "040",
+        "057",
+        "109",
         "162"
       ],
       "status": "suggested"

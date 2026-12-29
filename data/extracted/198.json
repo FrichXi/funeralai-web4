@@ -1,0 +1,120 @@
+{
+  "article": {
+    "id": "198",
+    "title": "把审bench的方法狠狠开源了",
+    "path": "articles/198_2026-12-28_未署名_把审bench的方法狠狠开源了.md",
+    "date": "2026-12-28",
+    "author": "未署名",
+    "content_hash": "a182ed686c1ea9326ccd2494934ce48a6c121eed2d29f0451f0d3ba8f0ba172c"
+  },
+  "entities": [
+    {
+      "id": "benchauditor",
+      "name": "BenchAuditor",
+      "type": "product",
+      "description": "由Benchmarks' Last Exam开源的Agent Skill，用于自动化审核Benchmark题目缺陷",
+      "mention_count": 6,
+      "aliases": [
+        "bench auditor"
+      ],
+      "tags": [
+        "Agent Skill",
+        "开源工具",
+        "benchmark审核"
+      ]
+    },
+    {
+      "id": "aa-index",
+      "name": "AA index",
+      "type": "product",
+      "description": "文中提到的著名Benchmark榜单，被指题目离真实产业场景太远",
+      "mention_count": 3,
+      "aliases": [],
+      "tags": [
+        "Benchmark",
+        "评测榜单"
+      ]
+    },
+    {
+      "id": "benchmarks-last-exam",
+      "name": "Benchmarks' Last Exam",
+      "type": "company",
+      "description": "致力于Benchmark审核与评测的团队/机构，开发了BenchAuditor工具",
+      "mention_count": 3,
+      "aliases": [
+        "BLE团队"
+      ],
+      "tags": [
+        "评测机构",
+        "开源社区"
+      ]
+    },
+    {
+      "id": "james-zhu",
+      "name": "James Zhu",
+      "type": "person",
+      "description": "文章作者，Benchmarks' Last Exam团队成员，BenchAuditor项目核心推动者",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "benchmark审核",
+        "开源"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "James Zhu",
+      "target": "AA index",
+      "relation_type": "criticizes",
+      "label": "James Zhu批评AA index题目离真实产业场景太远，且存在错题问题",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Benchmarks' Last Exam",
+      "target": "BenchAuditor",
+      "relation_type": "develops",
+      "label": "Benchmarks' Last Exam团队开发并开源了BenchAuditor工具",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "AA index",
+      "target": "BenchAuditor",
+      "relation_type": "related",
+      "label": "BenchAuditor被设计用于审核包括AA index在内的各类Benchmark题目缺陷",
+      "weight": 1,
+      "strength": 1,
+      "confidence": "medium"
+    },
+    {
+      "source": "James Zhu",
+      "target": "Benchmarks' Last Exam",
+      "relation_type": "works_at",
+      "label": "James Zhu是Benchmarks' Last Exam团队成员，代表团队发声并参与审核工作",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "James Zhu",
+      "target": "BenchAuditor",
+      "relation_type": "works_on",
+      "label": "James Zhu深度参与BenchAuditor的开发、迭代及开源推广",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 4,
+    "relationship_count": 5,
+    "pruned_entities": [],
+    "provider": "dashscope"
+  }
+}

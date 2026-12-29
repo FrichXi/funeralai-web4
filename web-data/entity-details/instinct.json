@@ -4,16 +4,18 @@
     "name": "Instinct",
     "type": "product",
     "description": "海外爆火的Personal Agent应用，以电话服务为Killer Feature",
-    "mention_count": 7,
-    "article_count": 2,
+    "mention_count": 8,
+    "article_count": 3,
     "aliases": [],
     "tags": [
+      "AI Agent",
       "Personal Agent",
       "Personal agent",
+      "个人助理",
       "语音交互"
     ],
-    "references": 2,
-    "source_article_count": 2,
+    "references": 3,
+    "source_article_count": 3,
     "source_articles": [
       {
         "article_id": "191",
@@ -25,6 +27,15 @@
         "mention_count": 6
       },
       {
+        "article_id": "199",
+        "title": "中国风险投资2026：失效的奖励函数",
+        "date": "2026-12-29",
+        "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "permalink": "/articles/199",
+        "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "155",
         "title": "Personal agent把用户当傻子",
         "date": "2026-10-07",
@@ -34,8 +45,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 4,
-    "composite_weight": 0.0389
+    "degree": 6,
+    "composite_weight": 0.0548
   },
   "links": [
     {
@@ -79,6 +90,32 @@
     },
     {
       "source": "instinct",
+      "target": "today-ai",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Today AI是在看到美国Instinct爆火后获得融资的本土对标项目",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "Today AI是在看到美国Instinct爆火后获得融资的本土对标项目",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "instinct",
       "target": "today-app",
       "relation_type": "compares_to",
       "type": "compares_to",
@@ -104,6 +141,19 @@
       ]
     },
     {
+      "source": "today-ai",
+      "target": "instinct",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Today AI是在看到美国Instinct爆火后获得融资的本土对标项目",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
       "source": "today-app",
       "target": "instinct",
       "relation_type": "compares_to",
@@ -117,5 +167,18 @@
       "evidences": []
     }
   ],
-  "suggested_edges": []
+  "suggested_edges": [
+    {
+      "source": "instinct",
+      "target": "齐俊元",
+      "score": 0.451,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 2 个邻居；处于同一讨论社区",
+      "evidence_article_ids": [
+        "155",
+        "191"
+      ],
+      "status": "suggested"
+    }
+  ]
 }

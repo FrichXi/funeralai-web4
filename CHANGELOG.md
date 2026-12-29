@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Content update through 199: 198 articles; latest: 中国风险投资2026：失效的奖励函数.
+
 - Content update through 197: 196 articles; latest: 冕学第一课.
 
 - Content update through 195: 194 articles; latest: 隆重介绍字节最强模型 Coze.

@@ -4,8 +4,8 @@
     "name": "Today AI",
     "type": "product",
     "description": "国内Personal agent产品，可连接Gmail和Notion自动处理任务",
-    "mention_count": 16,
-    "article_count": 5,
+    "mention_count": 17,
+    "article_count": 6,
     "aliases": [
       "Today ai",
       "Today.ai",
@@ -15,11 +15,12 @@
       "AI应用",
       "Personal Agent",
       "Personal agent",
+      "个人助理",
       "办公Agent",
       "日程管理"
     ],
-    "references": 5,
-    "source_article_count": 5,
+    "references": 6,
+    "source_article_count": 6,
     "source_articles": [
       {
         "article_id": "154",
@@ -38,6 +39,15 @@
         "permalink": "/articles/155",
         "markdown_link": "articles/155_2026-10-07_葬爱咸鱼_Personal agent把用户当傻子.md",
         "mention_count": 5
+      },
+      {
+        "article_id": "199",
+        "title": "中国风险投资2026：失效的奖励函数",
+        "date": "2026-12-29",
+        "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "permalink": "/articles/199",
+        "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "mention_count": 1
       },
       {
         "article_id": "178",
@@ -67,8 +77,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 21,
-    "composite_weight": 0.1405
+    "degree": 27,
+    "composite_weight": 0.1757
   },
   "links": [
     {
@@ -93,6 +103,32 @@
           "path": "articles/154_2026-09-27_骡子马_个人主义才能救AI.md",
           "date": "2026-09-27",
           "label": "文章对比了Grok bot与Today.ai在主动性和开放性上的差异",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "instinct",
+      "target": "today-ai",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Today AI是在看到美国Instinct爆火后获得融资的本土对标项目",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 3,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "Today AI是在看到美国Instinct爆火后获得融资的本土对标项目",
           "weight": 1
         }
       ]
@@ -166,6 +202,19 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文章对比了Grok bot与Today.ai在主动性和开放性上的差异",
+      "weight": 1,
+      "strength": 2,
+      "effective_weight": 2,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "today-ai",
+      "target": "instinct",
+      "relation_type": "compares_to",
+      "type": "compares_to",
+      "label": "Today AI是在看到美国Instinct爆火后获得融资的本土对标项目",
       "weight": 1,
       "strength": 2,
       "effective_weight": 2,
@@ -499,6 +548,110 @@
       ]
     },
     {
+      "source": "idg",
+      "target": "today-ai",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "IDG参与了Today AI超过2亿美元的融资",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "IDG参与了Today AI超过2亿美元的融资",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "五源资本",
+      "target": "today-ai",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "五源资本参与了Today AI超过2亿美元的融资",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "五源资本参与了Today AI超过2亿美元的融资",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "红杉资本",
+      "target": "today-ai",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "红杉悉数入局Today AI融资",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "红杉悉数入局Today AI融资",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "腾讯",
+      "target": "today-ai",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "腾讯参与了Today AI超过2亿美元的融资",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "腾讯参与了Today AI超过2亿美元的融资",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "source": "today-ai",
       "target": "阶跃星辰",
       "relation_type": "partners_with",
@@ -529,12 +682,24 @@
     {
       "source": "today-ai",
       "target": "字节跳动",
-      "score": 0.4759,
+      "score": 0.5388,
       "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 4 篇文章；共享 4 个邻居",
       "evidence_article_ids": [
         "155",
         "159",
+        "175",
+        "178"
+      ],
+      "status": "suggested"
+    },
+    {
+      "source": "today-ai",
+      "target": "阿里巴巴",
+      "score": 0.4616,
+      "suggested_relation_type": "related",
+      "reason": "共同出现于 2 篇文章；共享 3 个邻居",
+      "evidence_article_ids": [
         "175",
         "178"
       ],

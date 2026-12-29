@@ -4,8 +4,8 @@
     "name": "腾讯",
     "type": "company",
     "description": "中国知名科技互联网公司，在文中开发了多款Agent及其他软件产品",
-    "mention_count": 99,
-    "article_count": 20,
+    "mention_count": 100,
+    "article_count": 21,
     "aliases": [
       "Tencent"
     ],
@@ -13,6 +13,7 @@
       "AI公司",
       "AI办公",
       "Agent",
+      "CVC",
       "云厂商",
       "互联网",
       "互联网大厂",
@@ -26,8 +27,8 @@
       "科技大厂",
       "资方"
     ],
-    "references": 20,
-    "source_article_count": 20,
+    "references": 21,
+    "source_article_count": 21,
     "source_articles": [
       {
         "article_id": "102",
@@ -183,6 +184,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "199",
+        "title": "中国风险投资2026：失效的奖励函数",
+        "date": "2026-12-29",
+        "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "permalink": "/articles/199",
+        "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "086",
         "title": "世界模型是梦核军备竞赛",
         "date": "2026-05-05",
@@ -210,8 +220,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 41,
-    "composite_weight": 0.3442
+    "degree": 42,
+    "composite_weight": 0.3553
   },
   "links": [
     {
@@ -1228,6 +1238,32 @@
     },
     {
       "source": "腾讯",
+      "target": "today-ai",
+      "relation_type": "invests_in",
+      "type": "invests_in",
+      "label": "腾讯参与了Today AI超过2亿美元的融资",
+      "weight": 1,
+      "strength": 4,
+      "effective_weight": 5,
+      "article_count": 1,
+      "evidence_articles": [
+        "199"
+      ],
+      "evidences": [
+        {
+          "article_id": "199",
+          "title": "中国风险投资2026：失效的奖励函数",
+          "permalink": "/articles/199",
+          "markdown_link": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "path": "articles/199_2026-12-29_未署名_中国风险投资2026：失效的奖励函数.md",
+          "date": "2026-12-29",
+          "label": "腾讯参与了Today AI超过2亿美元的融资",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "腾讯",
       "target": "好大夫在线",
       "relation_type": "invests_in",
       "type": "invests_in",
@@ -1390,15 +1426,14 @@
       "status": "suggested"
     },
     {
-      "source": "火山引擎",
-      "target": "腾讯",
-      "score": 0.5449,
+      "source": "腾讯",
+      "target": "阶跃星辰",
+      "score": 0.5582,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 4 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 3 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
-        "071",
-        "106",
-        "181",
+        "153",
+        "175",
         "195"
       ],
       "status": "suggested"
