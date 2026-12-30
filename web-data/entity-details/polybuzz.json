@@ -4,14 +4,15 @@
     "name": "Polybuzz",
     "type": "product",
     "description": "作业帮旗下AI陪伴主力产品，已被App Store下架",
-    "mention_count": 2,
-    "article_count": 1,
+    "mention_count": 3,
+    "article_count": 2,
     "aliases": [],
     "tags": [
-      "AI陪伴"
+      "AI陪伴",
+      "竞品"
     ],
-    "references": 1,
-    "source_article_count": 1,
+    "references": 2,
+    "source_article_count": 2,
     "source_articles": [
       {
         "article_id": "182",
@@ -21,26 +22,85 @@
         "permalink": "/articles/182",
         "markdown_link": "articles/182_2026-12-04_沐秋_AI陪伴产品集体重开.md",
         "mention_count": 2
+      },
+      {
+        "article_id": "200",
+        "title": "恭喜Tipsy估值超过10亿美金",
+        "date": "2026-12-29",
+        "path": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+        "permalink": "/articles/200",
+        "markdown_link": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+        "mention_count": 1
       }
     ],
-    "degree": 1,
-    "composite_weight": 0.0123
+    "degree": 3,
+    "composite_weight": 0.0282
   },
   "links": [
+    {
+      "source": "polybuzz",
+      "target": "tipsy",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者均为头部AI角色聊天应用，属于同类竞品",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "200"
+      ],
+      "evidences": [
+        {
+          "article_id": "200",
+          "title": "恭喜Tipsy估值超过10亿美金",
+          "permalink": "/articles/200",
+          "markdown_link": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+          "path": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+          "date": "2026-12-29",
+          "label": "两者均为头部AI角色聊天应用，属于同类竞品",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "tipsy",
+      "target": "polybuzz",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "两者均为头部AI角色聊天应用，属于同类竞品",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
     {
       "source": "作业帮",
       "target": "polybuzz",
       "relation_type": "develops",
       "type": "develops",
       "label": "Polybuzz是作业帮旗下的AI陪伴主力产品",
-      "weight": 1,
+      "weight": 2,
       "strength": 4,
-      "effective_weight": 5,
-      "article_count": 1,
+      "effective_weight": 10,
+      "article_count": 2,
       "evidence_articles": [
-        "182"
+        "182",
+        "200"
       ],
       "evidences": [
+        {
+          "article_id": "200",
+          "title": "恭喜Tipsy估值超过10亿美金",
+          "permalink": "/articles/200",
+          "markdown_link": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+          "path": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+          "date": "2026-12-29",
+          "label": "文中括号注明Polybuzz为作业帮旗下产品",
+          "weight": 1
+        },
         {
           "article_id": "182",
           "title": "AI陪伴产品集体重开",

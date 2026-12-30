@@ -4,8 +4,8 @@
     "name": "MiniMax",
     "type": "company",
     "description": "国内头部大模型公司，开发了M3模型、海螺视频模型及Talkie/星野等C端产品",
-    "mention_count": 347,
-    "article_count": 45,
+    "mention_count": 348,
+    "article_count": 46,
     "aliases": [
       "MinMax",
       "Minimax",
@@ -50,8 +50,8 @@
       "视频生成",
       "视频生成模型"
     ],
-    "references": 45,
-    "source_article_count": 45,
+    "references": 46,
+    "source_article_count": 46,
     "source_articles": [
       {
         "article_id": "117",
@@ -351,6 +351,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "200",
+        "title": "恭喜Tipsy估值超过10亿美金",
+        "date": "2026-12-29",
+        "path": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+        "permalink": "/articles/200",
+        "markdown_link": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "185",
         "title": "字节无神论",
         "date": "2026-12-09",
@@ -460,7 +469,7 @@
       }
     ],
     "degree": 68,
-    "composite_weight": 0.715
+    "composite_weight": 0.7213
   },
   "links": [
     {
@@ -2087,15 +2096,26 @@
       "relation_type": "develops",
       "type": "develops",
       "label": "MiniMax拥有并持续运营C端产品Talkie/星野",
-      "weight": 2,
+      "weight": 3,
       "strength": 4,
-      "effective_weight": 10,
-      "article_count": 2,
+      "effective_weight": 15,
+      "article_count": 3,
       "evidence_articles": [
         "117",
-        "182"
+        "182",
+        "200"
       ],
       "evidences": [
+        {
+          "article_id": "200",
+          "title": "恭喜Tipsy估值超过10亿美金",
+          "permalink": "/articles/200",
+          "markdown_link": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+          "path": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+          "date": "2026-12-29",
+          "label": "文中括号注明Talkie为Minimax旗下产品",
+          "weight": 1
+        },
         {
           "article_id": "182",
           "title": "AI陪伴产品集体重开",
@@ -2507,15 +2527,16 @@
     },
     {
       "source": "minimax",
-      "target": "沐秋",
-      "score": 0.6453,
-      "suggested_relation_type": "related",
-      "reason": "共同出现于 4 篇文章；共享 5 个邻居",
+      "target": "小米",
+      "score": 0.6698,
+      "suggested_relation_type": "compares_to",
+      "reason": "共同出现于 5 篇文章；共享 3 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
-        "122",
+        "057",
+        "109",
+        "128",
         "131",
-        "162",
-        "182"
+        "162"
       ],
       "status": "suggested"
     }

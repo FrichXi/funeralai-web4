@@ -1,0 +1,286 @@
+{
+  "article": {
+    "id": "200",
+    "title": "恭喜Tipsy估值超过10亿美金",
+    "path": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+    "date": "2026-12-29",
+    "author": "沐秋",
+    "content_hash": "c1c127bdae905db49e3dc72df1f6e1e28b8c4d81a07ca201a59478be803fda88"
+  },
+  "entities": [
+    {
+      "id": "tipsy",
+      "name": "Tipsy",
+      "type": "company",
+      "description": "AI互动小说和角色扮演应用开发商，被称为赛博牛郎店，估值超10亿美金",
+      "mention_count": 16,
+      "aliases": [
+        "赛博牛郎店"
+      ],
+      "tags": [
+        "AI陪伴",
+        "女性向",
+        "独角兽"
+      ]
+    },
+    {
+      "id": "makers-fund",
+      "name": "Makers Fund",
+      "type": "company",
+      "description": "硅谷游戏投资机构，参与跟投Tipsy本轮融资",
+      "mention_count": 5,
+      "aliases": [],
+      "tags": [
+        "游戏投资",
+        "跟投方"
+      ]
+    },
+    {
+      "id": "五源资本",
+      "name": "五源资本",
+      "type": "company",
+      "description": "领投Tipsy本轮融资的风投机构，也是其老股东",
+      "mention_count": 4,
+      "aliases": [
+        "五源"
+      ],
+      "tags": [
+        "领投方",
+        "老股东"
+      ]
+    },
+    {
+      "id": "申明阳",
+      "name": "申明阳",
+      "type": "person",
+      "description": "Tipsy创始人，曾创办DreamGate，吉林大学辍学创业者",
+      "mention_count": 3,
+      "aliases": [],
+      "tags": [
+        "连续创业者"
+      ]
+    },
+    {
+      "id": "dreamgate",
+      "name": "DreamGate",
+      "type": "company",
+      "description": "申明阳和钟曜聪此前创办的DeFi借贷项目",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "加密货币",
+        "前创业项目"
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "type": "company",
+      "description": "Talkie的母公司，AI大模型公司",
+      "mention_count": 1,
+      "aliases": [
+        "Minimax"
+      ],
+      "tags": [
+        "大模型厂商"
+      ]
+    },
+    {
+      "id": "polybuzz",
+      "name": "Polybuzz",
+      "type": "product",
+      "description": "作业帮旗下的AI角色聊天应用，与Tipsy同赛道竞品",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI陪伴",
+        "竞品"
+      ]
+    },
+    {
+      "id": "talkie",
+      "name": "Talkie",
+      "type": "product",
+      "description": "MiniMax旗下的AI角色聊天应用，与Tipsy同赛道竞品",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI陪伴",
+        "竞品"
+      ]
+    },
+    {
+      "id": "zeta",
+      "name": "Zeta",
+      "type": "product",
+      "description": "头部AI角色聊天应用，与Tipsy同期从App Store下架",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "AI陪伴",
+        "竞品"
+      ]
+    },
+    {
+      "id": "作业帮",
+      "name": "作业帮",
+      "type": "company",
+      "description": "Polybuzz的母公司，教育科技公司",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "教育科技"
+      ]
+    },
+    {
+      "id": "苏冲",
+      "name": "苏冲",
+      "type": "person",
+      "description": "字节跳动早期员工，Tipsy天使投资人",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "字节系"
+      ]
+    },
+    {
+      "id": "钟曜聪",
+      "name": "钟曜聪",
+      "type": "person",
+      "description": "Tipsy联合创始人兼CTO，原DreamGate联创兼CTO",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "CTO",
+        "联合创始人"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DreamGate",
+      "target": "钟曜聪",
+      "relation_type": "co_founded",
+      "label": "文中明确提到钟曜聪是DreamGate联创兼CTO",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "Tipsy",
+      "target": "钟曜聪",
+      "relation_type": "co_founded",
+      "label": "文中提到钟曜聪是老搭档、DreamGate联创，跟着申明阳转战AI圈（隐含联合创始关系）",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "申明阳",
+      "target": "钟曜聪",
+      "relation_type": "collaborates_with",
+      "label": "两人是DreamGate和Tipsy的连续创业搭档",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "Polybuzz",
+      "target": "Tipsy",
+      "relation_type": "competes_with",
+      "label": "两者均为头部AI角色聊天应用，属于同类竞品",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Talkie",
+      "target": "Tipsy",
+      "relation_type": "competes_with",
+      "label": "两者均为头部AI角色聊天应用，属于同类竞品",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "Tipsy",
+      "target": "Zeta",
+      "relation_type": "competes_with",
+      "label": "两者均为头部AI角色聊天应用，属于同类竞品",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "MiniMax",
+      "target": "Talkie",
+      "relation_type": "develops",
+      "label": "文中括号注明Talkie为Minimax旗下产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "作业帮",
+      "target": "Polybuzz",
+      "relation_type": "develops",
+      "label": "文中括号注明Polybuzz为作业帮旗下产品",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "申明阳",
+      "target": "DreamGate",
+      "relation_type": "founder_of",
+      "label": "文中明确提到申明阳2018年创办了DreamGate",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "申明阳",
+      "target": "Tipsy",
+      "relation_type": "founder_of",
+      "label": "文中明确提到“Tipsy创始人为申明阳”",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    },
+    {
+      "source": "Makers Fund",
+      "target": "Tipsy",
+      "relation_type": "invests_in",
+      "label": "Makers Fund参与跟投Tipsy本轮融资",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "五源资本",
+      "target": "Tipsy",
+      "relation_type": "invests_in",
+      "label": "五源资本领投Tipsy本轮3000万美金融资，且作为老股东出资超1000万美金",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    },
+    {
+      "source": "苏冲",
+      "target": "Tipsy",
+      "relation_type": "invests_in",
+      "label": "字节早期员工苏冲在Tipsy创立初期进行过投资",
+      "weight": 1,
+      "strength": 4,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 12,
+    "relationship_count": 13,
+    "pruned_entities": [],
+    "provider": "dashscope"
+  }
+}

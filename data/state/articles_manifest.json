@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:06:12Z",
+  "updatedAt": "2026-12-30T06:00:19Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -3981,6 +3981,46 @@
       "artifact_path": "data/extracted/199.json",
       "raw_path": "data/gemini_raw/199.json",
       "extracted_at": "2026-12-29T06:06:12Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "200": {
+      "article_id": "200",
+      "path": "articles/200_2026-12-29_沐秋_恭喜Tipsy估值超过10亿美金.md",
+      "title": "恭喜Tipsy估值超过10亿美金",
+      "date": "2026-12-29",
+      "author": "沐秋",
+      "content_hash": "c1c127bdae905db49e3dc72df1f6e1e28b8c4d81a07ca201a59478be803fda88",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/200.json",
+      "raw_path": "data/gemini_raw/200.json",
+      "extracted_at": "2026-12-30T06:00:19Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "201": {
+      "article_id": "201",
+      "path": "articles/201_2026-12-30_沐秋_豆姐年度新闻联播.md",
+      "title": "豆姐年度新闻联播",
+      "date": "2026-12-30",
+      "author": "沐秋",
+      "content_hash": "72d57aa21d3b9e16ed7c145fad10fcfe3fe84c0fbee237b3688af0a7e328ef28",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/201.json",
+      "raw_path": "data/gemini_raw/201.json",
+      "extracted_at": "2026-12-30T05:59:57Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",
