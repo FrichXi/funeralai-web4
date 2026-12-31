@@ -4,8 +4,8 @@
     "name": "MiniMax",
     "type": "company",
     "description": "国内头部大模型公司，开发了M3模型、海螺视频模型及Talkie/星野等C端产品",
-    "mention_count": 348,
-    "article_count": 46,
+    "mention_count": 349,
+    "article_count": 47,
     "aliases": [
       "MinMax",
       "Minimax",
@@ -50,8 +50,8 @@
       "视频生成",
       "视频生成模型"
     ],
-    "references": 46,
-    "source_article_count": 46,
+    "references": 47,
+    "source_article_count": 47,
     "source_articles": [
       {
         "article_id": "117",
@@ -351,6 +351,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "202",
+        "title": "最纯骗的一年献给2026创投圈",
+        "date": "2026-12-31",
+        "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "permalink": "/articles/202",
+        "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "200",
         "title": "恭喜Tipsy估值超过10亿美金",
         "date": "2026-12-29",
@@ -469,7 +478,7 @@
       }
     ],
     "degree": 68,
-    "composite_weight": 0.7213
+    "composite_weight": 0.7277
   },
   "links": [
     {
@@ -856,10 +865,10 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "两者作为表现亮眼的模型厂被并列提及",
-      "weight": 7,
+      "weight": 8,
       "strength": 2,
-      "effective_weight": 21,
-      "article_count": 7,
+      "effective_weight": 24,
+      "article_count": 8,
       "evidence_articles": [
         "089",
         "099",
@@ -867,9 +876,20 @@
         "134",
         "141",
         "152",
-        "173"
+        "173",
+        "202"
       ],
       "evidences": [
+        {
+          "article_id": "202",
+          "title": "最纯骗的一年献给2026创投圈",
+          "permalink": "/articles/202",
+          "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "date": "2026-12-31",
+          "label": "文中将两者并列为‘砸盘两兄弟’及后续大涨的同类标的",
+          "weight": 1
+        },
         {
           "article_id": "173",
           "title": "我宣布美国芯片法案是一张废纸",
@@ -2483,7 +2503,7 @@
     {
       "source": "minimax",
       "target": "豆包",
-      "score": 0.7679,
+      "score": 0.7676,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -2513,7 +2533,7 @@
     {
       "source": "claude",
       "target": "minimax",
-      "score": 0.6704,
+      "score": 0.67,
       "suggested_relation_type": "related",
       "reason": "共同出现于 12 篇文章；共享 5 个邻居",
       "evidence_article_ids": [

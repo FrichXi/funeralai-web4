@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:00:19Z",
+  "updatedAt": "2026-12-31T05:58:34Z",
   "pipeline": {
     "extractor": "qwen-openai-compatible",
     "model": "qwen3.7-max",
@@ -4021,6 +4021,26 @@
       "artifact_path": "data/extracted/201.json",
       "raw_path": "data/gemini_raw/201.json",
       "extracted_at": "2026-12-30T05:59:57Z",
+      "last_error": null,
+      "extractor": {
+        "name": "dashscope",
+        "model": "qwen3.7-max",
+        "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+        "extractor_version": "2026-07-03-qwen37max-openai-compatible-v1"
+      }
+    },
+    "202": {
+      "article_id": "202",
+      "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+      "title": "最纯骗的一年献给2026创投圈",
+      "date": "2026-12-31",
+      "author": "沐秋",
+      "content_hash": "ed78e938c36f0044cb0fed7fb9cb78e6b5df49828a31478432a74d3377120f1d",
+      "status": "ready",
+      "reason": "missing_artifact",
+      "artifact_path": "data/extracted/202.json",
+      "raw_path": "data/gemini_raw/202.json",
+      "extracted_at": "2026-12-31T05:58:34Z",
       "last_error": null,
       "extractor": {
         "name": "dashscope",

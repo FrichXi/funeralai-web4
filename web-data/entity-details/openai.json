@@ -4,8 +4,8 @@
     "name": "OpenAI",
     "type": "company",
     "description": "AI 公司，文中提及其 DeepResearch 产品作为行业对标对象",
-    "mention_count": 54,
-    "article_count": 26,
+    "mention_count": 55,
+    "article_count": 27,
     "aliases": [
       "O社"
     ],
@@ -32,8 +32,8 @@
       "行业标杆",
       "闭源模型"
     ],
-    "references": 26,
-    "source_article_count": 26,
+    "references": 27,
+    "source_article_count": 27,
     "source_articles": [
       {
         "article_id": "180",
@@ -189,6 +189,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "202",
+        "title": "最纯骗的一年献给2026创投圈",
+        "date": "2026-12-31",
+        "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "permalink": "/articles/202",
+        "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "191",
         "title": "写在豆包手机被杀后",
         "date": "2026-12-18",
@@ -271,7 +280,7 @@
       }
     ],
     "degree": 27,
-    "composite_weight": 0.2544
+    "composite_weight": 0.2608
   },
   "links": [
     {
@@ -339,14 +348,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文中将一流造福全民的DeepSeek与开创潮流的伟大企业OpenAI并列对比",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "008"
+        "008",
+        "202"
       ],
       "evidences": [
+        {
+          "article_id": "202",
+          "title": "最纯骗的一年献给2026创投圈",
+          "permalink": "/articles/202",
+          "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "date": "2026-12-31",
+          "label": "文中某创始人自比下一个DeepSeek，并将OpenAI作为AGI终极对标",
+          "weight": 1
+        },
         {
           "article_id": "008",
           "title": "前后不一李开复",
@@ -928,7 +948,7 @@
     {
       "source": "kimi",
       "target": "openai",
-      "score": 0.7232,
+      "score": 0.7228,
       "suggested_relation_type": "related",
       "reason": "共同出现于 9 篇文章；共享 5 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -943,7 +963,7 @@
     {
       "source": "claude",
       "target": "openai",
-      "score": 0.6612,
+      "score": 0.6609,
       "suggested_relation_type": "related",
       "reason": "共同出现于 9 篇文章；共享 4 个邻居；处于同一讨论社区",
       "evidence_article_ids": [
@@ -958,9 +978,9 @@
     {
       "source": "minimax",
       "target": "openai",
-      "score": 0.5728,
+      "score": 0.5724,
       "suggested_relation_type": "compares_to",
-      "reason": "共同出现于 6 篇文章；共享 3 个邻居",
+      "reason": "共同出现于 7 篇文章；共享 3 个邻居",
       "evidence_article_ids": [
         "099",
         "103",
@@ -973,7 +993,7 @@
     {
       "source": "openai",
       "target": "qwen",
-      "score": 0.5296,
+      "score": 0.5292,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 2 个邻居；处于同一讨论社区",
       "evidence_article_ids": [

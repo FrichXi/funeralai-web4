@@ -1,0 +1,168 @@
+{
+  "article": {
+    "id": "202",
+    "title": "最纯骗的一年献给2026创投圈",
+    "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+    "date": "2026-12-31",
+    "author": "沐秋",
+    "content_hash": "ed78e938c36f0044cb0fed7fb9cb78e6b5df49828a31478432a74d3377120f1d"
+  },
+  "entities": [
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "type": "product",
+      "description": "文中提及的推动智谱和MiniMax上涨的叙事相关产品/项目",
+      "mention_count": 2,
+      "aliases": [],
+      "tags": [
+        "开源",
+        "机器人"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "type": "company",
+      "description": "AI大模型公司，文中被某创始人自比为下一个目标",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "type": "company",
+      "description": "AI大模型公司，文中提及与智谱并列的头部企业",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大模型",
+        "上市公司"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "company",
+      "description": "全球头部AI公司，文中作为AGI实现的参照系",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "智谱ai",
+      "name": "智谱AI",
+      "type": "company",
+      "description": "AI大模型公司，文中提及与MiniMax并列的头部企业",
+      "mention_count": 1,
+      "aliases": [
+        "智谱"
+      ],
+      "tags": [
+        "大模型",
+        "上市公司"
+      ]
+    },
+    {
+      "id": "梁文峰",
+      "name": "梁文峰",
+      "type": "person",
+      "description": "DeepSeek创始人，文中作为科研人才创业的对比例子",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": []
+    },
+    {
+      "id": "梅卡曼德",
+      "name": "梅卡曼德",
+      "type": "company",
+      "description": "具身智能/机器人公司，文中提及炮轰银河通用",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "具身智能",
+        "上市公司"
+      ]
+    },
+    {
+      "id": "银河通用",
+      "name": "银河通用",
+      "type": "company",
+      "description": "具身智能公司，被梅卡曼德炮轰的对象",
+      "mention_count": 1,
+      "aliases": [],
+      "tags": [
+        "具身智能"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DeepSeek",
+      "target": "OpenAI",
+      "relation_type": "compares_to",
+      "label": "文中某创始人自比下一个DeepSeek，并将OpenAI作为AGI终极对标",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "medium"
+    },
+    {
+      "source": "MiniMax",
+      "target": "智谱AI",
+      "relation_type": "compares_to",
+      "label": "文中将两者并列为‘砸盘两兄弟’及后续大涨的同类标的",
+      "weight": 1,
+      "strength": 2,
+      "confidence": "high"
+    },
+    {
+      "source": "梅卡曼德",
+      "target": "银河通用",
+      "relation_type": "competes_with",
+      "label": "同属具身智能赛道且存在公开舆论冲突",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "medium"
+    },
+    {
+      "source": "梅卡曼德",
+      "target": "银河通用",
+      "relation_type": "criticizes",
+      "label": "梅卡曼德炮轰银河通用，质疑具身智能是否为骗局",
+      "weight": 1,
+      "strength": 3,
+      "confidence": "high"
+    },
+    {
+      "source": "梁文峰",
+      "target": "DeepSeek",
+      "relation_type": "founder_of",
+      "label": "文中隐含梁文峰为DeepSeek创始人（‘没听说梁文峰创业前先去当了个老师’）",
+      "weight": 1,
+      "strength": 5,
+      "confidence": "high"
+    }
+  ],
+  "metadata": {
+    "model": "qwen3.7-max",
+    "prompt_version": "2026-03-15-vc-firm-relationship-v7",
+    "entity_count": 8,
+    "relationship_count": 5,
+    "pruned_entities": [
+      {
+        "name": "Unipat",
+        "reason": "low-signal"
+      },
+      {
+        "name": "豆包",
+        "reason": "low-signal"
+      }
+    ],
+    "provider": "dashscope"
+  }
+}

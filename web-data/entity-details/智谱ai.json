@@ -4,8 +4,8 @@
     "name": "智谱AI",
     "type": "company",
     "description": "被文章推测为“牛来大模型”背后厂商，多次采用匿名打榜营销策略的中国AI公司",
-    "mention_count": 161,
-    "article_count": 31,
+    "mention_count": 162,
+    "article_count": 32,
     "aliases": [
       "Zhipu",
       "智谱",
@@ -44,8 +44,8 @@
       "算力采购",
       "编程场景"
     ],
-    "references": 31,
-    "source_article_count": 31,
+    "references": 32,
+    "source_article_count": 32,
     "source_articles": [
       {
         "article_id": "006",
@@ -210,6 +210,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "202",
+        "title": "最纯骗的一年献给2026创投圈",
+        "date": "2026-12-31",
+        "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "permalink": "/articles/202",
+        "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "195",
         "title": "隆重介绍字节最强模型 Coze",
         "date": "2026-12-25",
@@ -328,7 +337,7 @@
       }
     ],
     "degree": 70,
-    "composite_weight": 0.5206
+    "composite_weight": 0.527
   },
   "links": [
     {
@@ -389,10 +398,10 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "两者作为表现亮眼的模型厂被并列提及",
-      "weight": 7,
+      "weight": 8,
       "strength": 2,
-      "effective_weight": 21,
-      "article_count": 7,
+      "effective_weight": 24,
+      "article_count": 8,
       "evidence_articles": [
         "089",
         "099",
@@ -400,9 +409,20 @@
         "134",
         "141",
         "152",
-        "173"
+        "173",
+        "202"
       ],
       "evidences": [
+        {
+          "article_id": "202",
+          "title": "最纯骗的一年献给2026创投圈",
+          "permalink": "/articles/202",
+          "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "date": "2026-12-31",
+          "label": "文中将两者并列为‘砸盘两兄弟’及后续大涨的同类标的",
+          "weight": 1
+        },
         {
           "article_id": "173",
           "title": "我宣布美国芯片法案是一张废纸",
@@ -2082,7 +2102,7 @@
     {
       "source": "claude",
       "target": "智谱ai",
-      "score": 0.8847,
+      "score": 0.8843,
       "suggested_relation_type": "related",
       "reason": "共同出现于 10 篇文章；共享 6 个邻居",
       "evidence_article_ids": [
@@ -2097,7 +2117,7 @@
     {
       "source": "qwen",
       "target": "智谱ai",
-      "score": 0.7847,
+      "score": 0.7843,
       "suggested_relation_type": "related",
       "reason": "共同出现于 9 篇文章；共享 7 个邻居",
       "evidence_article_ids": [
@@ -2127,7 +2147,7 @@
     {
       "source": "智谱ai",
       "target": "豆包",
-      "score": 0.6641,
+      "score": 0.6637,
       "suggested_relation_type": "related",
       "reason": "共同出现于 7 篇文章；共享 5 个邻居",
       "evidence_article_ids": [
@@ -2142,7 +2162,7 @@
     {
       "source": "chatgpt",
       "target": "智谱ai",
-      "score": 0.6165,
+      "score": 0.6161,
       "suggested_relation_type": "related",
       "reason": "共同出现于 5 篇文章；共享 4 个邻居",
       "evidence_article_ids": [

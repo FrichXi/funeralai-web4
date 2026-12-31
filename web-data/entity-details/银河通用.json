@@ -1,0 +1,97 @@
+{
+  "node": {
+    "id": "银河通用",
+    "name": "银河通用",
+    "type": "company",
+    "description": "具身智能公司，被梅卡曼德炮轰的对象",
+    "mention_count": 1,
+    "article_count": 1,
+    "aliases": [],
+    "tags": [
+      "具身智能"
+    ],
+    "references": 1,
+    "source_article_count": 1,
+    "source_articles": [
+      {
+        "article_id": "202",
+        "title": "最纯骗的一年献给2026创投圈",
+        "date": "2026-12-31",
+        "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "permalink": "/articles/202",
+        "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "mention_count": 1
+      }
+    ],
+    "degree": 3,
+    "composite_weight": 0.0208
+  },
+  "links": [
+    {
+      "source": "梅卡曼德",
+      "target": "银河通用",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同属具身智能赛道且存在公开舆论冲突",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "202"
+      ],
+      "evidences": [
+        {
+          "article_id": "202",
+          "title": "最纯骗的一年献给2026创投圈",
+          "permalink": "/articles/202",
+          "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "date": "2026-12-31",
+          "label": "同属具身智能赛道且存在公开舆论冲突",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "银河通用",
+      "target": "梅卡曼德",
+      "relation_type": "competes_with",
+      "type": "competes_with",
+      "label": "同属具身智能赛道且存在公开舆论冲突",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 3,
+      "article_count": 0,
+      "evidence_articles": [],
+      "evidences": []
+    },
+    {
+      "source": "梅卡曼德",
+      "target": "银河通用",
+      "relation_type": "criticizes",
+      "type": "criticizes",
+      "label": "梅卡曼德炮轰银河通用，质疑具身智能是否为骗局",
+      "weight": 1,
+      "strength": 3,
+      "effective_weight": 4,
+      "article_count": 1,
+      "evidence_articles": [
+        "202"
+      ],
+      "evidences": [
+        {
+          "article_id": "202",
+          "title": "最纯骗的一年献给2026创投圈",
+          "permalink": "/articles/202",
+          "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "date": "2026-12-31",
+          "label": "梅卡曼德炮轰银河通用，质疑具身智能是否为骗局",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "suggested_edges": []
+}

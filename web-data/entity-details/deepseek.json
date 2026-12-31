@@ -4,8 +4,8 @@
     "name": "DeepSeek",
     "type": "company",
     "description": "深度求索大模型，在简单任务表现良好但在复杂状态机闭环及德州扑克策略上存在短板",
-    "mention_count": 124,
-    "article_count": 34,
+    "mention_count": 125,
+    "article_count": 35,
     "aliases": [
       "DS",
       "DS V4 pro",
@@ -41,8 +41,8 @@
       "降本增效",
       "高性价比"
     ],
-    "references": 34,
-    "source_article_count": 34,
+    "references": 35,
+    "source_article_count": 35,
     "source_articles": [
       {
         "article_id": "134",
@@ -297,6 +297,15 @@
         "mention_count": 2
       },
       {
+        "article_id": "202",
+        "title": "最纯骗的一年献给2026创投圈",
+        "date": "2026-12-31",
+        "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "permalink": "/articles/202",
+        "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+        "mention_count": 1
+      },
+      {
         "article_id": "173",
         "title": "我宣布美国芯片法案是一张废纸",
         "date": "2026-11-18",
@@ -351,8 +360,8 @@
         "mention_count": 1
       }
     ],
-    "degree": 56,
-    "composite_weight": 0.4672
+    "degree": 57,
+    "composite_weight": 0.4784
   },
   "links": [
     {
@@ -552,14 +561,25 @@
       "relation_type": "compares_to",
       "type": "compares_to",
       "label": "文中将一流造福全民的DeepSeek与开创潮流的伟大企业OpenAI并列对比",
-      "weight": 1,
+      "weight": 2,
       "strength": 2,
-      "effective_weight": 3,
-      "article_count": 1,
+      "effective_weight": 6,
+      "article_count": 2,
       "evidence_articles": [
-        "008"
+        "008",
+        "202"
       ],
       "evidences": [
+        {
+          "article_id": "202",
+          "title": "最纯骗的一年献给2026创投圈",
+          "permalink": "/articles/202",
+          "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "date": "2026-12-31",
+          "label": "文中某创始人自比下一个DeepSeek，并将OpenAI作为AGI终极对标",
+          "weight": 1
+        },
         {
           "article_id": "008",
           "title": "前后不一李开复",
@@ -1362,6 +1382,32 @@
           "path": "articles/105_2026-06-17_葬爱咸鱼_葬AI基准测试发布，GLM 5.2第一，超越Opus 4.8.md",
           "date": "2026-06-17",
           "label": "梁圣是DeepSeek的老板/创始人（文中提及他自有办法解决剩余研发成本）",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "source": "梁文峰",
+      "target": "deepseek",
+      "relation_type": "founder_of",
+      "type": "founder_of",
+      "label": "文中隐含梁文峰为DeepSeek创始人（‘没听说梁文峰创业前先去当了个老师’）",
+      "weight": 1,
+      "strength": 5,
+      "effective_weight": 6,
+      "article_count": 1,
+      "evidence_articles": [
+        "202"
+      ],
+      "evidences": [
+        {
+          "article_id": "202",
+          "title": "最纯骗的一年献给2026创投圈",
+          "permalink": "/articles/202",
+          "markdown_link": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "path": "articles/202_2026-12-31_沐秋_最纯骗的一年献给2026创投圈.md",
+          "date": "2026-12-31",
+          "label": "文中隐含梁文峰为DeepSeek创始人（‘没听说梁文峰创业前先去当了个老师’）",
           "weight": 1
         }
       ]
